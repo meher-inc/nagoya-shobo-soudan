@@ -1,0 +1,230 @@
+{
+  "id": "hiroshima-city",
+  "name": "広島市消防局",
+  "kind": "単独",
+  "prefecture": "広島県",
+  "municipalities": [
+    { "code": null, "name": "広島市", "relation": "本体", "ordinance": "広島市火災予防条例" },
+    { "code": null, "name": "安芸郡海田町", "relation": "事務の受託", "ordinance": "未確認" },
+    { "code": null, "name": "安芸郡坂町", "relation": "事務の受託", "ordinance": "未確認" },
+    { "code": null, "name": "安芸郡熊野町", "relation": "事務の受託", "ordinance": "未確認" },
+    { "code": null, "name": "山県郡安芸太田町", "relation": "事務の受託", "ordinance": "未確認" },
+    { "code": null, "name": "廿日市市（吉和地区）", "relation": "事務の受託", "ordinance": "未確認" }
+  ],
+  "contacts": [
+    { "role": "消防局 予防課 予防係（届出の様式・制度全般）", "tel": "082-546-3476" },
+    { "role": "消防局 指導課 建築設備係", "tel": "082-546-3481" }
+  ],
+  "stations": {
+    "sources": [
+      { "label": "広島市消防本部及び消防署の設置等に関する条例 別表", "url": "https://www.city.hiroshima.lg.jp/kikaku/houki/reiki_int/reiki_honbun/r500RG00000752.html" },
+      { "label": "広島市消防局の管轄区域、所在地及び連絡先", "url": "https://www.city.hiroshima.lg.jp/living/shobo-bohan/1006085/1025613/1013783.html" }
+    ],
+    "checked": "2026-10-20",
+    "list": [
+      { "name": "中消防署", "area": "中区", "address": "広島市中区大手町五丁目20番12号", "tel": "082-541-2700" },
+      { "name": "東消防署", "area": "東区", "address": "広島市東区光町二丁目12番6号", "tel": "082-263-8401", "yobo_tel": "082-263-8402" },
+      { "name": "南消防署", "area": "南区と、広島市・海田町・坂町の海上区域", "address": "広島市南区的場町二丁目5番14号", "tel": "082-261-5181" },
+      { "name": "西消防署", "area": "西区", "address": "広島市西区都町43番10号", "tel": "082-232-0381" },
+      { "name": "安佐南消防署", "area": "安佐南区", "address": "広島市安佐南区緑井一丁目10番3号", "tel": "082-877-4101" },
+      { "name": "安佐北消防署", "area": "安佐北区と、市外の山県郡安芸太田町・廿日市市吉和（消防事務を受託）", "address": "広島市安佐北区可部南四丁目26番13号", "tel": "082-814-4795" },
+      { "name": "安芸消防署", "area": "安芸区と、市外の安芸郡海田町・坂町・熊野町（消防事務を受託）", "address": "安芸郡海田町堀川町3番12号", "tel": "082-822-4349" },
+      { "name": "佐伯消防署", "area": "佐伯区", "address": "広島市佐伯区五日市中央七丁目25番18号", "tel": "082-921-2235" }
+    ]
+  },
+  "ordinance": {
+    "name": "広島市火災予防条例",
+    "rule_name": "広島市火災予防規則",
+    "effective": "令和8年4月1日施行",
+    "sources": [
+      { "label": "広島市火災予防条例（昭和37年条例第15号）", "url": "https://www.city.hiroshima.lg.jp/kikaku/houki/reiki_int/reiki_honbun/r500RG00000792.html" },
+      { "label": "広島市火災予防規則（昭和37年規則第46号）", "url": "https://www.city.hiroshima.lg.jp/kikaku/houki/reiki_int/reiki_honbun/r500RG00000793.html" }
+    ],
+    "checked": "2026-10-20"
+  },
+  "submission": {
+    "copies": "2部（電子申請は1部）。広島市火災予防規則 第3条",
+    "forms_page": "https://www.city.hiroshima.lg.jp/living/shobo-bohan/1006085/1025612/1033050/1033055.html",
+    "e_application": { "method": "未確認", "procedures": ["shiyo-kaishi", "enka"] },
+    "sources": [
+      { "label": "広島市火災予防規則", "url": "https://www.city.hiroshima.lg.jp/kikaku/houki/reiki_int/reiki_honbun/r500RG00000793.html" },
+      { "label": "消防関係申請届出用紙 (4) 広島市火災予防条例関係", "url": "https://www.city.hiroshima.lg.jp/living/shobo-bohan/1006085/1025612/1033050/1033055.html" }
+    ],
+    "checked": "2026-10-20"
+  },
+  "filings": [
+    {
+      "procedure": "shiyo-kaishi",
+      "status": "定めあり",
+      "title": "防火対象物使用開始届",
+      "deadline": "使用開始の日の7日前まで",
+      "scope": "令別表第1の防火対象物（(19)項・(20)項を除く）を使用する場合は、規模にかかわらず対象。使用内容を変えるときも同じ",
+      "target": "所轄消防署長",
+      "form": { "name": "防火対象物使用開始届出書", "number": null },
+      "inspection": "消火器具（令第10条第1項）か漏電火災警報器（令第22条第1項）が必要な防火対象物は、図書を添え、検査を受けてから使用を開始する（条例第55条第2項・第3項）",
+      "basis": "広島市火災予防条例 第55条、広島市火災予防規則 第11条",
+      "rule_ref": "src/rules/cities/hiroshima.ts",
+      "checked_scope": "該当の条",
+      "sources": [{ "label": "広島市火災予防条例", "url": "https://www.city.hiroshima.lg.jp/kikaku/houki/reiki_int/reiki_honbun/r500RG00000792.html" }],
+      "checked": "2026-12-17"
+    },
+    {
+      "procedure": "kaki-setsubi",
+      "status": "定めあり",
+      "title": "火を使用する設備の設置届",
+      "deadline": "設置等の工事の7日前まで",
+      "scope": "条例第56条第1項第1号〜第15号の設備。厨房設備は同一厨房室の入力の合計350kW以上、蓄電池設備は20kWh超、サウナ設備は事業所などに設けるもの",
+      "target": "所轄消防署長",
+      "form": { "name": "炉・厨房設備等の設備届出書", "number": null },
+      "inspection": "使用開始前に所轄消防署長の検査を受ける（条例第56条第2項）",
+      "basis": "広島市火災予防条例 第56条、広島市火災予防規則 第12条",
+      "rule_ref": "src/rules/cities/hiroshima.ts",
+      "checked_scope": "該当の条",
+      "note": "水素ガスを充塡する気球（第15号）は工事の3日前まで。蓄電池設備などは別の様式",
+      "sources": [{ "label": "広島市火災予防条例", "url": "https://www.city.hiroshima.lg.jp/kikaku/houki/reiki_int/reiki_honbun/r500RG00000792.html" }],
+      "checked": "2026-12-17"
+    },
+    {
+      "procedure": "kaen",
+      "status": "定めあり",
+      "title": "火災と紛らわしい煙又は火炎を発するおそれのある行為の届出",
+      "deadline": "実施する日の1日前まで",
+      "scope": "たき火を含む",
+      "target": "所轄消防署長",
+      "form": { "name": "火災と紛らわしい煙又は火炎を発するおそれのある行為の届出書", "number": null },
+      "basis": "広島市火災予防条例 第57条第1号、広島市火災予防規則 第13条",
+      "rule_ref": "src/rules/cities/hiroshima.ts",
+      "checked_scope": "該当の条",
+      "note": "届出書に代えて口頭でもよい（規則第13条ただし書）",
+      "sources": [{ "label": "広島市火災予防規則", "url": "https://www.city.hiroshima.lg.jp/kikaku/houki/reiki_int/reiki_honbun/r500RG00000793.html" }],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "enka",
+      "status": "定めあり",
+      "title": "煙火の打上げ・仕掛けの届出",
+      "deadline": "実施する日の3日前まで",
+      "target": "所轄消防署長",
+      "form": { "name": "煙火打上げ・仕掛け届出書", "number": null },
+      "basis": "広島市火災予防条例 第57条第2号、広島市火災予防規則 第13条",
+      "checked_scope": "該当の条",
+      "sources": [{ "label": "広島市火災予防規則", "url": "https://www.city.hiroshima.lg.jp/kikaku/houki/reiki_int/reiki_honbun/r500RG00000793.html" }],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "saimono",
+      "status": "定めあり",
+      "title": "催物開催届",
+      "deadline": "実施する日の3日前まで",
+      "scope": "劇場等以外の建築物その他の工作物で演劇・映画などの催物を開く場合",
+      "target": "所轄消防署長",
+      "form": { "name": "催物開催届出書", "number": null },
+      "basis": "広島市火災予防条例 第57条第3号、広島市火災予防規則 第13条",
+      "rule_ref": "src/rules/cities/hiroshima.ts",
+      "checked_scope": "該当の条",
+      "sources": [{ "label": "広島市火災予防規則", "url": "https://www.city.hiroshima.lg.jp/kikaku/houki/reiki_int/reiki_honbun/r500RG00000793.html" }],
+      "checked": "2026-12-17"
+    },
+    {
+      "procedure": "dansui",
+      "status": "定めあり",
+      "title": "水道断水・減水の届出",
+      "deadline": "実施する日の3日前まで",
+      "target": "所轄消防署長",
+      "form": { "name": "水道断（減）水届出書", "number": null },
+      "basis": "広島市火災予防条例 第57条第4号、広島市火災予防規則 第13条",
+      "rule_ref": "src/rules/cities/hiroshima.ts",
+      "checked_scope": "該当の条",
+      "note": "届出書に代えて口頭でもよい（規則第13条ただし書）",
+      "sources": [{ "label": "広島市火災予防規則", "url": "https://www.city.hiroshima.lg.jp/kikaku/houki/reiki_int/reiki_honbun/r500RG00000793.html" }],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "doro-koji",
+      "status": "定めあり",
+      "title": "道路の工事・占用の届出",
+      "deadline": "実施する日の3日前まで",
+      "scope": "消火活動に支障を及ぼすおそれのある道路の工事・占用",
+      "target": "所轄消防署長",
+      "basis": "広島市火災予防条例 第57条第5号、広島市火災予防規則 第13条",
+      "checked_scope": "該当の条",
+      "note": "届出書に代えて口頭でもよい（規則第13条ただし書）",
+      "sources": [{ "label": "広島市火災予防規則", "url": "https://www.city.hiroshima.lg.jp/kikaku/houki/reiki_int/reiki_honbun/r500RG00000793.html" }],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "roten",
+      "status": "定めあり",
+      "title": "露店等の開設届",
+      "deadline": "実施する日の3日前まで",
+      "scope": "祭礼・縁日など多数の者の集合する催しで、対象火気器具等を使う露店・屋台",
+      "target": "所轄消防署長",
+      "form": { "name": "露店等の開設届出書", "number": null },
+      "basis": "広島市火災予防条例 第57条第6号、広島市火災予防規則 第13条",
+      "rule_ref": "src/rules/cities/hiroshima.ts",
+      "checked_scope": "該当の条",
+      "note": "催しの主催者などが出店者に代わって届け出ることができる（条例第57条ただし書）",
+      "sources": [{ "label": "広島市火災予防条例", "url": "https://www.city.hiroshima.lg.jp/kikaku/houki/reiki_int/reiki_honbun/r500RG00000792.html" }],
+      "checked": "2026-12-17"
+    },
+    {
+      "procedure": "shoryo-kikenbutsu",
+      "status": "定めあり",
+      "title": "少量危険物・指定可燃物の貯蔵・取扱いの届出",
+      "deadline": "貯蔵し、又は取り扱う場所を設ける日の7日前まで",
+      "scope": "指定数量の5分の1以上（個人の住居では2分の1以上）指定数量未満の危険物、又は届出の数量以上の指定可燃物",
+      "target": "所轄消防署長",
+      "form": { "name": "少量危険物・指定可燃物貯蔵/取扱い届出書", "number": null },
+      "basis": "広島市火災予防条例 第58条、広島市火災予防規則 第15条",
+      "rule_ref": "src/rules/cities/hiroshima.ts",
+      "checked_scope": "該当の条",
+      "note": "廃止するときは速やかに届け出る（条例第58条第2項、規則第15条第2項）",
+      "sources": [{ "label": "広島市火災予防条例", "url": "https://www.city.hiroshima.lg.jp/kikaku/houki/reiki_int/reiki_honbun/r500RG00000792.html" }],
+      "checked": "2026-12-17"
+    },
+    {
+      "procedure": "koji",
+      "status": "定めあり",
+      "title": "消防用設備等の設置等計画の届出",
+      "deadline": "建築工事に着手する前",
+      "scope": "建築工事で消防用設備等（消火器・簡易消火用具・非常警報器具・誘導標識を除く）を設置・変更するとき",
+      "target": "消防長又は所轄消防署長",
+      "basis": "広島市火災予防条例 第60条、広島市火災予防規則 第18条",
+      "rule_ref": "src/rules/cities/hiroshima.ts",
+      "checked_scope": "該当の条",
+      "note": "工事計画そのものの届出の条は、第55条〜第60条に見当たらない",
+      "sources": [{ "label": "広島市火災予防条例", "url": "https://www.city.hiroshima.lg.jp/kikaku/houki/reiki_int/reiki_honbun/r500RG00000792.html" }],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "yosetsu",
+      "status": "定めなし",
+      "title": "溶接・溶断作業の届出",
+      "basis": "広島市火災予防条例 第57条",
+      "rule_ref": "src/rules/cities/hiroshima.ts",
+      "checked_scope": "該当の条",
+      "note": "確かめたのは届出の条（第55条〜第60条）で、条例の全文ではない。引火性又は爆発性の物品の付近での溶接作業等の禁止と火花の飛散防止は必要（条例第29条）",
+      "sources": [{ "label": "広島市火災予防条例", "url": "https://www.city.hiroshima.lg.jp/kikaku/houki/reiki_int/reiki_honbun/r500RG00000792.html" }],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "kunren",
+      "status": "定めなし",
+      "title": "消防訓練の届出",
+      "basis": "消防法施行規則 第三条第十項・第十一項",
+      "rule_ref": "src/rules/filing-base.ts",
+      "checked_scope": "該当の条",
+      "note": "条例に定めはなく、国の規則による通報（特定用途の防火対象物は、あらかじめ消防機関に通報）",
+      "sources": [{ "label": "広島市火災予防条例", "url": "https://www.city.hiroshima.lg.jp/kikaku/houki/reiki_int/reiki_honbun/r500RG00000792.html" }],
+      "checked": "2026-10-20"
+    }
+  ],
+  "unverified": [
+    { "item": "受託区域（海田町・坂町・熊野町・安芸太田町・廿日市市吉和）に適用される火災予防条例", "reason": "広島市の条例か各町・市の条例かを確かめていない", "next": "各町・廿日市市の例規集、安芸消防署・安佐北消防署" },
+    { "item": "市町村コード", "reason": "総務省の一覧と突き合わせていない", "next": "総務省 全国地方公共団体コード" },
+    { "item": "電子申請の方法の区分と、使用開始届・煙火以外の手続の可否", "reason": "届出用紙のページで電子申請のリンクがあったのは2様式だけ", "next": "広島市消防局の電子申請の案内ページ" },
+    { "item": "様式ごとの URL", "reason": "様式のページの URL だけを控えている", "next": "消防関係申請届出用紙のページ" },
+    { "item": "各消防署の予防課の直通番号", "reason": "公式ページに載っていたのは東消防署だけ", "next": "各消防署のページ" },
+    { "item": "溶接・消防訓練の届出が条例の全文で「定めなし」か", "reason": "届出の条（第55条〜第60条）だけを確かめた", "next": "広島市火災予防条例の全文" }
+  ]
+}
