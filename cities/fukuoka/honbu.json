@@ -1,0 +1,220 @@
+{
+  "id": "fukuoka-city",
+  "name": "福岡市消防局",
+  "kind": "単独",
+  "prefecture": "福岡県",
+  "municipalities": [
+    { "code": null, "name": "福岡市", "relation": "本体", "ordinance": "福岡市火災予防条例" }
+  ],
+  "contacts": [
+    { "role": "消防局 予防部 予防課", "tel": "092-725-6611" }
+  ],
+  "stations": {
+    "sources": [
+      { "label": "福岡市消防局 所在地・アクセス（2026-07-15 更新）", "url": "https://www.city.fukuoka.lg.jp/syobo/somu/about/syozaiti.html" },
+      { "label": "福岡市消防本部及び消防署設置条例 別表", "url": "https://www.city.fukuoka.lg.jp/d1w_reiki/reiki_honbun/q003RG00000946.html" }
+    ],
+    "checked": "2026-10-20",
+    "list": [
+      { "name": "東消防署", "area": "東区", "address": "福岡市東区千早4丁目15番1号", "tel": "092-683-0119" },
+      { "name": "博多消防署", "area": "博多区", "address": "福岡市博多区博多駅前4丁目19番7号", "tel": "092-475-0119" },
+      { "name": "中央消防署", "area": "中央区", "address": "福岡市中央区那の津2丁目5番1号", "tel": "092-762-0119" },
+      { "name": "南消防署", "area": "南区", "address": "福岡市南区塩原2丁目6番11号", "tel": "092-541-0219" },
+      { "name": "城南消防署", "area": "城南区", "address": "福岡市城南区神松寺2丁目19番12号", "tel": "092-863-8119" },
+      { "name": "早良消防署", "area": "早良区", "address": "福岡市早良区百道浜1丁目3番1号", "tel": "092-821-0245" },
+      { "name": "西消防署", "area": "西区", "address": "福岡市西区今宿東1丁目7番12号", "tel": "092-806-0642" }
+    ]
+  },
+  "ordinance": {
+    "name": "福岡市火災予防条例",
+    "rule_name": "福岡市火災予防規則",
+    "effective": "令和8年条例第2号まで反映（例規集）",
+    "sources": [
+      { "label": "福岡市火災予防条例（昭和37年条例第28号）", "url": "https://www.city.fukuoka.lg.jp/d1w_reiki/reiki_honbun/q003RG00000988.html" },
+      { "label": "福岡市火災予防規則（昭和50年規則第43号）", "url": "https://www.city.fukuoka.lg.jp/d1w_reiki/reiki_honbun/q003RG00000990.html" }
+    ],
+    "checked": "2026-10-20"
+  },
+  "submission": {
+    "copies": "原則2部（福岡市火災予防規則 第11条〜第14条）",
+    "forms_page": "https://www.city.fukuoka.lg.jp/syobo/yobo/shinseiyoushiki/jyoureitoutodokede.html",
+    "e_application": { "method": "未確認", "url": "https://www.city.fukuoka.lg.jp/syobo/yobo/dennshi/online.html", "procedures": ["shiyo-kaishi", "kaki-setsubi", "saimono", "roten", "shoryo-kikenbutsu"] },
+    "sources": [
+      { "label": "条例等届出関係（届出部数・提出時期・提出先の一覧、2026-07-21 更新）", "url": "https://www.city.fukuoka.lg.jp/syobo/yobo/shinseiyoushiki/jyoureitoutodokede.html" },
+      { "label": "電子申請（署ごとの入口、2025-12-26 更新）", "url": "https://www.city.fukuoka.lg.jp/syobo/yobo/dennshi/online.html" },
+      { "label": "【中央消防署】オンライン申請リンク一覧（2026-04-01 更新）", "url": "https://www.city.fukuoka.lg.jp/syobo/yobo/dennshi/onlinechuou.html" }
+    ],
+    "checked": "2026-10-20"
+  },
+  "filings": [
+    {
+      "procedure": "shiyo-kaishi",
+      "status": "定めあり",
+      "title": "防火対象物使用開始届",
+      "deadline": "使用開始の日の7日前まで",
+      "scope": "令別表第一の防火対象物（(19)項・(20)項を除く）を使用する場合は規模にかかわらず必要。用途を変えたり大規模な増築・改築等をした後に使う場合も同じ",
+      "target": "消防署長",
+      "form": { "name": "防火対象物使用開始届出書", "number": "様式第6号" },
+      "basis": "福岡市火災予防条例 第43条、福岡市火災予防規則 第11条",
+      "rule_ref": "src/rules/cities/fukuoka.ts",
+      "checked_scope": "該当の条",
+      "note": "使用を中止し、又は撤去するときは、あらかじめ防火対象物撤去等届出書（様式第6号の2）を出す（条例第43条第2項）",
+      "sources": [
+        { "label": "福岡市火災予防条例（昭和37年条例第28号）", "url": "https://www.city.fukuoka.lg.jp/d1w_reiki/reiki_honbun/q003RG00000988.html" },
+        { "label": "福岡市火災予防規則（昭和50年規則第43号）", "url": "https://www.city.fukuoka.lg.jp/d1w_reiki/reiki_honbun/q003RG00000990.html" }
+      ],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "kaki-setsubi",
+      "status": "定めあり",
+      "title": "火を使用する設備等の設置の届出",
+      "deadline": "設置の工事に着手する日の7日前まで",
+      "scope": "条例第44条第1項各号の設備。厨房設備は同一厨房室の入力の合計350kW以上、蓄電池設備は20kWh超、サウナ設備は個人が設ける簡易サウナ設備と個人の住居に設ける一般サウナ設備を除くもの。固定して用いる内燃機関の発電設備も対象（第12号）",
+      "target": "消防署長",
+      "form": { "name": "炉・厨房設備・温風暖房機・ボイラー・給湯湯沸設備・乾燥設備・簡易サウナ設備・一般サウナ設備・ヒートポンプ冷暖房機・火花を生ずる設備・放電加工機設置廃止届出書", "number": "様式第7号" },
+      "basis": "福岡市火災予防条例 第44条、福岡市火災予防規則 第12条",
+      "rule_ref": "src/rules/cities/fukuoka.ts",
+      "checked_scope": "該当の条",
+      "note": "変電設備・急速充電設備・燃料電池発電設備・発電設備・蓄電池設備は様式第8号",
+      "sources": [
+        { "label": "福岡市火災予防条例（昭和37年条例第28号）", "url": "https://www.city.fukuoka.lg.jp/d1w_reiki/reiki_honbun/q003RG00000988.html" },
+        { "label": "福岡市火災予防規則（昭和50年規則第43号）", "url": "https://www.city.fukuoka.lg.jp/d1w_reiki/reiki_honbun/q003RG00000990.html" }
+      ],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "kaen",
+      "status": "定めあり",
+      "title": "火災とまぎらわしい煙又は火炎を発するおそれのある行為の届出",
+      "deadline": "行為を行う日の3日前まで（規則第13条第2項）",
+      "scope": "たき火を含む、火災とまぎらわしい煙又は火炎を発するおそれのある行為",
+      "target": "消防署長",
+      "form": { "name": "火災とまぎらわしい煙又は火炎を発するおそれのある行為届出書", "number": "様式第11号" },
+      "basis": "福岡市火災予防条例 第45条第1号、福岡市火災予防規則 第13条",
+      "rule_ref": "src/rules/cities/fukuoka.ts",
+      "checked_scope": "該当の条",
+      "note": "窓口は所轄消防署の警備課。やむを得ない場合に限り口頭でよい（規則第13条第1項ただし書）",
+      "sources": [
+        { "label": "福岡市火災予防条例（昭和37年条例第28号）", "url": "https://www.city.fukuoka.lg.jp/d1w_reiki/reiki_honbun/q003RG00000988.html" },
+        { "label": "福岡市火災予防規則（昭和50年規則第43号）", "url": "https://www.city.fukuoka.lg.jp/d1w_reiki/reiki_honbun/q003RG00000990.html" }
+      ],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "saimono",
+      "status": "定めあり",
+      "title": "催物開催届",
+      "deadline": "行為を行う日の3日前まで（規則第13条第2項）",
+      "scope": "劇場等以外の建築物その他の工作物で演劇・映画その他の催物を開く場合に必要。物品販売だけなら対象か所轄に確認する",
+      "target": "消防署長",
+      "form": { "name": "催物開催届出書", "number": "様式第13号" },
+      "basis": "福岡市火災予防条例 第45条第3号、福岡市火災予防規則 第13条",
+      "rule_ref": "src/rules/cities/fukuoka.ts",
+      "checked_scope": "該当の条",
+      "sources": [
+        { "label": "福岡市火災予防条例（昭和37年条例第28号）", "url": "https://www.city.fukuoka.lg.jp/d1w_reiki/reiki_honbun/q003RG00000988.html" },
+        { "label": "福岡市火災予防規則（昭和50年規則第43号）", "url": "https://www.city.fukuoka.lg.jp/d1w_reiki/reiki_honbun/q003RG00000990.html" }
+      ],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "dansui",
+      "status": "定めあり",
+      "title": "水道断・減水の届出",
+      "deadline": "行為を行う日の3日前まで（規則第13条第2項）",
+      "scope": "水道の断水又は減水",
+      "target": "消防署長",
+      "form": { "name": "水道断、減水届出書", "number": "様式第14号" },
+      "basis": "福岡市火災予防条例 第45条第4号、福岡市火災予防規則 第13条",
+      "rule_ref": "src/rules/cities/fukuoka.ts",
+      "checked_scope": "該当の条",
+      "note": "窓口は所轄消防署の警備課。やむを得ない場合に限り口頭でよい（規則第13条第1項ただし書）",
+      "sources": [
+        { "label": "福岡市火災予防条例（昭和37年条例第28号）", "url": "https://www.city.fukuoka.lg.jp/d1w_reiki/reiki_honbun/q003RG00000988.html" },
+        { "label": "福岡市火災予防規則（昭和50年規則第43号）", "url": "https://www.city.fukuoka.lg.jp/d1w_reiki/reiki_honbun/q003RG00000990.html" }
+      ],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "roten",
+      "status": "定めあり",
+      "title": "露店等の開設届",
+      "deadline": "行為を行う日の3日前まで（規則第13条第2項）",
+      "scope": "祭礼・縁日・花火大会・展示会など多数の者の集合する催しで、対象火気器具等を使う露店",
+      "target": "消防署長",
+      "form": { "name": "露店等の開設届出書", "number": "様式第15号の2の2" },
+      "basis": "福岡市火災予防条例 第45条第7号、福岡市火災予防規則 第13条",
+      "rule_ref": "src/rules/cities/fukuoka.ts",
+      "checked_scope": "該当の条",
+      "sources": [
+        { "label": "福岡市火災予防条例（昭和37年条例第28号）", "url": "https://www.city.fukuoka.lg.jp/d1w_reiki/reiki_honbun/q003RG00000988.html" },
+        { "label": "福岡市火災予防規則（昭和50年規則第43号）", "url": "https://www.city.fukuoka.lg.jp/d1w_reiki/reiki_honbun/q003RG00000990.html" }
+      ],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "shoryo-kikenbutsu",
+      "status": "定めあり",
+      "title": "少量危険物・指定可燃物等の貯蔵・取扱いの届出",
+      "deadline": "貯蔵又は取扱いを開始する日（設備の設置の工事を伴うものは工事に着手する日）の7日前まで",
+      "scope": "指定数量の5分の1以上（個人の住居では2分の1以上）指定数量未満の危険物、又は別表第7の数量の5倍以上の指定可燃物等を貯蔵し、又は取り扱う",
+      "target": "消防署長",
+      "form": { "name": "少量危険物・指定可燃物等貯蔵取扱廃止届出書", "number": "様式第16号" },
+      "basis": "福岡市火災予防条例 第46条、福岡市火災予防規則 第14条",
+      "rule_ref": "src/rules/cities/fukuoka.ts",
+      "checked_scope": "該当の条",
+      "note": "廃止したときは速やかに届け出る（規則第14条第2項）",
+      "sources": [
+        { "label": "福岡市火災予防条例（昭和37年条例第28号）", "url": "https://www.city.fukuoka.lg.jp/d1w_reiki/reiki_honbun/q003RG00000988.html" },
+        { "label": "福岡市火災予防規則（昭和50年規則第43号）", "url": "https://www.city.fukuoka.lg.jp/d1w_reiki/reiki_honbun/q003RG00000990.html" }
+      ],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "koji",
+      "status": "定めなし",
+      "title": "工事計画の届出",
+      "basis": "福岡市火災予防条例 第43条・第43条の2、福岡市火災予防規則 第11条・第11条の2",
+      "rule_ref": "src/rules/cities/fukuoka.ts",
+      "checked_scope": "該当の条",
+      "note": "確かめたのは届出の条で、条例の全文ではない。用途の変更や大規模な増築・改築等をした後に使うなら使用開始届（7日前）が要る。条例第43条の2の防火対象物で消防用設備等を設置したときは、工事が完了した日から4日以内に設置の届出をする（規則第11条の2）",
+      "sources": [
+        { "label": "福岡市火災予防条例（昭和37年条例第28号）", "url": "https://www.city.fukuoka.lg.jp/d1w_reiki/reiki_honbun/q003RG00000988.html" },
+        { "label": "福岡市火災予防規則（昭和50年規則第43号）", "url": "https://www.city.fukuoka.lg.jp/d1w_reiki/reiki_honbun/q003RG00000990.html" }
+      ],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "yosetsu",
+      "status": "定めなし",
+      "title": "溶接・溶断作業の届出",
+      "basis": "福岡市火災予防条例 第45条",
+      "rule_ref": "src/rules/cities/fukuoka.ts",
+      "checked_scope": "該当の条",
+      "note": "確かめたのは届出の条で、条例の全文ではない。市長がたき火・喫煙を制限した区域内で工事などのために火気を使う場合は、3日前までに火気使用届出書（様式第3号）2部を出す（規則第5条）",
+      "sources": [{ "label": "福岡市火災予防条例（昭和37年条例第28号）", "url": "https://www.city.fukuoka.lg.jp/d1w_reiki/reiki_honbun/q003RG00000988.html" }],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "kunren",
+      "status": "定めなし",
+      "title": "消防訓練の届出",
+      "basis": "消防法施行規則 第三条第十項・第十一項",
+      "rule_ref": "src/rules/filing-base.ts",
+      "checked_scope": "該当の条",
+      "note": "条例に定めはなく、国の規則による通報（特定用途の防火対象物は、あらかじめ消防機関に通報）",
+      "sources": [{ "label": "福岡市火災予防条例（昭和37年条例第28号）", "url": "https://www.city.fukuoka.lg.jp/d1w_reiki/reiki_honbun/q003RG00000988.html" }],
+      "checked": "2026-10-20"
+    }
+  ],
+  "unverified": [
+    { "item": "市町村コード", "reason": "総務省の一覧と突き合わせていない", "next": "総務省 全国地方公共団体コード" },
+    { "item": "中央消防署以外の6署の電子申請の対象手続", "reason": "同じ構成と思われるが、個別には読んでいない", "next": "https://www.city.fukuoka.lg.jp/syobo/yobo/dennshi/online.html" },
+    { "item": "電子申請の方法の区分", "reason": "既存の資料に申請システムの名前がない", "next": "https://www.city.fukuoka.lg.jp/syobo/yobo/dennshi/online.html" },
+    { "item": "各消防署の予防課の直通番号", "reason": "所在地のページに署の代表番号しかない", "next": "各消防署のページ" },
+    { "item": "消防用設備等の設置の届出（条例第43条の2・規則第11条の2）の対象", "reason": "工事完了から4日以内の届出があるが、判定に入れていない", "next": "福岡市火災予防条例 第43条の2" },
+    { "item": "煙火・道路工事の届出の号番号と様式", "reason": "窓口が所轄消防署の警備課であることだけを控えている", "next": "福岡市火災予防条例 第45条、福岡市火災予防規則 第13条" },
+    { "item": "溶接・溶断作業・消防訓練・工事計画の届出が条例の全文で「定めなし」か", "reason": "届出の条だけを確かめた", "next": "福岡市火災予防条例の全文" }
+  ]
+}

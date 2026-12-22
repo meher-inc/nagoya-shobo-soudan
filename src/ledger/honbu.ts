@@ -4,10 +4,14 @@
 // 「定めなし」は条例・規則を確かめた範囲（checked_scope）と一緒に書く。確かめていないものは「未確認」。
 
 export type Sourced = {
-  sources: { label: string; url: string }[];
+  /** url は、資料の名前だけが分かっていて URL を控えていないとき null（unverified に URL の項目を書く） */
+  sources: { label: string; url: string | null }[];
   /** 確かめた日（YYYY-MM-DD） */
   checked: string;
 };
+
+/** 確かめた日や出所そのものが分からないことがある欄（消防署の一覧・提出のしかた）。分からなければ checked は null（unverified に書く） */
+export type MaybeSourced = Omit<Sourced, "checked"> & { checked: string | null };
 
 export type Municipality = {
   /** 総務省の全国地方公共団体コード。確かめていなければ null */
@@ -18,7 +22,8 @@ export type Municipality = {
   ordinance: string;
 };
 
-export type Station = { name: string; area: string; address: string; tel: string; yobo_tel?: string };
+/** address は、名前と電話番号だけを控えていて住所を確かめていないとき null（unverified に住所の項目を書く） */
+export type Station = { name: string; area: string; address: string | null; tel: string; yobo_tel?: string };
 
 export type EApplicationMethod = "e-Gov" | "独自システム" | "メール" | "なし" | "未確認";
 
@@ -31,7 +36,8 @@ export type Filing = Sourced & {
   /** 対象の要約。細かい条件は判定のプログラムにある */
   scope?: string;
   target?: string;
-  form?: { name: string; number: string | null; url?: string };
+  /** 名前か番号のどちらかは必ず書く。確かめていない方は null */
+  form?: { name: string | null; number: string | null; url?: string };
   inspection?: string;
   basis: string;
   /** 判定のプログラムの場所 */
@@ -49,9 +55,9 @@ export type Honbu = {
   prefecture: string;
   municipalities: Municipality[];
   contacts: { role: string; tel: string }[];
-  stations: Sourced & { list: Station[] };
+  stations: MaybeSourced & { list: Station[] };
   ordinance: Sourced & { name: string; effective: string; rule_name: string };
-  submission: Sourced & {
+  submission: MaybeSourced & {
     copies: string;
     forms_page: string | null;
     e_application: { method: EApplicationMethod; url?: string; procedures: string[] };
@@ -68,7 +74,18 @@ const METHODS = ["e-Gov", "独自システム", "メール", "なし", "未確�
 function sourced(where: string, s: Sourced, errors: string[]) {
   if (!DATE.test(s.checked ?? "")) errors.push(`${where}: checked が YYYY-MM-DD ではない`);
   if (!s.sources?.length) errors.push(`${where}: sources がない`);
-  for (const x of s.sources ?? []) if (!x.label || !/^https:\/\//.test(x.url ?? "")) errors.push(`${where}: sources の label か url が正しくない`);
+  sourceUrls(where, s.sources, errors);
+}
+
+function sourceUrls(where: string, sources: Sourced["sources"], errors: string[]) {
+  for (const x of sources ?? []) if (!x.label || (x.url !== null && !/^https:\/\//.test(x.url ?? ""))) errors.push(`${where}: sources の label か url が正しくない`);
+}
+
+/** checked が null の欄。empty（値を何も書いていない）なら sources もなくてよい */
+function maybeSourced(where: string, s: MaybeSourced, empty: boolean, errors: string[]) {
+  if (s?.checked !== null) return sourced(where, s as Sourced, errors);
+  if (!empty && !s.sources?.length) errors.push(`${where}: sources がない`);
+  sourceUrls(where, s.sources, errors);
 }
 
 /** 台帳の形と決まりを検査し、問題を文で返す（問題がなければ空の配列） */
@@ -78,10 +95,11 @@ export function validateHonbu(h: Honbu): string[] {
   if (!h.name || !h.prefecture) e.push("name と prefecture は必須");
   if (!KINDS.includes(h.kind)) e.push("kind が正しくない");
   if (!h.municipalities?.some((m) => m.relation === "本体" || m.relation === "構成団体")) e.push("municipalities に本体か構成団体がない");
-  sourced("stations", h.stations, e);
-  for (const s of h.stations?.list ?? []) if (!s.name || !s.area || !s.address || !s.tel) e.push(`stations: ${s.name || "名前なし"} に空の項目がある`);
+  maybeSourced("stations", h.stations, !h.stations?.list?.length, e);
+  for (const s of h.stations?.list ?? []) if (!s.name || !s.area || s.address === "" || s.address === undefined || !s.tel) e.push(`stations: ${s.name || "名前なし"} に空の項目がある`);
   sourced("ordinance", h.ordinance, e);
-  sourced("submission", h.submission, e);
+  const sub = h.submission;
+  maybeSourced("submission", sub, sub?.copies === "未確認" && sub.forms_page === null && sub.e_application?.method === "未確認", e);
   if (!METHODS.includes(h.submission?.e_application?.method)) e.push("submission.e_application.method が正しくない");
   const seen = new Set<string>();
   for (const f of h.filings ?? []) {
@@ -91,10 +109,18 @@ export function validateHonbu(h: Honbu): string[] {
     if (!STATUSES.includes(f.status)) e.push(`${w}: status が正しくない`);
     if (!f.title || !f.basis) e.push(`${w}: title と basis は必須`);
     if (f.status === "定めあり" && (!f.deadline || !f.target)) e.push(`${w}: 定めありなら deadline と target は必須`);
+    if (f.form && !f.form.name && !f.form.number) e.push(`${w}: form は名前か番号のどちらかが必須`);
     if (f.status === "定めなし" && !f.checked_scope) e.push(`${w}: 定めなしなら checked_scope は必須`);
     sourced(w, f, e);
   }
   for (const u of h.unverified ?? []) if (!u.item || !u.reason || !u.next) e.push("unverified に空の項目がある");
+  // null で空けた値は、確かめていない項目として必ず残す
+  const open = (h.unverified ?? []).map((u) => u.item).join("\n");
+  const noUrl = [h.stations, h.ordinance, h.submission, ...(h.filings ?? [])].some((s) => s?.sources?.some((x) => x.url === null));
+  if (noUrl && !open.includes("URL")) e.push("url が null の出所があるのに、unverified に URL の項目がない");
+  if (h.stations?.list?.some((s) => s.address === null) && !open.includes("住所")) e.push("住所が null の消防署があるのに、unverified に住所の項目がない");
+  if ((h.stations?.checked === null || !h.stations?.list?.length) && !open.includes("消防署の一覧")) e.push("消防署の一覧か確かめた日がないのに、unverified に消防署の一覧の項目がない");
+  if (h.submission?.checked === null && !open.includes("提出部数")) e.push("提出のしかたを確かめていないのに、unverified に提出部数の項目がない");
   return e;
 }
 

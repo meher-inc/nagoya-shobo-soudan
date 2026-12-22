@@ -1,0 +1,241 @@
+{
+  "id": "kumamoto-city",
+  "name": "熊本市消防局",
+  "kind": "単独",
+  "prefecture": "熊本県",
+  "municipalities": [
+    { "code": null, "name": "熊本市", "relation": "本体", "ordinance": "熊本市火災予防条例" },
+    { "code": null, "name": "上益城郡益城町", "relation": "事務の受託", "ordinance": "熊本市火災予防条例" },
+    { "code": null, "name": "阿蘇郡西原村", "relation": "事務の受託", "ordinance": "熊本市火災予防条例" }
+  ],
+  "contacts": [
+    { "role": "消防局 予防部 予防課（申請・届出書 条例関係のページの担当）", "tel": "096-363-0263" }
+  ],
+  "stations": {
+    "sources": [
+      { "label": "熊本市消防局 防火対象物の使用開始の届出をしましょう（窓口・管轄区域・電話、2026-03-06 更新）", "url": "https://www.city.kumamoto.jp/kiji00369693/index.html" },
+      { "label": "熊本市消防本部及び消防署の設置等に関する条例 別表（例規検索で開く）", "url": "https://krq402.legal-square.com/HAS-Shohin/page/SJSrbLogin.jsf" }
+    ],
+    "checked": "2026-10-20",
+    "list": [
+      { "name": "中央消防署", "area": "中央区（一新・慶徳・五福・向山校区を除く）", "address": "熊本市中央区大江3丁目1番3号", "tel": "096-364-2894" },
+      { "name": "東消防署", "area": "東区", "address": "熊本市東区東町4丁目6番17号", "tel": "096-367-6315" },
+      { "name": "西消防署", "area": "西区、中央区（一新・慶徳・五福・向山校区）", "address": "熊本市中央区米屋町1丁目12番地1", "tel": "096-353-5028" },
+      { "name": "南消防署", "area": "南区", "address": "熊本市南区平田2丁目13番1号", "tel": "096-212-0303" },
+      { "name": "北消防署", "area": "北区", "address": "熊本市北区四方寄町514番地1", "tel": "096-327-2020" },
+      { "name": "益城西原消防署", "area": "上益城郡益城町、阿蘇郡西原村（熊本市外。常備消防事務を受託）", "address": "上益城郡益城町大字寺迫202番地1", "tel": "096-286-2298" }
+    ]
+  },
+  "ordinance": {
+    "name": "熊本市火災予防条例",
+    "rule_name": "熊本市火災予防規則",
+    "effective": "令和7年条例第75号まで反映（例規集）",
+    "sources": [
+      { "label": "熊本市火災予防条例（昭和37年条例第11号。例規検索で開く）", "url": "https://krq402.legal-square.com/HAS-Shohin/page/SJSrbLogin.jsf" },
+      { "label": "熊本市火災予防規則（昭和63年規則第16号。例規検索で開く）", "url": "https://krq402.legal-square.com/HAS-Shohin/page/SJSrbLogin.jsf" }
+    ],
+    "checked": "2026-10-20"
+  },
+  "submission": {
+    "copies": "使用開始届は1部（消防局の案内ページ）。規則第13条に部数の定めはない。ほかの届出は未確認",
+    "forms_page": "https://www.city.kumamoto.jp/kiji0031569/index.html",
+    "e_application": { "method": "独自システム", "procedures": [] },
+    "sources": [
+      { "label": "防火対象物の使用開始の届出をしましょう（2026-03-06 更新）", "url": "https://www.city.kumamoto.jp/kiji00369693/index.html" },
+      { "label": "申請・届出書 条例関係（2023-04-01 更新）", "url": "https://www.city.kumamoto.jp/kiji0031569/index.html" }
+    ],
+    "checked": "2026-10-20"
+  },
+  "filings": [
+    {
+      "procedure": "shiyo-kaishi",
+      "status": "定めあり",
+      "title": "防火対象物使用開始届",
+      "deadline": "使用開始の日の7日前まで",
+      "scope": "令別表第一の防火対象物（(19)項・(20)項を除く）をそれぞれの用途に使用する場合は規模にかかわらず必要",
+      "target": "所轄消防署長",
+      "form": { "name": "防火対象物使用開始届出書", "number": "様式第15号（その1）" },
+      "basis": "熊本市火災予防条例 第43条、熊本市火災予防規則 第13条",
+      "rule_ref": "src/rules/cities/kumamoto.ts",
+      "checked_scope": "該当の条",
+      "note": "管轄する消防署の指導課予防班へ1部。案内図・平面図・立面図を添える（消防局の案内ページ）",
+      "sources": [
+        { "label": "熊本市火災予防条例（昭和37年条例第11号。例規検索で開く）", "url": "https://krq402.legal-square.com/HAS-Shohin/page/SJSrbLogin.jsf" },
+        { "label": "熊本市火災予防規則（昭和63年規則第16号。例規検索で開く）", "url": "https://krq402.legal-square.com/HAS-Shohin/page/SJSrbLogin.jsf" }
+      ],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "kaki-setsubi",
+      "status": "定めあり",
+      "title": "火を使用する設備等の設置の届出",
+      "deadline": "設置工事に着手する日の7日前まで",
+      "scope": "条例第44条各号の設備。厨房設備は同一厨房室の入力の合計350kW以上、蓄電池設備は20kWh超、サウナ設備は個人が設ける簡易サウナ設備と個人の住居に設ける一般サウナ設備を除くもの",
+      "target": "所轄消防署長",
+      "form": { "name": "炉・厨房設備・温風暖房機・ボイラー・給湯湯沸設備・乾燥設備・サウナ設備・ヒートポンプ冷暖房機・火花を生ずる設備・放電加工機 設置届出書", "number": "様式第16号" },
+      "basis": "熊本市火災予防条例 第44条、熊本市火災予防規則 第14条",
+      "rule_ref": "src/rules/cities/kumamoto.ts",
+      "checked_scope": "該当の条",
+      "note": "急速充電設備・燃料電池発電設備・変電設備・発電設備・蓄電池設備は様式第17号",
+      "sources": [
+        { "label": "熊本市火災予防条例（昭和37年条例第11号。例規検索で開く）", "url": "https://krq402.legal-square.com/HAS-Shohin/page/SJSrbLogin.jsf" },
+        { "label": "熊本市火災予防規則（昭和63年規則第16号。例規検索で開く）", "url": "https://krq402.legal-square.com/HAS-Shohin/page/SJSrbLogin.jsf" }
+      ],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "kaen",
+      "status": "定めあり",
+      "title": "火災と紛らわしい煙又は火炎を発するおそれのある行為の届出",
+      "deadline": "あらかじめ",
+      "scope": "たき火を含む、火災と紛らわしい煙又は火炎を発するおそれのある行為",
+      "target": "所轄消防署長",
+      "form": { "name": "火災とまぎらわしい煙又は火炎を発するおそれのある行為の届出書", "number": "様式第20号" },
+      "basis": "熊本市火災予防条例 第45条第1号、熊本市火災予防規則 第15条",
+      "rule_ref": "src/rules/cities/kumamoto.ts",
+      "checked_scope": "該当の条",
+      "note": "やむを得ない場合に限り口頭・電話等でよい（規則第15条第1項ただし書）。規則に提出期限の日数の定めはない。何日前までに出すかは所轄の消防署指導課に確認する",
+      "sources": [
+        { "label": "熊本市火災予防条例（昭和37年条例第11号。例規検索で開く）", "url": "https://krq402.legal-square.com/HAS-Shohin/page/SJSrbLogin.jsf" },
+        { "label": "熊本市火災予防規則（昭和63年規則第16号。例規検索で開く）", "url": "https://krq402.legal-square.com/HAS-Shohin/page/SJSrbLogin.jsf" }
+      ],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "enka",
+      "status": "定めあり",
+      "title": "煙火の届出",
+      "deadline": "あらかじめ",
+      "target": "所轄消防署長",
+      "basis": "熊本市火災予防条例 第45条",
+      "checked_scope": "該当の条",
+      "sources": [{ "label": "熊本市火災予防条例（昭和37年条例第11号。例規検索で開く）", "url": "https://krq402.legal-square.com/HAS-Shohin/page/SJSrbLogin.jsf" }],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "saimono",
+      "status": "定めあり",
+      "title": "催物開催届",
+      "deadline": "あらかじめ",
+      "scope": "劇場等以外の建築物その他の工作物で演劇・映画その他の催物を開く場合に必要。物品販売だけなら対象か所轄に確認する",
+      "target": "所轄消防署長",
+      "form": { "name": "催物開催届出書", "number": "様式第22号" },
+      "basis": "熊本市火災予防条例 第45条第3号、熊本市火災予防規則 第15条",
+      "rule_ref": "src/rules/cities/kumamoto.ts",
+      "checked_scope": "該当の条",
+      "note": "規則に提出期限の日数の定めはない。何日前までに出すかは所轄の消防署指導課に確認する",
+      "sources": [
+        { "label": "熊本市火災予防条例（昭和37年条例第11号。例規検索で開く）", "url": "https://krq402.legal-square.com/HAS-Shohin/page/SJSrbLogin.jsf" },
+        { "label": "熊本市火災予防規則（昭和63年規則第16号。例規検索で開く）", "url": "https://krq402.legal-square.com/HAS-Shohin/page/SJSrbLogin.jsf" }
+      ],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "dansui",
+      "status": "定めあり",
+      "title": "水道断・減水の届出",
+      "deadline": "あらかじめ",
+      "scope": "水道の断水又は減水",
+      "target": "所轄消防署長",
+      "form": { "name": "水道断・減水届出書", "number": "様式第23号" },
+      "basis": "熊本市火災予防条例 第45条第4号、熊本市火災予防規則 第15条",
+      "rule_ref": "src/rules/cities/kumamoto.ts",
+      "checked_scope": "該当の条",
+      "note": "やむを得ない場合に限り口頭・電話等でよい（規則第15条第1項ただし書）。規則に提出期限の日数の定めはない。何日前までに出すかは所轄の消防署指導課に確認する",
+      "sources": [
+        { "label": "熊本市火災予防条例（昭和37年条例第11号。例規検索で開く）", "url": "https://krq402.legal-square.com/HAS-Shohin/page/SJSrbLogin.jsf" },
+        { "label": "熊本市火災予防規則（昭和63年規則第16号。例規検索で開く）", "url": "https://krq402.legal-square.com/HAS-Shohin/page/SJSrbLogin.jsf" }
+      ],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "doro-koji",
+      "status": "定めあり",
+      "title": "道路の工事の届出",
+      "deadline": "あらかじめ",
+      "target": "所轄消防署長",
+      "basis": "熊本市火災予防条例 第45条",
+      "checked_scope": "該当の条",
+      "sources": [{ "label": "熊本市火災予防条例（昭和37年条例第11号。例規検索で開く）", "url": "https://krq402.legal-square.com/HAS-Shohin/page/SJSrbLogin.jsf" }],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "roten",
+      "status": "定めあり",
+      "title": "露店等の開設届",
+      "deadline": "あらかじめ",
+      "scope": "祭礼・縁日・花火大会・展示会など多数の者の集合する催しで、対象火気器具等を使う露店",
+      "target": "所轄消防署長",
+      "form": { "name": "露店等の開設届出書", "number": "様式第25号" },
+      "basis": "熊本市火災予防条例 第45条第6号、熊本市火災予防規則 第15条",
+      "rule_ref": "src/rules/cities/kumamoto.ts",
+      "checked_scope": "該当の条",
+      "note": "規則に提出期限の日数の定めはない。何日前までに出すかは所轄の消防署指導課に確認する",
+      "sources": [
+        { "label": "熊本市火災予防条例（昭和37年条例第11号。例規検索で開く）", "url": "https://krq402.legal-square.com/HAS-Shohin/page/SJSrbLogin.jsf" },
+        { "label": "熊本市火災予防規則（昭和63年規則第16号。例規検索で開く）", "url": "https://krq402.legal-square.com/HAS-Shohin/page/SJSrbLogin.jsf" }
+      ],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "shoryo-kikenbutsu",
+      "status": "定めあり",
+      "title": "少量危険物・指定可燃物の貯蔵・取扱いの届出",
+      "deadline": "あらかじめ",
+      "scope": "指定数量の5分の1以上（個人の住居では2分の1以上）指定数量未満の危険物、又は別表第8の数量の5倍以上の指定可燃物を貯蔵し、又は取り扱う",
+      "target": "所轄消防署長",
+      "form": { "name": "少量危険物・指定可燃物 貯蔵・取扱届出書", "number": "様式第27号" },
+      "basis": "熊本市火災予防条例 第46条、熊本市火災予防規則 第17条",
+      "rule_ref": "src/rules/cities/kumamoto.ts",
+      "checked_scope": "該当の条",
+      "note": "廃止するときも届け出る（条例第46条第2項、規則第17条第2項。様式第28号）。規則に提出期限の日数の定めはない。何日前までに出すかは所轄の消防署指導課に確認する",
+      "sources": [
+        { "label": "熊本市火災予防条例（昭和37年条例第11号。例規検索で開く）", "url": "https://krq402.legal-square.com/HAS-Shohin/page/SJSrbLogin.jsf" },
+        { "label": "熊本市火災予防規則（昭和63年規則第16号。例規検索で開く）", "url": "https://krq402.legal-square.com/HAS-Shohin/page/SJSrbLogin.jsf" }
+      ],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "koji",
+      "status": "定めなし",
+      "title": "工事計画の届出",
+      "basis": "熊本市火災予防条例 第43条",
+      "rule_ref": "src/rules/cities/kumamoto.ts",
+      "checked_scope": "該当の条",
+      "note": "確かめたのは届出の条で、条例の全文ではない。工事の後に新しい用途で使い始めるなら使用開始届（7日前）が要る。増改築や用途の変更は、消防用設備等の設置が新たに必要になることがあるので計画段階で管轄の消防署に相談するよう消防局が案内している",
+      "sources": [{ "label": "熊本市火災予防条例（昭和37年条例第11号。例規検索で開く）", "url": "https://krq402.legal-square.com/HAS-Shohin/page/SJSrbLogin.jsf" }],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "yosetsu",
+      "status": "定めなし",
+      "title": "溶接・溶断作業の届出",
+      "basis": "熊本市火災予防条例 第45条",
+      "rule_ref": "src/rules/cities/kumamoto.ts",
+      "checked_scope": "該当の条",
+      "note": "確かめたのは届出の条で、条例の全文ではない。市長がたき火・喫煙を制限した区域内で工事などのために火気を使う場合は、3日前までに火気使用届出書（様式第2号）を出す（規則第5条）",
+      "sources": [{ "label": "熊本市火災予防条例（昭和37年条例第11号。例規検索で開く）", "url": "https://krq402.legal-square.com/HAS-Shohin/page/SJSrbLogin.jsf" }],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "kunren",
+      "status": "定めなし",
+      "title": "消防訓練の届出",
+      "basis": "消防法施行規則 第三条第十項・第十一項",
+      "rule_ref": "src/rules/filing-base.ts",
+      "checked_scope": "該当の条",
+      "note": "条例に定めはなく、国の規則による通報（特定用途の防火対象物は、あらかじめ消防機関に通報）",
+      "sources": [{ "label": "熊本市火災予防条例（昭和37年条例第11号。例規検索で開く）", "url": "https://krq402.legal-square.com/HAS-Shohin/page/SJSrbLogin.jsf" }],
+      "checked": "2026-10-20"
+    }
+  ],
+  "unverified": [
+    { "item": "市町村コード", "reason": "総務省の一覧と突き合わせていない", "next": "総務省 全国地方公共団体コード" },
+    { "item": "条例第45条・第46条の届出の日数", "reason": "規則第15条・第17条に期限の定めがなく、条例の「あらかじめ」だけ", "next": "所轄の消防署指導課" },
+    { "item": "電子申請（Logoフォーム）の対象手続の一覧", "reason": "様式のページに「各種届出等の電子申請を行っています」とだけあり、リンク先を読んでいない", "next": "熊本市消防局の電子申請一覧" },
+    { "item": "使用開始届以外の提出部数", "reason": "既存の資料に記載がない", "next": "熊本市火災予防規則、所轄の消防署指導課" },
+    { "item": "様式番号が今も同じか", "reason": "様式のページの最終更新が2023-04-01で、その後の規則改正（令和6年規則第72号・令和7年規則第74号）との関係を確かめていない", "next": "熊本市消防局 予防課" },
+    { "item": "煙火・道路工事の届出の号番号と様式", "reason": "既存の資料に記載がない", "next": "熊本市火災予防条例 第45条" },
+    { "item": "溶接・溶断作業・消防訓練・工事計画の届出が条例の全文で「定めなし」か", "reason": "届出の条だけを確かめた", "next": "熊本市火災予防条例の全文" }
+  ]
+}

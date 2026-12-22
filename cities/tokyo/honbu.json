@@ -1,0 +1,191 @@
+{
+  "id": "tokyo-tfd",
+  "name": "東京消防庁",
+  "kind": "都道府県",
+  "prefecture": "東京都",
+  "municipalities": [
+    { "code": null, "name": "特別区（23区）", "relation": "本体", "ordinance": "火災予防条例（東京都）" },
+    { "code": null, "name": "多摩地区の市町村（稲城市を除く）", "relation": "事務の受託", "ordinance": "火災予防条例（東京都）" }
+  ],
+  "contacts": [],
+  "stations": {
+    "sources": [],
+    "checked": null,
+    "list": []
+  },
+  "ordinance": {
+    "name": "火災予防条例（東京都）",
+    "rule_name": "火災予防条例施行規則",
+    "effective": "未確認",
+    "sources": [{ "label": "火災予防条例（東京都例規集）", "url": "https://www.reiki.metro.tokyo.lg.jp/reiki/reiki_honbun/g101RG00002311.html" }],
+    "checked": "2026-10-20"
+  },
+  "submission": {
+    "copies": "未確認",
+    "forms_page": null,
+    "e_application": { "method": "未確認", "procedures": [] },
+    "sources": [],
+    "checked": null
+  },
+  "filings": [
+    {
+      "procedure": "shiyo-kaishi",
+      "status": "定めあり",
+      "title": "防火対象物使用開始届",
+      "deadline": "使用を開始する日の7日前まで",
+      "scope": "令別表第一の防火対象物（(19)項・(20)項を除く）を使用する場合は規模にかかわらず必要",
+      "target": "消防署長",
+      "inspection": "指定防火対象物等に当たれば使用開始前に検査を受ける（同条第3項）",
+      "basis": "火災予防条例（東京都） 第五十六条の二",
+      "rule_ref": "src/rules/filings.ts",
+      "checked_scope": "該当の条",
+      "sources": [{ "label": "火災予防条例（東京都例規集）", "url": "https://www.reiki.metro.tokyo.lg.jp/reiki/reiki_honbun/g101RG00002311.html" }],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "kaki-setsubi",
+      "status": "定めあり",
+      "title": "火気使用設備等設置届",
+      "deadline": "工事に着手する日の7日前まで",
+      "scope": "条例第57条第1項第1号〜第18号の設備。厨房設備は入力の合計120kW以上、又は下方排気方式のもの。蓄電池設備は20kWh超、サウナ設備は規模を問わない",
+      "target": "消防署長",
+      "inspection": "使用開始前に消防署長の検査を受ける（同条第4項）",
+      "basis": "火災予防条例（東京都） 第五十七条",
+      "rule_ref": "src/rules/filings.ts",
+      "checked_scope": "該当の条",
+      "sources": [{ "label": "火災予防条例（東京都例規集）", "url": "https://www.reiki.metro.tokyo.lg.jp/reiki/reiki_honbun/g101RG00002311.html" }],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "kaen",
+      "status": "定めあり",
+      "title": "火災と紛らわしい煙等を発するおそれのある行為の届出",
+      "deadline": "あらかじめ",
+      "scope": "火災と紛らわしい煙又は火炎を発するおそれのある行為",
+      "target": "消防署長",
+      "basis": "火災予防条例（東京都） 第六十条第一号",
+      "rule_ref": "src/rules/filings.ts",
+      "checked_scope": "該当の条",
+      "sources": [{ "label": "火災予防条例（東京都例規集）", "url": "https://www.reiki.metro.tokyo.lg.jp/reiki/reiki_honbun/g101RG00002311.html" }],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "saimono",
+      "status": "定めあり",
+      "title": "催物開催届",
+      "deadline": "催しを行う日の3日前まで",
+      "scope": "観覧場・展示場で多数の者を収容して行う催し",
+      "target": "消防署長",
+      "basis": "火災予防条例（東京都） 第五十九条の三",
+      "rule_ref": "src/rules/filings.ts",
+      "checked_scope": "該当の条",
+      "note": "一時使用届を出した場合は不要",
+      "sources": [{ "label": "火災予防条例（東京都例規集）", "url": "https://www.reiki.metro.tokyo.lg.jp/reiki/reiki_honbun/g101RG00002311.html" }],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "ichiji-shiyo",
+      "status": "定めあり",
+      "title": "防火対象物一時使用届",
+      "deadline": "一時的な使用を開始する日の7日前まで",
+      "scope": "防火対象物を一時的に不特定の者が出入りする店舗等として使う",
+      "target": "消防署長",
+      "inspection": "指定防火対象物等なら使用開始前に検査を受ける（同条第3項）",
+      "basis": "火災予防条例（東京都） 第五十六条の三",
+      "rule_ref": "src/rules/filings.ts",
+      "checked_scope": "該当の条",
+      "sources": [{ "label": "火災予防条例（東京都例規集）", "url": "https://www.reiki.metro.tokyo.lg.jp/reiki/reiki_honbun/g101RG00002311.html" }],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "dansui",
+      "status": "定めあり",
+      "title": "断水・減水の届出",
+      "deadline": "あらかじめ",
+      "scope": "水道の断水又は減水",
+      "target": "消防署長",
+      "basis": "火災予防条例（東京都） 第六十条第三号",
+      "rule_ref": "src/rules/filings.ts",
+      "checked_scope": "該当の条",
+      "sources": [{ "label": "火災予防条例（東京都例規集）", "url": "https://www.reiki.metro.tokyo.lg.jp/reiki/reiki_honbun/g101RG00002311.html" }],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "roten",
+      "status": "定めあり",
+      "title": "露店等の開設届",
+      "deadline": "あらかじめ",
+      "scope": "祭礼・縁日など多数の者の集合する催しで、火気使用器具等を使う露店",
+      "target": "消防署長",
+      "basis": "火災予防条例（東京都） 第六十条第五号",
+      "rule_ref": "src/rules/filings.ts",
+      "checked_scope": "該当の条",
+      "sources": [{ "label": "火災予防条例（東京都例規集）", "url": "https://www.reiki.metro.tokyo.lg.jp/reiki/reiki_honbun/g101RG00002311.html" }],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "shoryo-kikenbutsu",
+      "status": "定めあり",
+      "title": "少量危険物貯蔵取扱所設置届",
+      "deadline": "設置する日（工事を伴う場合は工事に着手する日）の10日前まで",
+      "scope": "少量危険物貯蔵取扱所を設置する",
+      "target": "消防署長",
+      "inspection": "貯蔵・取扱いを始める前に消防署長の検査を受ける（同条第4項）",
+      "basis": "火災予防条例（東京都） 第五十八条",
+      "rule_ref": "src/rules/filings.ts",
+      "checked_scope": "該当の条",
+      "note": "廃止したときは遅滞なく届け出る（同条第5項）",
+      "sources": [{ "label": "火災予防条例（東京都例規集）", "url": "https://www.reiki.metro.tokyo.lg.jp/reiki/reiki_honbun/g101RG00002311.html" }],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "koji-keikaku",
+      "status": "定めあり",
+      "title": "防火対象物工事等計画届",
+      "deadline": "工事に着手する日の7日前まで",
+      "scope": "指定防火対象物等の修繕・模様替え・用途変更など（建築確認を受けるものを除く）",
+      "target": "消防署長",
+      "basis": "火災予防条例（東京都） 第五十六条",
+      "rule_ref": "src/rules/filings.ts",
+      "checked_scope": "該当の条",
+      "sources": [{ "label": "火災予防条例（東京都例規集）", "url": "https://www.reiki.metro.tokyo.lg.jp/reiki/reiki_honbun/g101RG00002311.html" }],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "yosetsu",
+      "status": "定めなし",
+      "title": "溶接・溶断作業の届出",
+      "basis": "火災予防条例（東京都）",
+      "rule_ref": "src/rules/filings.ts",
+      "checked_scope": "該当の条",
+      "note": "確かめたのは届出の条で、条例の全文ではない。防火管理者の火気管理や、工事中の防火管理は別途必要",
+      "sources": [{ "label": "火災予防条例（東京都例規集）", "url": "https://www.reiki.metro.tokyo.lg.jp/reiki/reiki_honbun/g101RG00002311.html" }],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "kunren",
+      "status": "未確認",
+      "title": "消防訓練の通報",
+      "scope": "特定用途（飲食店・物販店・ホテル・病院など）の防火対象物なら、あらかじめ消防機関に通報する",
+      "target": "消防署長",
+      "basis": "消防法施行規則 第三条第十項・第十一項",
+      "rule_ref": "src/rules/filing-base.ts",
+      "checked_scope": "該当の条",
+      "note": "国の規則による通報（特定用途の防火対象物は、あらかじめ消防機関に通報）。東京都の条例・規則に別の定めがあるかは確かめていない",
+      "sources": [{ "label": "火災予防条例（東京都例規集）", "url": "https://www.reiki.metro.tokyo.lg.jp/reiki/reiki_honbun/g101RG00002311.html" }],
+      "checked": "2026-10-20"
+    }
+  ],
+  "unverified": [
+    { "item": "市町村コード", "reason": "総務省の一覧と突き合わせていない", "next": "総務省 全国地方公共団体コード" },
+    { "item": "消防署の一覧（名前・管轄・住所・電話番号）", "reason": "このリポジトリと東京版（shobo-soudan）に一覧がない", "next": "東京消防庁の公式サイト" },
+    { "item": "提出部数・様式の一覧のページ・電子申請の方法と対象", "reason": "東京版に「多くは東京消防庁の電子申請でも提出できる」とだけあり、出所の URL と確かめた日がない", "next": "東京消防庁の公式サイト" },
+    { "item": "各届出の様式の名称と番号", "reason": "判定のプログラムに様式の記載がない", "next": "火災予防条例施行規則（東京都）" },
+    { "item": "消防訓練の届出・通報の都の定め", "reason": "判定は国の規則（消防法施行規則第3条）だけによる", "next": "火災予防条例・同施行規則（東京都）" },
+    { "item": "火災予防条例の施行日（時点）", "reason": "既存の資料に記載がない", "next": "東京都例規集" },
+    { "item": "消防庁の担当課と電話番号", "reason": "既存の資料に記載がない", "next": "東京消防庁の公式サイト" },
+    { "item": "多摩地区の市町村の一覧", "reason": "既存の資料に「稲城市を除く多摩地区」とだけある（稲城市と島しょ部は管轄外）", "next": "東京消防庁の公式サイト" },
+    { "item": "煙火・道路工事の届出", "reason": "既存の資料に記載がない", "next": "火災予防条例（東京都） 第六十条" },
+    { "item": "溶接・溶断作業の届出が条例の全文で「定めなし」か", "reason": "届出の条だけを確かめた", "next": "火災予防条例（東京都）の全文" }
+  ]
+}

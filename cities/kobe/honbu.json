@@ -1,0 +1,272 @@
+{
+  "id": "kobe-city",
+  "name": "神戸市消防局",
+  "kind": "単独",
+  "prefecture": "兵庫県",
+  "municipalities": [
+    { "code": null, "name": "神戸市", "relation": "本体", "ordinance": "神戸市火災予防条例" }
+  ],
+  "contacts": [
+    { "role": "消防局（代表）", "tel": "078-333-0119" },
+    { "role": "消防局 査察課 設備指導第1係・第2係（新築・増築等の消防用設備等の設置と消防同意）", "tel": "078-325-8509" }
+  ],
+  "stations": {
+    "sources": [
+      { "label": "神戸市消防局 火災予防の手続きやご相談（2026-09-04 更新）", "url": "https://www.city.kobe.lg.jp/a92906/bosai/shobo/sasatsu/sasatsu-kankatsu.html" },
+      { "label": "消防局・消防署などの一覧（2026-08-31 更新）", "url": "https://www.city.kobe.lg.jp/a21572/bosai/shobo/outline/organization/syosyo.html" }
+    ],
+    "checked": "2026-10-20",
+    "list": [
+      { "name": "東灘消防署", "area": "東灘区", "address": "神戸市東灘区住吉東町5丁目2番1号", "tel": "078-843-0119" },
+      { "name": "灘消防署", "area": "灘区", "address": "神戸市灘区神ノ木通3丁目6番18号", "tel": "078-882-0119" },
+      { "name": "中央消防署", "area": "中央区（水上消防署の管轄を除く）", "address": "神戸市中央区小野柄通2丁目1番19号", "tel": "078-241-0119" },
+      { "name": "兵庫消防署", "area": "兵庫区", "address": "神戸市兵庫区荒田町1丁目21番1号", "tel": "078-512-0119" },
+      { "name": "北消防署", "area": "北区（北神分署の管轄を除く）", "address": "神戸市北区北五葉2丁目1番9号", "tel": "078-591-0119" },
+      { "name": "北消防署 北神分署", "area": "北区のうち有野町・有馬町・道場町・八多町・長尾町・藤原台など21町（北神管轄）", "address": "神戸市北区藤原台北町7丁目20番1号", "tel": "078-981-0119" },
+      { "name": "長田消防署", "area": "長田区", "address": "神戸市長田区北町3丁目4番8号", "tel": "078-578-0119" },
+      { "name": "須磨消防署", "area": "須磨区", "address": "神戸市須磨区中島町1丁目1番1号", "tel": "078-735-0119" },
+      { "name": "垂水消防署", "area": "垂水区", "address": "神戸市垂水区舞多聞東1丁目10番30号", "tel": "078-786-0119" },
+      { "name": "西消防署", "area": "西区", "address": "神戸市西区春日台5丁目1番10号", "tel": "078-961-0119" },
+      { "name": "水上消防署", "area": "中央区の小野浜町・新港町・波止場町・港島・港島中町・港島南町・神戸空港", "address": "神戸市中央区港島3丁目2番2号", "tel": "078-302-0119" }
+    ]
+  },
+  "ordinance": {
+    "name": "神戸市火災予防条例",
+    "rule_name": "神戸市火災予防規則",
+    "effective": "令和8年条例第67号まで反映（例規集）",
+    "sources": [
+      { "label": "神戸市火災予防条例（昭和37年4月条例第6号）", "url": "https://www1.g-reiki.net/city.kobe/reiki_honbun/k302RG00001158.html" },
+      { "label": "神戸市火災予防規則（昭和37年規則第34号）", "url": "https://www1.g-reiki.net/city.kobe/reiki_honbun/k302RG00001159.html" }
+    ],
+    "checked": "2026-10-20"
+  },
+  "submission": {
+    "copies": "提出部数の一般の定めは神戸市火災予防規則にない。少量危険物・指定可燃物等の届出（様式第21号）は正副各1通（規則第13条）",
+    "forms_page": "https://www.city.kobe.lg.jp/a92906/business/todokede/yousiki/kasaiyobo_jyorei.html",
+    "e_application": { "method": "未確認", "procedures": ["shiyo-kaishi", "kaki-setsubi", "saimono", "roten"] },
+    "sources": [
+      { "label": "神戸市火災予防規則（昭和37年規則第34号）", "url": "https://www1.g-reiki.net/city.kobe/reiki_honbun/k302RG00001159.html" },
+      { "label": "火災予防条例関係の手続き（様式・電子申請の対象、2026-08-05 更新）", "url": "https://www.city.kobe.lg.jp/a92906/business/todokede/yousiki/kasaiyobo_jyorei.html" },
+      { "label": "防火対象物関係の手続き（使用開始届・部分完成届、2026-10-09 更新）", "url": "https://www.city.kobe.lg.jp/a92906/business/todokede/yousiki/toukatuboukabousai.html" }
+    ],
+    "checked": "2026-10-20"
+  },
+  "filings": [
+    {
+      "procedure": "shiyo-kaishi",
+      "status": "定めあり",
+      "title": "防火対象物使用開始届",
+      "deadline": "使用開始の日の7日前まで",
+      "scope": "令別表第1に掲げる防火対象物（又はその部分）を新築・増築・改築・移転・修繕・模様替え・用途の変更をして使用する場合。消防局は、既存の建物をテナントとして使い始める場合も届け出るよう案内している",
+      "target": "消防長（窓口は管轄の消防署の査察係）",
+      "form": { "name": "防火対象物使用開始届出書", "number": "様式第9号", "url": "https://www.city.kobe.lg.jp/a92906/business/todokede/yousiki/toukatuboukabousai.html" },
+      "inspection": "使用開始前に消防長の検査を受ける（条例第52条第2項。消防法第17条の3の2の検査を受ける消防用設備等を除く）",
+      "basis": "神戸市火災予防条例 第52条第2項、神戸市火災予防規則 第12条第1項第9号・第14条第2項",
+      "rule_ref": "src/rules/cities/kobe.ts",
+      "checked_scope": "該当の条",
+      "note": "付近見取図・配置図・立面図・断面図・区画を記載した各階平面図・内装仕様書・消防用設備等の設計書を添える（規則第14条第2項）。工事を伴わない既存建物の使い始めが条文上の対象かは、管轄の消防署で確認する",
+      "sources": [
+        { "label": "神戸市火災予防条例（昭和37年4月条例第6号）", "url": "https://www1.g-reiki.net/city.kobe/reiki_honbun/k302RG00001158.html" },
+        { "label": "神戸市火災予防規則（昭和37年規則第34号）", "url": "https://www1.g-reiki.net/city.kobe/reiki_honbun/k302RG00001159.html" }
+      ],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "kaki-setsubi",
+      "status": "定めあり",
+      "title": "火を使用する設備等の設置届",
+      "deadline": "あらかじめ",
+      "scope": "条例第53条第1号〜第18号の設備。厨房設備は同一厨房室の入力の合計350kW以上、蓄電池設備は20kWh超、サウナ設備は個人が設ける簡易サウナ設備と個人の住居に設ける一般サウナ設備を除くもの",
+      "target": "消防長（窓口は管轄の消防署の査察係）",
+      "form": { "name": "炉・厨房設備等設置届出書", "number": "様式第10号" },
+      "basis": "神戸市火災予防条例 第53条、神戸市火災予防規則 第12条第1項",
+      "rule_ref": "src/rules/cities/kobe.ts",
+      "checked_scope": "該当の条",
+      "note": "変電設備・急速充電設備・発電設備・燃料電池発電設備・蓄電池設備は様式第12号",
+      "sources": [
+        { "label": "神戸市火災予防条例（昭和37年4月条例第6号）", "url": "https://www1.g-reiki.net/city.kobe/reiki_honbun/k302RG00001158.html" },
+        { "label": "神戸市火災予防規則（昭和37年規則第34号）", "url": "https://www1.g-reiki.net/city.kobe/reiki_honbun/k302RG00001159.html" }
+      ],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "kaen",
+      "status": "定めあり",
+      "title": "火災とまぎらわしい煙等を発するおそれのある行為の届出",
+      "deadline": "あらかじめ",
+      "scope": "火災とまぎらわしい煙又は火炎を発するおそれのある行為",
+      "target": "所轄消防署長",
+      "form": { "name": "火災とまぎらわしい煙又は火炎を発するおそれのある行為の届出書", "number": "様式第15号" },
+      "basis": "神戸市火災予防条例 第54条第1項第1号、神戸市火災予防規則 第12条第1項第15号・第2項",
+      "rule_ref": "src/rules/cities/kobe.ts",
+      "checked_scope": "該当の条",
+      "note": "口頭で届け出ることもできる（規則第12条第2項）",
+      "sources": [
+        { "label": "神戸市火災予防条例（昭和37年4月条例第6号）", "url": "https://www1.g-reiki.net/city.kobe/reiki_honbun/k302RG00001158.html" },
+        { "label": "神戸市火災予防規則（昭和37年規則第34号）", "url": "https://www1.g-reiki.net/city.kobe/reiki_honbun/k302RG00001159.html" }
+      ],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "enka",
+      "status": "定めあり",
+      "title": "煙火の届出",
+      "deadline": "あらかじめ",
+      "target": "所轄消防署長",
+      "basis": "神戸市火災予防条例 第54条",
+      "checked_scope": "該当の条",
+      "sources": [{ "label": "神戸市火災予防条例（昭和37年4月条例第6号）", "url": "https://www1.g-reiki.net/city.kobe/reiki_honbun/k302RG00001158.html" }],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "saimono",
+      "status": "定めあり",
+      "title": "催物開催届",
+      "deadline": "あらかじめ",
+      "scope": "劇場等以外の建築物その他の工作物で演劇・映画などの催物を開く場合に必要。物品販売だけなら対象か所轄に確認する",
+      "target": "所轄消防署長",
+      "form": { "name": "催物開催届出書", "number": "様式第17号" },
+      "basis": "神戸市火災予防条例 第54条第1項第3号・第2項、神戸市火災予防規則 第12条第1項第17号・第3項",
+      "rule_ref": "src/rules/cities/kobe.ts",
+      "checked_scope": "該当の条",
+      "note": "建物の管理権原者と協議して定めた避難に関する計画書を添える（条例第54条第2項）。学校その他公共団体の催物は、所轄消防署長が認めれば口頭でよい（規則第12条第3項）",
+      "sources": [
+        { "label": "神戸市火災予防条例（昭和37年4月条例第6号）", "url": "https://www1.g-reiki.net/city.kobe/reiki_honbun/k302RG00001158.html" },
+        { "label": "神戸市火災予防規則（昭和37年規則第34号）", "url": "https://www1.g-reiki.net/city.kobe/reiki_honbun/k302RG00001159.html" }
+      ],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "dansui",
+      "status": "定めあり",
+      "title": "水道断水・減水の届出",
+      "deadline": "あらかじめ",
+      "scope": "水道の断水又は減水",
+      "target": "所轄消防署長",
+      "form": { "name": "水道断水・減水届出書", "number": "様式第19号" },
+      "basis": "神戸市火災予防条例 第54条第1項第5号、神戸市火災予防規則 第12条第1項第19号",
+      "rule_ref": "src/rules/cities/kobe.ts",
+      "checked_scope": "該当の条",
+      "sources": [
+        { "label": "神戸市火災予防条例（昭和37年4月条例第6号）", "url": "https://www1.g-reiki.net/city.kobe/reiki_honbun/k302RG00001158.html" },
+        { "label": "神戸市火災予防規則（昭和37年規則第34号）", "url": "https://www1.g-reiki.net/city.kobe/reiki_honbun/k302RG00001159.html" }
+      ],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "doro-koji",
+      "status": "定めあり",
+      "title": "道路の工事などの届出",
+      "deadline": "あらかじめ",
+      "scope": "消防隊の通行など消防活動に支障を及ぼすおそれのある道路使用など",
+      "target": "所轄消防署長",
+      "basis": "神戸市火災予防条例 第54条第1項第6号",
+      "checked_scope": "該当の条",
+      "sources": [{ "label": "神戸市火災予防条例（昭和37年4月条例第6号）", "url": "https://www1.g-reiki.net/city.kobe/reiki_honbun/k302RG00001158.html" }],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "roten",
+      "status": "定めあり",
+      "title": "露店等の開設届",
+      "deadline": "あらかじめ",
+      "scope": "祭礼・縁日など多数の者の集合する催しで、対象火気器具等を使う露店",
+      "target": "所轄消防署長",
+      "form": { "name": "露店等の開設届出書", "number": "様式第20号の2" },
+      "basis": "神戸市火災予防条例 第54条第1項第7号、神戸市火災予防規則 第12条第1項第20号の2",
+      "rule_ref": "src/rules/cities/kobe.ts",
+      "checked_scope": "該当の条",
+      "sources": [
+        { "label": "神戸市火災予防条例（昭和37年4月条例第6号）", "url": "https://www1.g-reiki.net/city.kobe/reiki_honbun/k302RG00001158.html" },
+        { "label": "神戸市火災予防規則（昭和37年規則第34号）", "url": "https://www1.g-reiki.net/city.kobe/reiki_honbun/k302RG00001159.html" }
+      ],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "shoryo-kikenbutsu",
+      "status": "定めあり",
+      "title": "少量危険物・指定可燃物等の貯蔵・取扱いの届出",
+      "deadline": "あらかじめ",
+      "scope": "指定数量の5分の1以上指定数量未満の危険物（少量危険物）又は指定可燃物等を貯蔵し、又は取り扱う。個人の住居でも下限は5分の1",
+      "target": "所轄消防署長",
+      "form": { "name": "少量危険物・指定可燃物等貯蔵・取扱設置(変更)届出書", "number": "様式第21号" },
+      "basis": "神戸市火災予防条例 第55条、神戸市火災予防規則 第12条第1項第21号・第13条",
+      "rule_ref": "src/rules/cities/kobe.ts",
+      "checked_scope": "該当の条",
+      "note": "届出書は正副各1通（規則第13条第1項）。廃止するときも届け出る（条例第55条第3項、様式第22号）。消防長が指定する区域で10日以内に限り屋外で貯蔵するときは不要（条例第55条第2項）",
+      "sources": [
+        { "label": "神戸市火災予防条例（昭和37年4月条例第6号）", "url": "https://www1.g-reiki.net/city.kobe/reiki_honbun/k302RG00001158.html" },
+        { "label": "神戸市火災予防規則（昭和37年規則第34号）", "url": "https://www1.g-reiki.net/city.kobe/reiki_honbun/k302RG00001159.html" }
+      ],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "koji",
+      "status": "定めあり",
+      "title": "消防用設備等の工事計画書の届出",
+      "deadline": "着手の10日前まで",
+      "scope": "消防用設備等の設置工事（条例第56条の3）",
+      "target": "消防長（窓口は管轄の消防署の査察係）",
+      "form": { "name": "工事計画書", "number": "様式第28号" },
+      "basis": "神戸市火災予防条例 第52条第1項・第56条の2・第56条の3、神戸市火災予防規則 第12条第1項第8号・第27号・第28号",
+      "rule_ref": "src/rules/cities/kobe.ts",
+      "checked_scope": "該当の条",
+      "note": "工事計画そのものの届出は条例にない。消防長が指定する天井裏の配管部分や令第8条の区画などが完成したら部分完成届（様式第8号、条例第52条第1項）、建築確認の申請に伴って消防用設備等を設けるなら確認の申請の際に設置計画届（様式第27号、条例第56条の2）",
+      "sources": [
+        { "label": "神戸市火災予防条例（昭和37年4月条例第6号）", "url": "https://www1.g-reiki.net/city.kobe/reiki_honbun/k302RG00001158.html" },
+        { "label": "神戸市火災予防規則（昭和37年規則第34号）", "url": "https://www1.g-reiki.net/city.kobe/reiki_honbun/k302RG00001159.html" }
+      ],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "yosetsu",
+      "status": "定めなし",
+      "title": "溶接・溶断作業の届出",
+      "basis": "神戸市火災予防条例 第54条",
+      "rule_ref": "src/rules/cities/kobe.ts",
+      "checked_scope": "該当の条",
+      "note": "確かめたのは届出の条で、条例の全文ではない。可燃物のある場所での溶接作業は火災予防上必要な措置が要る（条例第29条第3項）",
+      "sources": [{ "label": "神戸市火災予防条例（昭和37年4月条例第6号）", "url": "https://www1.g-reiki.net/city.kobe/reiki_honbun/k302RG00001158.html" }],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "kunren",
+      "status": "定めなし",
+      "title": "消防訓練の届出",
+      "basis": "消防法施行規則 第三条第十項・第十一項",
+      "rule_ref": "src/rules/filing-base.ts",
+      "checked_scope": "該当の条",
+      "note": "条例にあるのは統括防火管理者の全体訓練の届出（条例第50条の6・第51条の4）だけ。それ以外の訓練は国の規則による通報（特定用途の防火対象物は、あらかじめ消防機関に通報）",
+      "sources": [{ "label": "神戸市火災予防条例（昭和37年4月条例第6号）", "url": "https://www1.g-reiki.net/city.kobe/reiki_honbun/k302RG00001158.html" }],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "kunren-tokatsu",
+      "status": "定めあり",
+      "title": "自衛消防訓練届（統括防火管理者の全体訓練）",
+      "deadline": "あらかじめ",
+      "scope": "統括防火管理者を置く防火対象物で、建物全体の消火・通報・避難の訓練（年2回以上）を行うときは、統括防火管理者が訓練計画を届け出る",
+      "target": "所轄消防署長",
+      "form": { "name": "自衛消防訓練届出書", "number": "様式第5号" },
+      "basis": "神戸市火災予防条例 第50条の6・第51条の4、神戸市火災予防規則 第12条第1項第5号",
+      "rule_ref": "src/rules/cities/kobe.ts",
+      "checked_scope": "該当の条",
+      "sources": [
+        { "label": "神戸市火災予防条例（昭和37年4月条例第6号）", "url": "https://www1.g-reiki.net/city.kobe/reiki_honbun/k302RG00001158.html" },
+        { "label": "神戸市火災予防規則（昭和37年規則第34号）", "url": "https://www1.g-reiki.net/city.kobe/reiki_honbun/k302RG00001159.html" }
+      ],
+      "checked": "2026-10-20"
+    }
+  ],
+  "unverified": [
+    { "item": "市町村コード", "reason": "総務省の一覧と突き合わせていない", "next": "総務省 全国地方公共団体コード" },
+    { "item": "工事を伴わない既存建物の使い始めが使用開始届の条文上の対象か", "reason": "条例第52条第2項は「新築等をして使用しようとする者」。消防局の案内は既存の建物も対象としている", "next": "神戸市消防局 査察課" },
+    { "item": "「あらかじめ」の届出の日数の目安", "reason": "規則にも公式ページにも日数の記載がない", "next": "管轄の消防署の査察係" },
+    { "item": "消防局 予防部 予防課の電話番号", "reason": "公式ページで確かめられなかった", "next": "神戸市消防局の公式サイト" },
+    { "item": "少量危険物の届出の電子申請の可否", "reason": "火災予防条例関係の手続きのページの表に行がない", "next": "神戸市消防局の公式サイト" },
+    { "item": "市外の消防事務の受託の有無", "reason": "確かめたページに記載がない（受託していないと断定はしていない）", "next": "神戸市消防局" },
+    { "item": "電子申請の方法の区分", "reason": "既存の資料に申請システムの名前がない", "next": "https://www.city.kobe.lg.jp/a92906/business/todokede/yousiki/kasaiyobo_jyorei.html" },
+    { "item": "煙火の届出の号番号、煙火・道路の届出の様式", "reason": "既存の資料に記載がない", "next": "神戸市火災予防条例 第54条、神戸市火災予防規則 第12条" },
+    { "item": "溶接・溶断作業・消防訓練の届出が条例の全文で「定めなし」か", "reason": "届出の条だけを確かめた", "next": "神戸市火災予防条例の全文" }
+  ]
+}

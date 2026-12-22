@@ -1,0 +1,219 @@
+{
+  "id": "sendai-city",
+  "name": "仙台市消防局",
+  "kind": "単独",
+  "prefecture": "宮城県",
+  "municipalities": [
+    { "code": null, "name": "仙台市", "relation": "本体", "ordinance": "仙台市火災予防条例" }
+  ],
+  "contacts": [
+    { "role": "消防局 予防部 規制指導課（消防局の代表。火災予防条例の届出・制度全般）", "tel": "022-234-1111" }
+  ],
+  "stations": {
+    "sources": [
+      { "label": "仙台市消防局 署所の配置（2025-08-01 更新）", "url": "https://www.city.sendai.jp/kikakukoho/kurashi/anzen/shobo/shobokyoku/haichi.html" },
+      { "label": "少量危険物・指定可燃物の届出（各署の電話番号、2025-02-13 更新）", "url": "https://www.city.sendai.jp/yobo-shido/download/bunyabetsu/bosai/kikenbutsu/shoryo/index.html" }
+    ],
+    "checked": "2026-10-20",
+    "list": [
+      { "name": "青葉消防署", "area": "青葉区の一部（宮城消防署の管轄を除く）", "address": "仙台市青葉区堤通雨宮町2番15号", "tel": "022-234-1121" },
+      { "name": "宮城野消防署", "area": "宮城野区", "address": "仙台市宮城野区苦竹三丁目6番1号", "tel": "022-284-9211" },
+      { "name": "若林消防署", "area": "若林区", "address": "仙台市若林区遠見塚二丁目25番20号", "tel": "022-282-0119", "yobo_tel": "022-282-0116" },
+      { "name": "太白消防署", "area": "太白区", "address": "仙台市太白区山田北前町15番1号", "tel": "022-244-1119" },
+      { "name": "泉消防署", "area": "泉区", "address": "仙台市泉区将監四丁目4番1号", "tel": "022-373-0119" },
+      { "name": "宮城消防署", "area": "青葉区の一部（境界は要確認）", "address": "仙台市青葉区落合二丁目15番1号", "tel": "022-392-8119" }
+    ]
+  },
+  "ordinance": {
+    "name": "仙台市火災予防条例",
+    "rule_name": "仙台市火災予防規則",
+    "effective": "例規集の内容現在 令和8年7月8日",
+    "sources": [
+      { "label": "仙台市火災予防条例（昭和48年条例第4号。例規検索で開く）", "url": "https://kra600.legal-square.com/HAS-Shohin/page/SJSrbLogin.jsf" },
+      { "label": "仙台市火災予防規則（昭和48年規則第27号。例規検索で開く）", "url": "https://kra600.legal-square.com/HAS-Shohin/page/SJSrbLogin.jsf" }
+    ],
+    "checked": "2026-10-20"
+  },
+  "submission": {
+    "copies": "正本の部数は未確認。副本の提出は任意で、返却は書面で出した場合だけ",
+    "forms_page": null,
+    "e_application": { "method": "独自システム", "procedures": ["shiyo-kaishi", "kaki-setsubi", "saimono", "roten", "shoryo-kikenbutsu"] },
+    "sources": [
+      { "label": "防火対象物使用開始届出書（2026-02-10 更新）", "url": "https://www.city.sendai.jp/yobo-shido/download/bunyabetsu/bosai/kasai/kaishi.html" },
+      { "label": "火を使用する設備等の設置届出書（2026-04-02 更新）", "url": "https://www.city.sendai.jp/yobo-shido/download/bunyabetsu/bosai/kasai/setsubi.html" }
+    ],
+    "checked": "2026-10-20"
+  },
+  "filings": [
+    {
+      "procedure": "shiyo-kaishi",
+      "status": "定めあり",
+      "title": "防火対象物使用開始届",
+      "deadline": "使用開始の日の7日前まで",
+      "scope": "仙台市火災予防規則第10条で定める防火対象物だけ（用途ごとに延べ面積・収容人員の基準がある）",
+      "target": "所轄消防署長",
+      "form": { "name": "防火対象物使用開始届出書", "number": "別記様式第3号", "url": "https://www.city.sendai.jp/yobo-shido/download/bunyabetsu/bosai/kasai/kaishi.html" },
+      "basis": "仙台市火災予防条例 第55条、仙台市火災予防規則 第10条・第11条第1号",
+      "rule_ref": "src/rules/cities/sendai.ts",
+      "checked_scope": "該当の条",
+      "note": "届け出た事項の変更は別記様式第4号。郵送の使用開始届は受け付けない（消防局の案内）",
+      "sources": [
+        { "label": "仙台市火災予防条例（昭和48年条例第4号。例規検索で開く）", "url": "https://kra600.legal-square.com/HAS-Shohin/page/SJSrbLogin.jsf" },
+        { "label": "仙台市火災予防規則（昭和48年規則第27号。例規検索で開く）", "url": "https://kra600.legal-square.com/HAS-Shohin/page/SJSrbLogin.jsf" }
+      ],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "kaki-setsubi",
+      "status": "定めあり",
+      "title": "火を使用する設備等の設置届",
+      "deadline": "あらかじめ",
+      "scope": "条例第56条第1号〜第15号の設備。厨房設備は同一厨房室の入力の合計350kW以上、蓄電池設備は20kWh超、サウナ設備は個人が設ける簡易サウナ設備と個人の住居に設ける一般サウナ設備を除くもの",
+      "target": "所轄消防署長",
+      "form": { "name": "火を使用する設備等の設置届出書", "number": "別記様式第5号", "url": "https://www.city.sendai.jp/yobo-shido/download/bunyabetsu/bosai/kasai/setsubi.html" },
+      "basis": "仙台市火災予防条例 第56条、仙台市火災予防規則 第11条",
+      "rule_ref": "src/rules/cities/sendai.ts",
+      "checked_scope": "該当の条",
+      "note": "様式は第1号〜第8号の2の設備が第5号、第9号〜第13号が第6号、ネオン管灯設備が第7号、気球が第8号。届け出た事項を変えるときも届け出る（条例第56条後段）",
+      "sources": [
+        { "label": "仙台市火災予防条例（昭和48年条例第4号。例規検索で開く）", "url": "https://kra600.legal-square.com/HAS-Shohin/page/SJSrbLogin.jsf" },
+        { "label": "仙台市火災予防規則（昭和48年規則第27号。例規検索で開く）", "url": "https://kra600.legal-square.com/HAS-Shohin/page/SJSrbLogin.jsf" }
+      ],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "kaen",
+      "status": "定めあり",
+      "title": "火災とまぎらわしい煙等を発するおそれのある行為の届出",
+      "deadline": "あらかじめ",
+      "scope": "たき火を含む、火災とまぎらわしい煙又は火炎を発するおそれのある行為",
+      "target": "所轄消防署長",
+      "form": { "name": null, "number": "別記様式第9号" },
+      "basis": "仙台市火災予防条例 第57条第1号、仙台市火災予防規則 第11条第7号",
+      "rule_ref": "src/rules/cities/sendai.ts",
+      "checked_scope": "該当の条",
+      "note": "文書で届け出るいとまがないときは口頭でよい（規則第11条ただし書）",
+      "sources": [
+        { "label": "仙台市火災予防条例（昭和48年条例第4号。例規検索で開く）", "url": "https://kra600.legal-square.com/HAS-Shohin/page/SJSrbLogin.jsf" },
+        { "label": "仙台市火災予防規則（昭和48年規則第27号。例規検索で開く）", "url": "https://kra600.legal-square.com/HAS-Shohin/page/SJSrbLogin.jsf" }
+      ],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "saimono",
+      "status": "定めあり",
+      "title": "催物開催届",
+      "deadline": "あらかじめ",
+      "scope": "劇場等以外の建築物その他の工作物で演劇・映画などの催物を開く場合に必要。一時的な物品販売だけなら対象か所轄に確認する",
+      "target": "所轄消防署長",
+      "form": { "name": "催物開催届出書", "number": "別記様式第11号", "url": "https://www.city.sendai.jp/yobo-shido/download/bunyabetsu/bosai/kasai/kaisai.html" },
+      "basis": "仙台市火災予防条例 第57条第3号、仙台市火災予防規則 第11条第9号",
+      "rule_ref": "src/rules/cities/sendai.ts",
+      "checked_scope": "該当の条",
+      "note": "客席を設ける場合は、客席・避難通路・消防用設備等の配置図も添える（仙台市消防局の案内）",
+      "sources": [
+        { "label": "仙台市火災予防条例（昭和48年条例第4号。例規検索で開く）", "url": "https://kra600.legal-square.com/HAS-Shohin/page/SJSrbLogin.jsf" },
+        { "label": "仙台市火災予防規則（昭和48年規則第27号。例規検索で開く）", "url": "https://kra600.legal-square.com/HAS-Shohin/page/SJSrbLogin.jsf" }
+      ],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "dansui",
+      "status": "定めあり",
+      "title": "水道供給の停止・制限の届出",
+      "deadline": "あらかじめ",
+      "scope": "水道供給の停止又は制限",
+      "target": "所轄消防署長",
+      "form": { "name": null, "number": "別記様式第12号" },
+      "basis": "仙台市火災予防条例 第57条第4号、仙台市火災予防規則 第11条第10号",
+      "rule_ref": "src/rules/cities/sendai.ts",
+      "checked_scope": "該当の条",
+      "sources": [
+        { "label": "仙台市火災予防条例（昭和48年条例第4号。例規検索で開く）", "url": "https://kra600.legal-square.com/HAS-Shohin/page/SJSrbLogin.jsf" },
+        { "label": "仙台市火災予防規則（昭和48年規則第27号。例規検索で開く）", "url": "https://kra600.legal-square.com/HAS-Shohin/page/SJSrbLogin.jsf" }
+      ],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "roten",
+      "status": "定めあり",
+      "title": "露店等の開設届",
+      "deadline": "あらかじめ",
+      "scope": "祭礼・縁日・花火大会・展示会など多数の者の集合する催しで、対象火気器具等を使う露店・屋台",
+      "target": "所轄消防署長",
+      "form": { "name": "露店等の開設届出書", "number": "別記様式第14号", "url": "https://www.city.sendai.jp/yobo-shido/download/bunyabetsu/bosai/kasai/rotennado.html" },
+      "basis": "仙台市火災予防条例 第57条第6号、仙台市火災予防規則 第11条第12号",
+      "rule_ref": "src/rules/cities/sendai.ts",
+      "checked_scope": "該当の条",
+      "sources": [
+        { "label": "仙台市火災予防条例（昭和48年条例第4号。例規検索で開く）", "url": "https://kra600.legal-square.com/HAS-Shohin/page/SJSrbLogin.jsf" },
+        { "label": "仙台市火災予防規則（昭和48年規則第27号。例規検索で開く）", "url": "https://kra600.legal-square.com/HAS-Shohin/page/SJSrbLogin.jsf" }
+      ],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "shoryo-kikenbutsu",
+      "status": "定めあり",
+      "title": "少量危険物・指定可燃物の貯蔵・取扱いの届出",
+      "deadline": "あらかじめ",
+      "scope": "指定数量の5分の1以上（個人の住居では2分の1以上）指定数量未満の危険物、又は別表第三の数量の5倍以上などの指定可燃物を貯蔵し、又は取り扱う",
+      "target": "所轄消防署長",
+      "form": { "name": null, "number": "危険物は別記様式第16号、指定可燃物は別記様式第17号", "url": "https://www.city.sendai.jp/yobo-shido/download/bunyabetsu/bosai/kikenbutsu/shoryo/index.html" },
+      "basis": "仙台市火災予防条例 第58条、仙台市火災予防規則 第11条第14号・第15号",
+      "rule_ref": "src/rules/cities/sendai.ts",
+      "checked_scope": "該当の条",
+      "note": "届け出た事項を変えるときも届け出る（条例第58条第1項後段、様式第18号・第19号）。廃止したときは遅滞なく届け出る（条例第58条第2項、様式第20号・第21号）",
+      "sources": [
+        { "label": "仙台市火災予防条例（昭和48年条例第4号。例規検索で開く）", "url": "https://kra600.legal-square.com/HAS-Shohin/page/SJSrbLogin.jsf" },
+        { "label": "仙台市火災予防規則（昭和48年規則第27号。例規検索で開く）", "url": "https://kra600.legal-square.com/HAS-Shohin/page/SJSrbLogin.jsf" }
+      ],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "koji",
+      "status": "定めなし",
+      "title": "工事計画の届出",
+      "basis": "仙台市火災予防条例 第55条後段・第56条",
+      "rule_ref": "src/rules/cities/sendai.ts",
+      "checked_scope": "該当の条",
+      "note": "確かめたのは届出の条で、条例の全文ではない。使用開始届で届け出た事項を変えるなら変更の届出（7日前まで、別記様式第4号）、火を使用する設備等を設けるなら設置届（あらかじめ）が要る",
+      "sources": [{ "label": "仙台市火災予防条例（昭和48年条例第4号。例規検索で開く）", "url": "https://kra600.legal-square.com/HAS-Shohin/page/SJSrbLogin.jsf" }],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "yosetsu",
+      "status": "定めなし",
+      "title": "溶接・溶断作業の届出",
+      "basis": "仙台市火災予防条例 第57条",
+      "rule_ref": "src/rules/cities/sendai.ts",
+      "checked_scope": "該当の条",
+      "note": "確かめたのは届出の条で、条例の全文ではない。溶接作業等は引火性・爆発性・可燃性の物品の付近でしてはならない（条例第30条）。防火管理者の火気管理も別途必要",
+      "sources": [{ "label": "仙台市火災予防条例（昭和48年条例第4号。例規検索で開く）", "url": "https://kra600.legal-square.com/HAS-Shohin/page/SJSrbLogin.jsf" }],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "kunren",
+      "status": "定めなし",
+      "title": "消防訓練の届出",
+      "basis": "消防法施行規則 第三条第十項・第十一項",
+      "rule_ref": "src/rules/filing-base.ts",
+      "checked_scope": "該当の条",
+      "note": "条例に定めはなく、国の規則による通報（特定用途の防火対象物は、あらかじめ消防機関に通報）",
+      "sources": [{ "label": "仙台市火災予防条例（昭和48年条例第4号。例規検索で開く）", "url": "https://kra600.legal-square.com/HAS-Shohin/page/SJSrbLogin.jsf" }],
+      "checked": "2026-10-20"
+    }
+  ],
+  "unverified": [
+    { "item": "市町村コード", "reason": "総務省の一覧と突き合わせていない", "next": "総務省 全国地方公共団体コード" },
+    { "item": "青葉消防署と宮城消防署の管轄の境界", "reason": "「署所の配置」は地図の画像で、文章の記載がない", "next": "仙台市消防局" },
+    { "item": "規則第10条第7号の「省令第4条の2の3」", "reason": "消防法施行規則のことと読めるが、略称の定義の箇所を確かめていない", "next": "仙台市火災予防規則" },
+    { "item": "一時的な物品販売が催物の届出に当たるか", "reason": "一時使用の届出の条はなく、催物（第57条第3号）に当たるかは所轄の判断", "next": "所轄の消防署" },
+    { "item": "「あらかじめ」の届出の日数の目安", "reason": "案内ページに日数の記載がなく、火災予防規程（消防局告示第1号）を読んでいない", "next": "仙台市消防局の火災予防規程" },
+    { "item": "せんだいオンライン申請サービスの手続ごとの URL", "reason": "確かめていない", "next": "せんだいオンライン申請サービス" },
+    { "item": "各消防署の予防課の直通番号", "reason": "公式ページに載っていたのは若林消防署だけ", "next": "各消防署のページ" },
+    { "item": "規制指導課の直通番号", "reason": "案内ページの問い合わせ先が消防局の代表番号と同じ", "next": "仙台市消防局" },
+    { "item": "書面で出すときの正本の部数と、様式の一覧のページ", "reason": "既存の資料に記載がない", "next": "仙台市消防局の公式サイト" },
+    { "item": "煙火・道路工事の届出の期限と様式", "reason": "既存の資料に条番号と期限の記載がない", "next": "仙台市火災予防条例 第57条、仙台市火災予防規則 第11条" },
+    { "item": "溶接・溶断作業・消防訓練・工事計画の届出が条例の全文で「定めなし」か", "reason": "届出の条だけを確かめた", "next": "仙台市火災予防条例の全文" }
+  ]
+}

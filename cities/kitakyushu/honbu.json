@@ -1,0 +1,197 @@
+{
+  "id": "kitakyushu-city",
+  "name": "北九州市消防局",
+  "kind": "単独",
+  "prefecture": "福岡県",
+  "municipalities": [
+    { "code": null, "name": "北九州市", "relation": "本体", "ordinance": "北九州市火災予防条例" }
+  ],
+  "contacts": [
+    { "role": "消防局 予防部 指導課（火災予防条例・様式のページの担当）", "tel": "093-582-3812" },
+    { "role": "消防局 予防部 予防課", "tel": "093-582-3836" }
+  ],
+  "stations": {
+    "sources": [
+      { "label": "北九州市 消防局（組織・電話番号、各署の住所・電話、2026-04-09 更新）", "url": "https://www.city.kitakyushu.lg.jp/contents/924_01779.html" },
+      { "label": "北九州市消防本部及び消防署の設置等に関する条例 別表（例規検索で開く）", "url": "https://krq002.legal-square.com/HAS-Shohin/page/SJSrbLogin.jsf" }
+    ],
+    "checked": "2026-10-20",
+    "list": [
+      { "name": "門司消防署", "area": "門司区", "address": "北九州市門司区大里東一丁目4番10号", "tel": "093-372-0119" },
+      { "name": "小倉北消防署", "area": "小倉北区", "address": "北九州市小倉北区大手町8番38号", "tel": "093-582-0119" },
+      { "name": "小倉南消防署", "area": "小倉南区", "address": "北九州市小倉南区若園五丁目1番3号", "tel": "093-951-0119" },
+      { "name": "若松消防署", "area": "若松区", "address": "北九州市若松区桜町1番28号", "tel": "093-752-0119" },
+      { "name": "八幡東消防署", "area": "八幡東区", "address": "北九州市八幡東区大谷一丁目3番1号", "tel": "093-663-0119" },
+      { "name": "八幡西消防署", "area": "八幡西区", "address": "北九州市八幡西区相生町19番19号", "tel": "093-622-0119" },
+      { "name": "戸畑消防署", "area": "戸畑区", "address": "北九州市戸畑区新池二丁目1番15号", "tel": "093-861-0119" }
+    ]
+  },
+  "ordinance": {
+    "name": "北九州市火災予防条例",
+    "rule_name": "北九州市火災予防規則",
+    "effective": "例規集の内容現在 令和8年8月31日",
+    "sources": [
+      { "label": "北九州市火災予防条例（昭和48年条例第49号。例規検索で開く）", "url": "https://krq002.legal-square.com/HAS-Shohin/page/SJSrbLogin.jsf" },
+      { "label": "北九州市火災予防規則（昭和49年規則第4号。例規検索で開く）", "url": "https://krq002.legal-square.com/HAS-Shohin/page/SJSrbLogin.jsf" }
+    ],
+    "checked": "2026-10-20"
+  },
+  "submission": {
+    "copies": "窓口に持参する場合は2部（消防局の様式のページ）。北九州市火災予防規則に部数の定めはない",
+    "forms_page": "https://www.city.kitakyushu.lg.jp/shoubou/file_0260.html",
+    "e_application": { "method": "未確認", "procedures": ["shiyo-kaishi", "kaki-setsubi", "saimono", "roten", "dansui"] },
+    "sources": [{ "label": "火災予防に関する様式（防火管理・火災予防条例、2026-07-08 更新）", "url": "https://www.city.kitakyushu.lg.jp/shoubou/file_0260.html" }],
+    "checked": "2026-10-20"
+  },
+  "filings": [
+    {
+      "procedure": "shiyo-kaishi",
+      "status": "定めあり",
+      "title": "防火対象物使用開始届",
+      "deadline": "使用開始の日の7日前まで",
+      "scope": "令別表第一の防火対象物（(19)項・(20)項を除く）を新築・改築等によりそれぞれの用途に使用する場合に必要",
+      "target": "所轄消防署長",
+      "form": { "name": "防火対象物使用開始届出書", "number": null },
+      "basis": "北九州市火災予防条例 第65条",
+      "rule_ref": "src/rules/cities/kitakyushu.ts",
+      "checked_scope": "該当の条",
+      "note": "条文は「新築、改築等によりそれぞれの用途に使用しようとする者」。既存の建物に入居する場合の扱いは所轄の消防署予防課に確認する。窓口に出す場合は2部（消防局の様式ページの案内）。電子申請もできる",
+      "sources": [{ "label": "北九州市火災予防条例（昭和48年条例第49号。例規検索で開く）", "url": "https://krq002.legal-square.com/HAS-Shohin/page/SJSrbLogin.jsf" }],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "kaki-setsubi",
+      "status": "定めあり",
+      "title": "火を使用する設備等の設置の届出",
+      "deadline": "あらかじめ",
+      "scope": "条例第67条第1号〜第15号の設備。厨房設備は同一厨房室の入力の合計350kW以上、蓄電池設備は20kWh超、サウナ設備は個人が設ける簡易サウナ設備と個人の住居に設ける一般サウナ設備を除くもの",
+      "target": "所轄消防署長",
+      "form": { "name": "火を使用する設備等の設置届出書", "number": null },
+      "basis": "北九州市火災予防条例 第67条",
+      "rule_ref": "src/rules/cities/kitakyushu.ts",
+      "checked_scope": "該当の条",
+      "sources": [{ "label": "北九州市火災予防条例（昭和48年条例第49号。例規検索で開く）", "url": "https://krq002.legal-square.com/HAS-Shohin/page/SJSrbLogin.jsf" }],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "kaen",
+      "status": "定めあり",
+      "title": "火災と紛らわしい煙又は火炎を発生させるおそれのある行為の届出",
+      "deadline": "あらかじめ",
+      "scope": "たき火を含む、火災と紛らわしい煙又は火炎を発生させるおそれのある行為",
+      "target": "所轄消防署長",
+      "basis": "北九州市火災予防条例 第72条第1項第1号",
+      "rule_ref": "src/rules/cities/kitakyushu.ts",
+      "checked_scope": "該当の条",
+      "note": "規則に提出期限の日数の定めはない。何日前までに出すかは所轄の消防署予防課に確認する",
+      "sources": [{ "label": "北九州市火災予防条例（昭和48年条例第49号。例規検索で開く）", "url": "https://krq002.legal-square.com/HAS-Shohin/page/SJSrbLogin.jsf" }],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "saimono",
+      "status": "定めあり",
+      "title": "催物の開催の届出",
+      "deadline": "あらかじめ",
+      "scope": "劇場等以外の建築物その他の工作物で演劇・映画その他の催物を開く場合に必要。物品販売だけなら対象か所轄に確認する",
+      "target": "所轄消防署長",
+      "form": { "name": "催物の開催届出書", "number": null },
+      "basis": "北九州市火災予防条例 第72条第1項第3号",
+      "rule_ref": "src/rules/cities/kitakyushu.ts",
+      "checked_scope": "該当の条",
+      "note": "規則に提出期限の日数の定めはない。何日前までに出すかは所轄の消防署予防課に確認する",
+      "sources": [{ "label": "北九州市火災予防条例（昭和48年条例第49号。例規検索で開く）", "url": "https://krq002.legal-square.com/HAS-Shohin/page/SJSrbLogin.jsf" }],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "dansui",
+      "status": "定めあり",
+      "title": "水道の断水・減水の届出",
+      "deadline": "あらかじめ",
+      "scope": "水道の断水又は減水",
+      "target": "所轄消防署長",
+      "form": { "name": "水道断・減水届出書", "number": null },
+      "basis": "北九州市火災予防条例 第72条第1項第4号",
+      "rule_ref": "src/rules/cities/kitakyushu.ts",
+      "checked_scope": "該当の条",
+      "note": "規則に提出期限の日数の定めはない。何日前までに出すかは所轄の消防署予防課に確認する",
+      "sources": [{ "label": "北九州市火災予防条例（昭和48年条例第49号。例規検索で開く）", "url": "https://krq002.legal-square.com/HAS-Shohin/page/SJSrbLogin.jsf" }],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "roten",
+      "status": "定めあり",
+      "title": "露店等の開設の届出",
+      "deadline": "あらかじめ",
+      "scope": "祭礼・縁日・花火大会・展示会など多数の者の集合する催しで、対象火気器具等を使う露店",
+      "target": "所轄消防署長",
+      "form": { "name": "露店等の開設届出書", "number": null },
+      "basis": "北九州市火災予防条例 第72条第1項第8号",
+      "rule_ref": "src/rules/cities/kitakyushu.ts",
+      "checked_scope": "該当の条",
+      "note": "指定催しで主催者が火災予防上必要な事項に関する計画を出していれば、露店ごとの届出は要らない（条例第72条第2項）。規則に提出期限の日数の定めはない。何日前までに出すかは所轄の消防署予防課に確認する",
+      "sources": [{ "label": "北九州市火災予防条例（昭和48年条例第49号。例規検索で開く）", "url": "https://krq002.legal-square.com/HAS-Shohin/page/SJSrbLogin.jsf" }],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "shoryo-kikenbutsu",
+      "status": "定めあり",
+      "title": "少量危険物・指定可燃物の貯蔵・取扱いの届出",
+      "deadline": "あらかじめ",
+      "scope": "指定数量の5分の1以上（個人の住居では2分の1以上）指定数量未満の危険物、又は別表第3の数量の5倍以上の指定可燃物を貯蔵し、又は取り扱う",
+      "target": "所轄消防署長",
+      "form": { "name": "少量危険物・指定可燃物の貯蔵・取扱の届出書", "number": null },
+      "basis": "北九州市火災予防条例 第69条",
+      "rule_ref": "src/rules/cities/kitakyushu.ts",
+      "checked_scope": "該当の条",
+      "note": "変更・廃止のときも届け出る（条例第69条第2項）。規則に提出期限の日数の定めはない。何日前までに出すかは所轄の消防署予防課に確認する",
+      "sources": [{ "label": "北九州市火災予防条例（昭和48年条例第49号。例規検索で開く）", "url": "https://krq002.legal-square.com/HAS-Shohin/page/SJSrbLogin.jsf" }],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "koji",
+      "status": "定めあり",
+      "title": "消防用設備等の工事計画書の提出",
+      "deadline": "消防用設備等の工事計画書は工事に着手しようとする日の10日前まで",
+      "scope": "消防用設備等の設置工事（消火器・簡易消火用具・非常警報器具・誘導標識などは除く）",
+      "target": "消防長（消防用設備等の工事計画書）／所轄消防署長（使用開始届）",
+      "form": { "name": "工事計画書", "number": null },
+      "basis": "北九州市火災予防条例 第65条・第71条",
+      "rule_ref": "src/rules/cities/kitakyushu.ts",
+      "checked_scope": "該当の条",
+      "note": "工事計画そのものの届出は条例にない。改築等の後に使い始めるなら使用開始届（7日前）。消防用設備等を設置したときは消防長に届け出て検査を受ける（条例第71条第2項）",
+      "sources": [{ "label": "北九州市火災予防条例（昭和48年条例第49号。例規検索で開く）", "url": "https://krq002.legal-square.com/HAS-Shohin/page/SJSrbLogin.jsf" }],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "yosetsu",
+      "status": "定めなし",
+      "title": "溶接・溶断作業の届出",
+      "basis": "北九州市火災予防条例 第72条",
+      "rule_ref": "src/rules/cities/kitakyushu.ts",
+      "checked_scope": "該当の条",
+      "note": "確かめたのは届出の条で、条例の全文ではない。消火活動上必要な施設・非常用の進入口・非常用エレベーターの使用に支障を及ぼすおそれのある工事は第72条第1項第7号で届出が要る",
+      "sources": [{ "label": "北九州市火災予防条例（昭和48年条例第49号。例規検索で開く）", "url": "https://krq002.legal-square.com/HAS-Shohin/page/SJSrbLogin.jsf" }],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "kunren",
+      "status": "定めなし",
+      "title": "消防訓練の届出",
+      "basis": "消防法施行規則 第三条第十項・第十一項",
+      "rule_ref": "src/rules/filing-base.ts",
+      "checked_scope": "該当の条",
+      "note": "条例に定めはなく、国の規則による通報（特定用途の防火対象物は、あらかじめ消防機関に通報）",
+      "sources": [{ "label": "北九州市火災予防条例（昭和48年条例第49号。例規検索で開く）", "url": "https://krq002.legal-square.com/HAS-Shohin/page/SJSrbLogin.jsf" }],
+      "checked": "2026-10-20"
+    }
+  ],
+  "unverified": [
+    { "item": "市町村コード", "reason": "総務省の一覧と突き合わせていない", "next": "総務省 全国地方公共団体コード" },
+    { "item": "「あらかじめ」の届出の日数と、様式番号", "reason": "規則に様式・期限・部数の定めがなく（規則第22条で消防長に委任）、消防長が定める規程が例規集に見当たらない", "next": "所轄の消防署予防課" },
+    { "item": "既存の建物にテナントとして入居する場合が使用開始届の対象か", "reason": "条例第65条は「新築、改築等によりそれぞれの用途に使用しようとする者」で、条文だけでは読み切れない", "next": "所轄の消防署予防課" },
+    { "item": "各消防署の予防課の直通番号", "reason": "組織のページで署の代表番号と同じ番号になっている", "next": "各消防署" },
+    { "item": "電子申請の方法の区分", "reason": "外部のリンク先のシステムを読んでいない。対象の手続は様式のページのリンクの有無で判断した", "next": "https://www.city.kitakyushu.lg.jp/shoubou/file_0260.html" },
+    { "item": "煙火・道路工事の届出", "reason": "既存の資料に記載がない", "next": "北九州市火災予防条例 第72条" },
+    { "item": "溶接・溶断作業・消防訓練の届出が条例の全文で「定めなし」か", "reason": "届出の条だけを確かめた", "next": "北九州市火災予防条例の全文" }
+  ]
+}

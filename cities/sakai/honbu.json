@@ -1,0 +1,257 @@
+{
+  "id": "sakai-city",
+  "name": "堺市消防局",
+  "kind": "単独",
+  "prefecture": "大阪府",
+  "municipalities": [
+    { "code": null, "name": "堺市", "relation": "本体", "ordinance": "堺市火災予防条例" },
+    { "code": null, "name": "高石市", "relation": "事務の受託", "ordinance": "堺市火災予防条例" },
+    { "code": null, "name": "大阪狭山市", "relation": "事務の受託", "ordinance": "堺市火災予防条例" }
+  ],
+  "contacts": [
+    { "role": "消防局 予防部 予防査察課（制度全般）", "tel": "072-238-6005" }
+  ],
+  "stations": {
+    "sources": [
+      { "label": "堺市 市の組織・問合せ 消防局の各消防署（2026-04-01 更新）", "url": "https://www.city.sakai.lg.jp/shisei/gaiyo/annai/gyoseikiko/shobo/index.html" },
+      { "label": "堺市消防局 あなたの街の消防署（各署の管轄区域）", "url": "https://www.city.sakai.lg.jp/kurashi/bosai/shobo/shokai/shobosho/index.html" }
+    ],
+    "checked": "2026-10-20",
+    "list": [
+      { "name": "堺消防署", "area": "堺区", "address": "堺市堺区出島浜通1番1号", "tel": "072-244-0119" },
+      { "name": "中消防署", "area": "中区（南区の消防設備・危険物規制関係の届出の一部も受付）", "address": "堺市中区深井沢町6番地6", "tel": "072-277-0119" },
+      { "name": "東消防署", "area": "東区", "address": "堺市東区日置荘原寺町138番地5", "tel": "072-286-0119" },
+      { "name": "西消防署", "area": "西区（八田寺町40-1から3を含む）", "address": "堺市西区鶴田町29番18号", "tel": "072-274-0119" },
+      { "name": "南消防署", "area": "南区", "address": "堺市南区原山台1丁14番1号", "tel": "072-299-0119" },
+      { "name": "北消防署", "area": "北区", "address": "堺市北区新金岡町4丁1番2号", "tel": "072-250-0119" },
+      { "name": "美原消防署", "area": "美原区（東区の消防設備・危険物規制関係の届出の一部も受付）", "address": "堺市美原区黒山6番地1", "tel": "072-362-0119" },
+      { "name": "高石消防署", "area": "高石市（市外。堺市が消防事務を受託）", "address": "高石市西取石1丁目27番23号", "tel": "072-266-0119" },
+      { "name": "大阪狭山消防署", "area": "大阪狭山市（市外。堺市が消防事務を受託）", "address": "大阪狭山市狭山1丁目2384番地の1", "tel": "072-366-0055" }
+    ]
+  },
+  "ordinance": {
+    "name": "堺市火災予防条例",
+    "rule_name": "堺市火災予防条例施行規則",
+    "effective": "令和8年3月27日条例第1号まで反映（例規集）",
+    "sources": [
+      { "label": "堺市火災予防条例（平成20年条例第25号）", "url": "https://www.city.sakai.lg.jp/reiki/reiki_honbun/s000RG00000999.html" },
+      { "label": "堺市火災予防条例施行規則（平成20年規則第109号）", "url": "https://www.city.sakai.lg.jp/reiki/reiki_honbun/s000RG00001052.html" }
+    ],
+    "checked": "2026-10-20"
+  },
+  "submission": {
+    "copies": "未確認",
+    "forms_page": "https://www.city.sakai.lg.jp/kurashi/bosai/shobo/shinsei/index.html",
+    "e_application": { "method": "独自システム", "url": "https://www.city.sakai.lg.jp/kurashi/bosai/shobo/shinsei/index.html", "procedures": [] },
+    "sources": [
+      { "label": "堺市消防局 申請・届出用紙（電子申請・メール・郵送）", "url": "https://www.city.sakai.lg.jp/kurashi/bosai/shobo/shinsei/index.html" },
+      { "label": "東及び南消防署の届出先変更（2023-06-06 更新）", "url": "https://www.city.sakai.lg.jp/kurashi/bosai/shobo/shinsei/todokedehenkounituite.html" }
+    ],
+    "checked": "2026-10-20"
+  },
+  "filings": [
+    {
+      "procedure": "shiyo-kaishi",
+      "status": "定めあり",
+      "title": "防火対象物使用開始届",
+      "deadline": "使用開始の日の7日前まで",
+      "scope": "令別表第一の防火対象物（(17)項・(19)項・(20)項を除く）を使用する場合は規模にかかわらず必要。届出の内容を変更するときも同様",
+      "target": "消防長又は消防署長",
+      "form": { "name": "防火対象物使用開始（変更）届出書", "number": "様式第3号", "url": "https://www.city.sakai.lg.jp/kurashi/bosai/shobo/shinsei/jorei/bokataishobutsu.html" },
+      "inspection": "条例第5章と消防法施行令第2章第3節により消防用設備等を設置しなければならない防火対象物は、使用開始の前に消防長又は消防署長の検査を受ける（条例第84条第2項）",
+      "basis": "堺市火災予防条例 第84条、堺市火災予防条例施行規則 第6条",
+      "rule_ref": "src/rules/cities/sakai.ts",
+      "checked_scope": "該当の条",
+      "note": "棟数が2を超えるときは様式第4号も出す。東区の建物は美原消防署、南区の建物は中消防署で受け付ける（令和5年4月1日から）",
+      "sources": [
+        { "label": "堺市火災予防条例（平成20年条例第25号）", "url": "https://www.city.sakai.lg.jp/reiki/reiki_honbun/s000RG00000999.html" },
+        { "label": "堺市火災予防条例施行規則（平成20年規則第109号）", "url": "https://www.city.sakai.lg.jp/reiki/reiki_honbun/s000RG00001052.html" }
+      ],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "kaki-setsubi",
+      "status": "定めあり",
+      "title": "火を使用する設備等の設置届",
+      "deadline": "設置又は変更の日の5日前まで",
+      "scope": "条例第85条各号の設備。厨房設備は同一厨房室の入力の合計350kW以上、蓄電池設備は20kWh超、サウナ設備は専ら個人が使用する目的で設ける簡易サウナ設備と個人の住居に設ける一般サウナ設備を除くもの",
+      "target": "消防署長",
+      "form": { "name": "炉・厨房設備等設置（変更）届出書", "number": "様式第5号", "url": "https://www.city.sakai.lg.jp/kurashi/bosai/shobo/shinsei/jorei/chubosecchi.html" },
+      "basis": "堺市火災予防条例 第85条、堺市火災予防条例施行規則 第7条第1項",
+      "rule_ref": "src/rules/cities/sakai.ts",
+      "checked_scope": "該当の条",
+      "note": "蓄電池設備などは様式第6号。水素ガスを充塡する気球は3日前まで（規則第7条第4項）。東区の建物は美原消防署、南区の建物は中消防署で受け付ける（令和5年4月1日から）",
+      "sources": [
+        { "label": "堺市火災予防条例（平成20年条例第25号）", "url": "https://www.city.sakai.lg.jp/reiki/reiki_honbun/s000RG00000999.html" },
+        { "label": "堺市火災予防条例施行規則（平成20年規則第109号）", "url": "https://www.city.sakai.lg.jp/reiki/reiki_honbun/s000RG00001052.html" }
+      ],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "kaen",
+      "status": "定めあり",
+      "title": "火災とまぎらわしい煙等を発するおそれのある行為の届出",
+      "deadline": "行為を行う日の前日まで",
+      "scope": "たき火を含む、火災とまぎらわしい煙又は火炎を発するおそれのある行為",
+      "target": "消防署長",
+      "form": { "name": null, "number": "様式第9号" },
+      "basis": "堺市火災予防条例 第86条第1号、堺市火災予防条例施行規則 第8条第1項",
+      "rule_ref": "src/rules/cities/sakai.ts",
+      "checked_scope": "該当の条",
+      "sources": [
+        { "label": "堺市火災予防条例（平成20年条例第25号）", "url": "https://www.city.sakai.lg.jp/reiki/reiki_honbun/s000RG00000999.html" },
+        { "label": "堺市火災予防条例施行規則（平成20年規則第109号）", "url": "https://www.city.sakai.lg.jp/reiki/reiki_honbun/s000RG00001052.html" }
+      ],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "enka",
+      "status": "定めあり",
+      "title": "煙火の届出",
+      "deadline": "行為を行う日の前日まで",
+      "target": "消防署長",
+      "basis": "堺市火災予防条例 第86条、堺市火災予防条例施行規則 第8条",
+      "checked_scope": "該当の条",
+      "sources": [
+        { "label": "堺市火災予防条例（平成20年条例第25号）", "url": "https://www.city.sakai.lg.jp/reiki/reiki_honbun/s000RG00000999.html" },
+        { "label": "堺市火災予防条例施行規則（平成20年規則第109号）", "url": "https://www.city.sakai.lg.jp/reiki/reiki_honbun/s000RG00001052.html" }
+      ],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "saimono",
+      "status": "定めあり",
+      "title": "催物の開催の届出",
+      "deadline": "催物を開催する日の前日まで",
+      "scope": "劇場等以外の建築物その他の工作物で演劇・映画などの催物を開く場合に必要。物品販売だけなら対象か所轄に確認する",
+      "target": "消防署長",
+      "form": { "name": null, "number": "様式第11号" },
+      "basis": "堺市火災予防条例 第86条第3号、堺市火災予防条例施行規則 第8条第3項",
+      "rule_ref": "src/rules/cities/sakai.ts",
+      "checked_scope": "該当の条",
+      "sources": [
+        { "label": "堺市火災予防条例（平成20年条例第25号）", "url": "https://www.city.sakai.lg.jp/reiki/reiki_honbun/s000RG00000999.html" },
+        { "label": "堺市火災予防条例施行規則（平成20年規則第109号）", "url": "https://www.city.sakai.lg.jp/reiki/reiki_honbun/s000RG00001052.html" }
+      ],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "dansui",
+      "status": "定めあり",
+      "title": "水道の断水・減水の届出",
+      "deadline": "行為を行う日の前日まで",
+      "scope": "水道の断水又は減水",
+      "target": "消防署長",
+      "form": { "name": null, "number": "様式第12号" },
+      "basis": "堺市火災予防条例 第86条第4号、堺市火災予防条例施行規則 第8条第4項",
+      "rule_ref": "src/rules/cities/sakai.ts",
+      "checked_scope": "該当の条",
+      "sources": [
+        { "label": "堺市火災予防条例（平成20年条例第25号）", "url": "https://www.city.sakai.lg.jp/reiki/reiki_honbun/s000RG00000999.html" },
+        { "label": "堺市火災予防条例施行規則（平成20年規則第109号）", "url": "https://www.city.sakai.lg.jp/reiki/reiki_honbun/s000RG00001052.html" }
+      ],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "doro-koji",
+      "status": "定めあり",
+      "title": "道路の工事の届出",
+      "deadline": "行為を行う日の前日まで",
+      "scope": "消防隊の通行などに支障を及ぼすおそれのある道路工事",
+      "target": "消防署長",
+      "basis": "堺市火災予防条例 第86条第5号、堺市火災予防条例施行規則 第8条",
+      "checked_scope": "該当の条",
+      "sources": [
+        { "label": "堺市火災予防条例（平成20年条例第25号）", "url": "https://www.city.sakai.lg.jp/reiki/reiki_honbun/s000RG00000999.html" },
+        { "label": "堺市火災予防条例施行規則（平成20年規則第109号）", "url": "https://www.city.sakai.lg.jp/reiki/reiki_honbun/s000RG00001052.html" }
+      ],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "roten",
+      "status": "定めあり",
+      "title": "露店等の開設届",
+      "deadline": "露店等を開設する日の3日前まで",
+      "scope": "祭礼・縁日・花火大会・展示会など多数の者の集合する催しで、対象火気器具等を使う露店",
+      "target": "消防署長",
+      "form": { "name": "露店等の開設届出書", "number": "様式第14号の2", "url": "https://www.city.sakai.lg.jp/kurashi/bosai/shobo/shinsei/jorei/rotenkaisetsu.html" },
+      "basis": "堺市火災予防条例 第86条第7号、堺市火災予防条例施行規則 第8条第7項",
+      "rule_ref": "src/rules/cities/sakai.ts",
+      "checked_scope": "該当の条",
+      "note": "指定催し（第83条の2第1項）は第7号の対象外",
+      "sources": [
+        { "label": "堺市火災予防条例（平成20年条例第25号）", "url": "https://www.city.sakai.lg.jp/reiki/reiki_honbun/s000RG00000999.html" },
+        { "label": "堺市火災予防条例施行規則（平成20年規則第109号）", "url": "https://www.city.sakai.lg.jp/reiki/reiki_honbun/s000RG00001052.html" }
+      ],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "shoryo-kikenbutsu",
+      "status": "定めあり",
+      "title": "少量危険物・指定可燃物の貯蔵・取扱いの届出",
+      "deadline": "貯蔵等を行う日の5日前まで",
+      "scope": "少量危険物（個人の住居では指定数量の2分の1以上）又は届出の対象量以上の指定可燃物を貯蔵し、又は取り扱う",
+      "target": "消防署長",
+      "form": { "name": "少量危険物・指定可燃物 届出書", "number": "様式第16号", "url": "https://www.city.sakai.lg.jp/kurashi/bosai/shobo/shinsei/jorei/shoryokikenbutsu.html" },
+      "basis": "堺市火災予防条例 第88条、堺市火災予防条例施行規則 第10条",
+      "rule_ref": "src/rules/cities/sakai.ts",
+      "checked_scope": "該当の条",
+      "note": "廃止したときは遅滞なく様式第17号で届け出る（規則第10条第2項）。メールでは受け付けていない。東区の建物は美原消防署、南区の建物は中消防署で受け付ける（令和5年4月1日から）",
+      "sources": [
+        { "label": "堺市火災予防条例（平成20年条例第25号）", "url": "https://www.city.sakai.lg.jp/reiki/reiki_honbun/s000RG00000999.html" },
+        { "label": "堺市火災予防条例施行規則（平成20年規則第109号）", "url": "https://www.city.sakai.lg.jp/reiki/reiki_honbun/s000RG00001052.html" }
+      ],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "koji",
+      "status": "定めあり",
+      "title": "消防用設備等の工事設計書の届出",
+      "deadline": "着手の10日前まで",
+      "scope": "消防用設備等の設置工事（消火器・簡易消火用具・誘導標識などは除く。条例第91条第1項）",
+      "target": "消防長又は消防署長",
+      "form": { "name": "工事設計書", "number": "様式第23号" },
+      "basis": "堺市火災予防条例 第84条・第86条第6号・第91条、堺市火災予防条例施行規則 第8条第6項・第13条",
+      "rule_ref": "src/rules/cities/sakai.ts",
+      "checked_scope": "該当の条",
+      "note": "工事計画そのものの届出は条例にない。工事の現場事務所等を設けるなら使用開始の3日前までに届け出る（条例第86条第6号、様式第14号）。用途が変わるなら使用開始届の変更（条例第84条第1項後段）",
+      "sources": [
+        { "label": "堺市火災予防条例（平成20年条例第25号）", "url": "https://www.city.sakai.lg.jp/reiki/reiki_honbun/s000RG00000999.html" },
+        { "label": "堺市火災予防条例施行規則（平成20年規則第109号）", "url": "https://www.city.sakai.lg.jp/reiki/reiki_honbun/s000RG00001052.html" }
+      ],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "yosetsu",
+      "status": "定めなし",
+      "title": "溶接・溶断作業の届出",
+      "basis": "堺市火災予防条例 第86条",
+      "rule_ref": "src/rules/cities/sakai.ts",
+      "checked_scope": "該当の条",
+      "note": "確かめたのは届出の条で、条例の全文ではない。溶接作業等の防火管理（条例第38条）は守る必要がある",
+      "sources": [{ "label": "堺市火災予防条例（平成20年条例第25号）", "url": "https://www.city.sakai.lg.jp/reiki/reiki_honbun/s000RG00000999.html" }],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "kunren",
+      "status": "定めなし",
+      "title": "消防訓練の届出",
+      "basis": "消防法施行規則 第三条第十項・第十一項",
+      "rule_ref": "src/rules/filing-base.ts",
+      "checked_scope": "該当の条",
+      "note": "条例に定めはなく、国の規則による通報（特定用途の防火対象物は、あらかじめ消防機関に通報）。堺市消防局は「自衛消防訓練等実施通知書」を管轄消防署の警防課で受け付けている",
+      "sources": [{ "label": "堺市火災予防条例（平成20年条例第25号）", "url": "https://www.city.sakai.lg.jp/reiki/reiki_honbun/s000RG00000999.html" }],
+      "checked": "2026-10-20"
+    }
+  ],
+  "unverified": [
+    { "item": "市町村コード", "reason": "総務省の一覧と突き合わせていない", "next": "総務省 全国地方公共団体コード" },
+    { "item": "高石市・大阪狭山市との事務委託の規約の条文", "reason": "両市に堺市火災予防条例が適用されることは、条例の附則と両署の所管業務から判断した。規約の条文では確かめていない", "next": "事務の委託に関する規約" },
+    { "item": "各消防署の予防課の直通番号", "reason": "PDF「各消防署予防課」に載っているが、中身を読んでいない", "next": "堺市消防局の PDF「各消防署予防課」" },
+    { "item": "電子申請ができる手続の一覧", "reason": "堺市電子申請システムで多くの申請・届出を受け付ける（一部を除く）とだけ控えている。手数料のかからないものはメールでも受け付ける（一部を除く）", "next": "堺市電子申請システム" },
+    { "item": "物品販売だけの一時使用が催物の届出に当たるか", "reason": "催物（第86条第3号）に当たるかは所轄の判断", "next": "所轄の消防署" },
+    { "item": "提出部数", "reason": "既存の資料に記載がない", "next": "堺市火災予防条例施行規則、堺市消防局の様式のページ" },
+    { "item": "煙火の届出の号番号、煙火・道路工事の届出の様式", "reason": "既存の資料に記載がない", "next": "堺市火災予防条例 第86条、同施行規則 第8条" },
+    { "item": "溶接・溶断作業・消防訓練の届出が条例の全文で「定めなし」か", "reason": "届出の条だけを確かめた", "next": "堺市火災予防条例の全文" }
+  ]
+}
