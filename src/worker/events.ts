@@ -6,9 +6,12 @@ import { Hono, type Context } from "hono";
 import type { AppEnv } from "./env";
 import { getCookie } from "hono/cookie";
 import { TEST_COOKIE, classifySource, isTestEmail, isTestVisit } from "./traffic.ts";
+import { unansweredProp, type UnansweredKind } from "./unanswered.ts";
+import { SERVICE } from "../config/service.ts";
 
 // request_clicked: 回答の下の「行政書士に依頼する」が押された（F-26。prop は answer_button。Worker が書く）
-export const EVENT_NAMES = ["page_view", "limit_reached", "error_shown", "condition_answered", "request_clicked"] as const;
+// answer_unconfirmed: AI の回答が「答えられなかった」に当たる（prop は「種別:地域」。判定は unanswered.ts。Worker が書く）
+export const EVENT_NAMES = ["page_view", "limit_reached", "error_shown", "condition_answered", "request_clicked", "answer_unconfirmed"] as const;
 export type EventName = (typeof EVENT_NAMES)[number];
 /** クライアントから POST /api/event で送ってよいもの。ほかは Worker だけが書く */
 export const CLIENT_EVENTS: readonly EventName[] = ["condition_answered"];
@@ -79,6 +82,11 @@ export function recordLimit(c: Context<AppEnv>, prop: LimitProp, email?: string 
 /** AI の開始失敗（再試行後）・無応答の打ち切り・フォールバック文を返したとき */
 export function recordError(c: Context<AppEnv>, prop: ErrorProp, email?: string | null): void {
   recordEvent(c, "error_shown", prop, eventIsTest(c, email));
+}
+
+/** 回答が「答えられなかった」に当たるとき。質問の本文と相談の識別子は入れない（events は誰の操作かを持たない） */
+export function recordUnanswered(c: Context<AppEnv>, kind: UnansweredKind, email?: string | null): void {
+  recordEvent(c, "answer_unconfirmed", unansweredProp(kind, SERVICE.id), eventIsTest(c, email));
 }
 
 /** 相談画面の HTML を GET で返したとき。?test=1 / ?test=0 はこのリクエストの cookie より優先する（rememberVisit が付ける cookie はまだ届いていない） */
