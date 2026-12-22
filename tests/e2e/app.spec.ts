@@ -1,6 +1,7 @@
 import { expect, test, type Page } from "@playwright/test";
 import { WARD_STATIONS } from "../../src/worker/actions";
 import { SERVICE } from "../../src/config/service";
+import { unansweredProp } from "../../src/worker/unanswered";
 
 const uniqueEmail = (tag: string) => `${tag}-${Date.now()}-${Math.random().toString(36).slice(2, 7)}@example.com`;
 
@@ -247,6 +248,23 @@ test("a stalled AI stream ends with a retry note instead of hanging @local", asy
   await expect(page.getByTestId("send-button")).toHaveAttribute("aria-label", "送信");
   // 打ち切りを error_shown（ai_timeout）として1行記録する
   await expect.poll(async () => (await events(page, "error_shown", "ai_timeout")).total).toBe(before.total + 1);
+});
+
+test("an answer that says it could not confirm is counted once, without the question text @local", async ({ page }) => {
+  await page.goto("/");
+  const before = await events(page, "answer_unconfirmed");
+  const beforeKind = await events(page, "answer_unconfirmed", unansweredProp("no_rule", SERVICE.id));
+  // モックの回答は相談文の先頭を繰り返すので、言い回しを相談文に入れて「確かめられなかった」回答にする
+  await ask(page, "看板の色の決まりは未確認ですか？");
+  await expect.poll(async () => (await events(page, "answer_unconfirmed", unansweredProp("no_rule", SERVICE.id))).total).toBe(beforeKind.total + 1);
+  // ふつうの回答では増えない
+  await page.getByTestId("composer-input").fill("消火器は必要ですか");
+  await page.getByTestId("send-button").click();
+  await expect(page.getByTestId("msg-assistant")).toHaveCount(2);
+  await expect(page.getByTestId("msg-assistant").last().getByRole("button", { name: "コピー" })).toBeVisible();
+  const after = await events(page, "answer_unconfirmed");
+  expect(after.total).toBe(before.total + 1);
+  expect(after.test).toBe(before.test);
 });
 
 test("the daily message limit stops sending with a notice @local", async ({ page }) => {

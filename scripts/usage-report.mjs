@@ -67,6 +67,24 @@ for (const [name, db, kind, opts = {}] of SITES) {
   if (measured) for (const r of results) bySource.set(r.source, (bySource.get(r.source) ?? 0) + Number(r.questions ?? 0));
 }
 
+// 答えられなかった件数（events の answer_unconfirmed。prop は「種別:地域」。src/worker/unanswered.ts）。質問の本文は読まない
+const KINDS = ["no_rule", "beyond_rule", "need_info"];
+const unanswered = [];
+for (const [name, db] of SITES) {
+  try {
+    const results = d1(db, `SELECT substr(prop, 1, instr(prop, ':') - 1) AS kind, SUM(is_test = 0) AS n FROM events WHERE name = 'answer_unconfirmed' AND ${recent("created_at")} GROUP BY 1`);
+    if (!results.length) {
+      unanswered.push(`| ${name} | 記録なし | - | - | - |`);
+      continue;
+    }
+    const n = (kind) => Number(results.find((r) => r.kind === kind)?.n ?? 0);
+    unanswered.push(`| ${name} | ${KINDS.reduce((a, k) => a + n(k), 0)} | ${KINDS.map(n).join(" | ")} |`);
+  } catch (e) {
+    unanswered.push(`| ${name} | 取得できず | - | - | - |`);
+    warnings.push(`${name}（${db}）の答えられなかった件数を数えられませんでした: ${String(e.stderr ?? e.message).slice(-300).replace(/\n/g, " ")}`);
+  }
+}
+
 const day = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);
 const lines = [
   `## 相談件数（直近30日、${day} 時点）`,
@@ -86,6 +104,14 @@ const lines = [
   ...[...bySource.entries()].filter(([, n]) => n > 0).sort((a, b) => b[1] - a[1]).map(([s, n]) => `| ${s} | ${n} |`),
   "",
   "unknown は流入元の記録を始める前（0006_traffic.sql より前）の利用者。",
+  "",
+  "### 答えられなかった件数（試験分を除く）",
+  "",
+  "| サイト | 合計 | 判定の規則が無い | 規則の外のこと | 相談者の情報も不足 |",
+  "|---|---|---|---|---|",
+  ...unanswered,
+  "",
+  "回答に「未確認」などの言い回しがあったもの。「記録なし」は、0件か、記録の仕組みをまだ入れていないサイト。",
 ];
 process.stdout.write(lines.join("\n") + "\n");
 for (const w of warnings) process.stderr.write(`::warning::${w}\n`);

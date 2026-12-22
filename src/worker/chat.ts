@@ -8,7 +8,8 @@ import { textStream } from "./stream.ts";
 import { runRules, rulesNote } from "../rules/extract.ts";
 import { detectEscalation, laneRules, type Lane } from "./escalation";
 import { actionsNote, buildActions, type Actions } from "./actions";
-import { recordError, recordLimit } from "./events";
+import { recordError, recordLimit, recordUnanswered } from "./events";
+import { unansweredKind } from "./unanswered";
 import { withRequestEscalations } from "./escalations";
 import { claudeStream, SEARCH_NOTE } from "./claude.ts";
 
@@ -183,6 +184,11 @@ chat.post("/", async (c) => {
   c.executionCtx.waitUntil(new Promise<void>((r) => (resolveSaved = r)));
   const stream = textStream(source, (full, failure) => {
     if (failure) recordError(c, failure === "timeout" ? "ai_timeout" : "ai_error", user.email);
+    else {
+      // 知識の穴を数える。生成の失敗は error_shown で数えているので重ねない
+      const kind = unansweredKind(full, rulesResult, userTexts);
+      if (kind) recordUnanswered(c, kind, user.email);
+    }
     return db.batch([
       db
         .prepare("INSERT INTO messages (id, conversation_id, role, content, escalation_id, created_at) VALUES (?, ?, 'assistant', ?, ?, ?)")

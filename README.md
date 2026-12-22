@@ -104,6 +104,13 @@ nagoya.todokede.jp などのサブドメインにする場合は、京都版と�
 - `src/rules/` と `eval/` は京都版（kyoto-shobo-soudan）・東京版（shobo-soudan）と同じ内容。直すときは3つのリポジトリをそろえる
 - `RULES_ENABLED=1` で有効。テストは `pnpm run test:unit`（評価セット87問と照合）
 
+## 答えられなかった質問の記録（src/worker/unanswered.ts）
+
+回答に「未確認」「確認できませんでした」などの言い回しがあったとき、`events` に `answer_unconfirmed` を1行残す。prop は「種別:地域」（例 `no_rule:nagoya`）。質問の本文と相談の識別子は入れない。
+
+- 種別: `no_rule`（当たるルール判定が無い）、`beyond_rule`（判定はあるが、その外のことを確かめられなかった）、`need_info`（相談者の情報も足りない）
+- 件数: `scripts/usage-report.mjs`（毎週の「相談件数レポート」）に、サイトごと・種別ごとに出る
+
 ## 根拠の一次情報の見張り（src/worker/watch.ts）
 
 条例・規則・様式・国の法令は自動では書き換えない。変わったことを検知して知らせ、条文を確かめてから PR で直す。
