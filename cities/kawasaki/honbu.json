@@ -1,0 +1,265 @@
+{
+  "id": "kawasaki-city",
+  "name": "川崎市消防局",
+  "kind": "単独",
+  "prefecture": "神奈川県",
+  "municipalities": [
+    { "code": null, "name": "川崎市", "relation": "本体", "ordinance": "川崎市火災予防条例" }
+  ],
+  "contacts": [
+    { "role": "消防局 予防部 予防課（制度全般）", "tel": "044-223-2703" }
+  ],
+  "stations": {
+    "sources": [
+      { "label": "川崎市 消防局・消防署の所在地・連絡先及び各消防署管轄区域（2023-05-30 更新）", "url": "https://www.city.kawasaki.jp/bousai/category/291-1-0-0-0-0-0-0-0-0.html" },
+      { "label": "川崎市消防局 管轄消防署一覧（PDF、令和5年3月現在）", "url": "https://www.city.kawasaki.jp/840/cmsfiles/contents/0000027/27413/kankatu.pdf" }
+    ],
+    "checked": "2026-10-20",
+    "list": [
+      { "name": "臨港消防署", "area": "川崎区の一部（扇町・浮島町・東扇島・大師町・殿町・桜本・浜町・塩浜などの町名。全町名は管轄消防署一覧で確認）", "address": "川崎市川崎区池上新町3丁目1番5号", "tel": "044-299-0119" },
+      { "name": "川崎消防署", "area": "川崎区（臨港消防署の管轄区域を除く）", "address": "川崎市川崎区南町20番地7", "tel": "044-223-0119" },
+      { "name": "幸消防署", "area": "幸区", "address": "川崎市幸区戸手2丁目12番1号", "tel": "044-511-0119" },
+      { "name": "中原消防署", "area": "中原区", "address": "川崎市中原区新丸子東3-1175-1", "tel": "044-411-0119" },
+      { "name": "高津消防署", "area": "高津区", "address": "川崎市高津区二子5-14-5", "tel": "044-811-0119" },
+      { "name": "宮前消防署", "area": "宮前区", "address": "川崎市宮前区宮前平2-20-4", "tel": "044-852-0119" },
+      { "name": "多摩消防署", "area": "多摩区", "address": "川崎市多摩区枡形2丁目6番1号", "tel": "044-933-0119" },
+      { "name": "麻生消防署", "area": "麻生区", "address": "川崎市麻生区万福寺1丁目5番4号", "tel": "044-951-0119" }
+    ]
+  },
+  "ordinance": {
+    "name": "川崎市火災予防条例",
+    "rule_name": "川崎市火災予防規則",
+    "effective": "例規集の内容現在 令和8年6月1日",
+    "sources": [
+      { "label": "川崎市火災予防条例（昭和48年条例第36号）", "url": "https://reiki.city.kawasaki.jp/kawasaki/d1w_reiki/H348901010036/H348901010036_j.html" },
+      { "label": "川崎市火災予防規則（昭和48年規則第69号）", "url": "https://reiki.city.kawasaki.jp/kawasaki/d1w_reiki/H348902100069/H348902100069_j.html" }
+    ],
+    "checked": "2026-10-20"
+  },
+  "submission": {
+    "copies": "正本・副本を各1部（川崎市火災予防規則 第14条第1項）",
+    "forms_page": "https://www.city.kawasaki.jp/bousai/category/291-3-1-4-0-0-0-0-0-0.html",
+    "e_application": { "method": "独自システム", "procedures": ["shiyo-kaishi", "kaki-setsubi", "kaiso-koji", "roten"] },
+    "sources": [
+      { "label": "川崎市火災予防規則（昭和48年規則第69号）", "url": "https://reiki.city.kawasaki.jp/kawasaki/d1w_reiki/H348902100069/H348902100069_j.html" },
+      { "label": "届出用紙ダウンロード（火災予防関係）", "url": "https://www.city.kawasaki.jp/bousai/category/291-3-1-4-0-0-0-0-0-0.html" }
+    ],
+    "checked": "2026-10-20"
+  },
+  "filings": [
+    {
+      "procedure": "shiyo-kaishi",
+      "status": "定めあり",
+      "title": "防火対象物使用開始届",
+      "deadline": "使用開始の日の7日前まで",
+      "scope": "令別表第一の防火対象物（(19)項・(20)項を除く）を使用する場合は規模にかかわらず必要",
+      "target": "所轄消防署長を経由して消防長",
+      "form": { "name": "防火対象物使用開始届", "number": "第7号様式", "url": "https://www.city.kawasaki.jp/840/page/0000172164.html" },
+      "basis": "川崎市火災予防条例 第58条、川崎市火災予防規則 第15条・第14条",
+      "rule_ref": "src/rules/cities/kawasaki.ts",
+      "checked_scope": "該当の条",
+      "note": "令第10条第1項各号の防火対象物は、設置する消防用設備等の図書を添える（条例第58条第2項、規則第15条第2項）",
+      "sources": [
+        { "label": "川崎市火災予防条例（昭和48年条例第36号）", "url": "https://reiki.city.kawasaki.jp/kawasaki/d1w_reiki/H348901010036/H348901010036_j.html" },
+        { "label": "川崎市火災予防規則（昭和48年規則第69号）", "url": "https://reiki.city.kawasaki.jp/kawasaki/d1w_reiki/H348902100069/H348902100069_j.html" }
+      ],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "kaki-setsubi",
+      "status": "定めあり",
+      "title": "火を使用する設備等の設置届",
+      "deadline": "あらかじめ",
+      "scope": "条例第62条第1号〜第13号の設備。厨房設備は同一厨房室の入力の合計350kW以上、蓄電池設備は20kWh超、サウナ設備は個人が設ける簡易サウナ設備と個人の住居に設ける一般サウナ設備を除くもの",
+      "target": "所轄消防署長を経由して消防長",
+      "form": { "name": "火を使用する設備等の設置届", "number": "第10号様式", "url": "https://www.city.kawasaki.jp/840/page/0000038234.html" },
+      "basis": "川崎市火災予防条例 第62条、川崎市火災予防規則 第18条・第14条",
+      "rule_ref": "src/rules/cities/kawasaki.ts",
+      "checked_scope": "該当の条",
+      "note": "変電設備・急速充電設備・発電設備・蓄電池設備・燃料電池発電設備は電気設備設置届（第11号様式）（規則第18条）",
+      "sources": [
+        { "label": "川崎市火災予防条例（昭和48年条例第36号）", "url": "https://reiki.city.kawasaki.jp/kawasaki/d1w_reiki/H348901010036/H348901010036_j.html" },
+        { "label": "川崎市火災予防規則（昭和48年規則第69号）", "url": "https://reiki.city.kawasaki.jp/kawasaki/d1w_reiki/H348902100069/H348902100069_j.html" }
+      ],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "kaen",
+      "status": "定めあり",
+      "title": "火災と紛らわしい煙又は火炎を発するおそれのある行為届",
+      "deadline": "あらかじめ",
+      "scope": "火災と紛らわしい煙又は火炎を発するおそれのある行為",
+      "target": "所轄消防署長を経由して消防長",
+      "form": { "name": null, "number": "第14号様式" },
+      "basis": "川崎市火災予防条例 第63条第1号、川崎市火災予防規則 第19条第1号・第14条",
+      "rule_ref": "src/rules/cities/kawasaki.ts",
+      "checked_scope": "該当の条",
+      "note": "電話又は口頭でもよい（規則第19条ただし書）",
+      "sources": [
+        { "label": "川崎市火災予防条例（昭和48年条例第36号）", "url": "https://reiki.city.kawasaki.jp/kawasaki/d1w_reiki/H348901010036/H348901010036_j.html" },
+        { "label": "川崎市火災予防規則（昭和48年規則第69号）", "url": "https://reiki.city.kawasaki.jp/kawasaki/d1w_reiki/H348902100069/H348902100069_j.html" }
+      ],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "enka",
+      "status": "定めあり",
+      "title": "煙火の届出",
+      "deadline": "あらかじめ",
+      "target": "所轄消防署長を経由して消防長",
+      "basis": "川崎市火災予防条例 第63条",
+      "checked_scope": "該当の条",
+      "sources": [{ "label": "川崎市火災予防条例（昭和48年条例第36号）", "url": "https://reiki.city.kawasaki.jp/kawasaki/d1w_reiki/H348901010036/H348901010036_j.html" }],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "saimono",
+      "status": "定めあり",
+      "title": "催物開催届",
+      "deadline": "あらかじめ",
+      "scope": "劇場等以外の建築物などで演劇・映画その他の催物を開く場合に必要。物品販売だけなら対象か所轄に確認する",
+      "target": "所轄消防署長を経由して消防長",
+      "form": { "name": "催物開催届", "number": "第16号様式" },
+      "basis": "川崎市火災予防条例 第63条第3号、川崎市火災予防規則 第19条・第14条",
+      "rule_ref": "src/rules/cities/kawasaki.ts",
+      "checked_scope": "該当の条",
+      "sources": [
+        { "label": "川崎市火災予防条例（昭和48年条例第36号）", "url": "https://reiki.city.kawasaki.jp/kawasaki/d1w_reiki/H348901010036/H348901010036_j.html" },
+        { "label": "川崎市火災予防規則（昭和48年規則第69号）", "url": "https://reiki.city.kawasaki.jp/kawasaki/d1w_reiki/H348902100069/H348902100069_j.html" }
+      ],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "dansui",
+      "status": "定めあり",
+      "title": "水道の断水及び減水届",
+      "deadline": "あらかじめ",
+      "scope": "水道の断水又は減水",
+      "target": "所轄消防署長を経由して消防長",
+      "form": { "name": null, "number": "第17号様式" },
+      "basis": "川崎市火災予防条例 第63条第4号、川崎市火災予防規則 第19条第4号・第14条",
+      "rule_ref": "src/rules/cities/kawasaki.ts",
+      "checked_scope": "該当の条",
+      "sources": [
+        { "label": "川崎市火災予防条例（昭和48年条例第36号）", "url": "https://reiki.city.kawasaki.jp/kawasaki/d1w_reiki/H348901010036/H348901010036_j.html" },
+        { "label": "川崎市火災予防規則（昭和48年規則第69号）", "url": "https://reiki.city.kawasaki.jp/kawasaki/d1w_reiki/H348902100069/H348902100069_j.html" }
+      ],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "doro-koji",
+      "status": "定めあり",
+      "title": "道路の工事・使用の届出",
+      "deadline": "あらかじめ",
+      "scope": "消火活動に支障を及ぼすおそれのある道路の工事・使用",
+      "target": "所轄消防署長を経由して消防長",
+      "form": { "name": "道路工事及び露店開設等届", "number": "第18号様式" },
+      "basis": "川崎市火災予防条例 第63条第5号",
+      "checked_scope": "該当の条",
+      "sources": [{ "label": "川崎市火災予防条例（昭和48年条例第36号）", "url": "https://reiki.city.kawasaki.jp/kawasaki/d1w_reiki/H348901010036/H348901010036_j.html" }],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "roten",
+      "status": "定めあり",
+      "title": "露店等開設届",
+      "deadline": "あらかじめ",
+      "scope": "祭礼・縁日など多数の者の集合する催しで、対象火気器具等を使う露店",
+      "target": "所轄消防署長を経由して消防長",
+      "form": { "name": "露店等開設届", "number": "第19号様式", "url": "https://www.city.kawasaki.jp/840/page/0000172170.html" },
+      "basis": "川崎市火災予防条例 第63条第6号、川崎市火災予防規則 第19条・第14条",
+      "rule_ref": "src/rules/cities/kawasaki.ts",
+      "checked_scope": "該当の条",
+      "sources": [
+        { "label": "川崎市火災予防条例（昭和48年条例第36号）", "url": "https://reiki.city.kawasaki.jp/kawasaki/d1w_reiki/H348901010036/H348901010036_j.html" },
+        { "label": "川崎市火災予防規則（昭和48年規則第69号）", "url": "https://reiki.city.kawasaki.jp/kawasaki/d1w_reiki/H348902100069/H348902100069_j.html" }
+      ],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "shoryo-kikenbutsu",
+      "status": "定めあり",
+      "title": "少量危険物等の貯蔵又は取扱届",
+      "deadline": "あらかじめ",
+      "scope": "指定数量の5分の1以上（個人の住居では2分の1以上）指定数量未満の危険物、又は一定量以上の指定可燃物を貯蔵し、又は取り扱う",
+      "target": "所轄消防署長を経由して消防長",
+      "form": { "name": "少量危険物等の貯蔵又は取扱届", "number": "第20号様式" },
+      "basis": "川崎市火災予防条例 第64条、川崎市火災予防規則 第20条・第14条",
+      "rule_ref": "src/rules/cities/kawasaki.ts",
+      "checked_scope": "該当の条",
+      "note": "廃止するときは少量危険物等の廃止届（第20号様式の2）を出す（条例第64条第2項、規則第20条第2項）",
+      "sources": [
+        { "label": "川崎市火災予防条例（昭和48年条例第36号）", "url": "https://reiki.city.kawasaki.jp/kawasaki/d1w_reiki/H348901010036/H348901010036_j.html" },
+        { "label": "川崎市火災予防規則（昭和48年規則第69号）", "url": "https://reiki.city.kawasaki.jp/kawasaki/d1w_reiki/H348902100069/H348902100069_j.html" }
+      ],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "koji",
+      "status": "定めあり",
+      "title": "消防用設備等の工事計画届",
+      "deadline": "着手の日の10日前まで",
+      "scope": "消防用設備等の設置工事（消火器・簡易消火用具・非常警報器具・誘導標識の工事などは除く）",
+      "target": "所轄消防署長を経由して消防長",
+      "form": { "name": "工事計画届", "number": "第21号様式" },
+      "basis": "川崎市火災予防条例 第67条、川崎市火災予防規則 第21条",
+      "checked_scope": "該当の条",
+      "note": "判定のプログラムでは、改装工事等届の注意書きとして案内している。建物の工事計画そのものの届出は条例にない",
+      "sources": [
+        { "label": "川崎市火災予防条例（昭和48年条例第36号）", "url": "https://reiki.city.kawasaki.jp/kawasaki/d1w_reiki/H348901010036/H348901010036_j.html" },
+        { "label": "川崎市火災予防規則（昭和48年規則第69号）", "url": "https://reiki.city.kawasaki.jp/kawasaki/d1w_reiki/H348902100069/H348902100069_j.html" }
+      ],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "kaiso-koji",
+      "status": "定めあり",
+      "title": "改装工事等届",
+      "deadline": "工事開始の日の5日前まで",
+      "scope": "(1)項〜(4)項・(5)項イ・(6)項・(9)項イ・(16)項イ・(16の2)項・(16の3)項の防火対象物で、修繕・模様替えなどの改装工事に火気又は危険物を使う場合",
+      "target": "所轄消防署長を経由して消防長",
+      "form": { "name": "改装工事等届", "number": "第8号様式", "url": "https://www.city.kawasaki.jp/840/page/0000171953.html" },
+      "basis": "川崎市火災予防条例 第59条、川崎市火災予防規則 第16条・第14条",
+      "rule_ref": "src/rules/cities/kawasaki.ts",
+      "checked_scope": "該当の条",
+      "note": "可燃物から3m以内に無い場所での軽易な溶接・火気工事や、指定数量の10分の1未満の危険物を使う工事などは不要（規則第16条第2項）。消防用設備等の設置工事は着手の10日前までに工事計画届（条例第67条）",
+      "sources": [
+        { "label": "川崎市火災予防条例（昭和48年条例第36号）", "url": "https://reiki.city.kawasaki.jp/kawasaki/d1w_reiki/H348901010036/H348901010036_j.html" },
+        { "label": "川崎市火災予防規則（昭和48年規則第69号）", "url": "https://reiki.city.kawasaki.jp/kawasaki/d1w_reiki/H348902100069/H348902100069_j.html" }
+      ],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "yosetsu",
+      "status": "定めなし",
+      "title": "溶接・溶断作業の届出",
+      "basis": "川崎市火災予防条例 第63条",
+      "rule_ref": "src/rules/cities/kawasaki.ts",
+      "checked_scope": "該当の条",
+      "note": "確かめたのは届出の条で、条例の全文ではない。特定用途の防火対象物の改装工事で溶接などの火気を使う場合は、改装工事等届（条例第59条、工事開始の5日前）を確認する",
+      "sources": [{ "label": "川崎市火災予防条例（昭和48年条例第36号）", "url": "https://reiki.city.kawasaki.jp/kawasaki/d1w_reiki/H348901010036/H348901010036_j.html" }],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "kunren",
+      "status": "定めなし",
+      "title": "消防訓練の届出",
+      "basis": "消防法施行規則 第三条第十項・第十一項",
+      "rule_ref": "src/rules/filing-base.ts",
+      "checked_scope": "該当の条",
+      "note": "条例に定めはなく、国の規則による通報（特定用途の防火対象物は、あらかじめ消防機関に通報）。川崎市消防局は、消防訓練実施計画報告書を訓練の前に所轄消防署の警防課へ出すよう案内している（根拠は川崎市防火管理等に関する規程。期限は要確認）",
+      "sources": [{ "label": "川崎市火災予防条例（昭和48年条例第36号）", "url": "https://reiki.city.kawasaki.jp/kawasaki/d1w_reiki/H348901010036/H348901010036_j.html" }],
+      "checked": "2026-10-20"
+    }
+  ],
+  "unverified": [
+    { "item": "市町村コード", "reason": "総務省の一覧と突き合わせていない", "next": "総務省 全国地方公共団体コード" },
+    { "item": "消防訓練実施計画報告書の期限の日数", "reason": "公式ページに「消防訓練を実施する前」とだけあり、根拠の「川崎市防火管理等に関する規程」を読んでいない", "next": "川崎市防火管理等に関する規程" },
+    { "item": "各消防署の予防課の直通番号", "reason": "公式ページに記載がない", "next": "各消防署のページ" },
+    { "item": "管轄消防署一覧の町名の変更", "reason": "資料が令和5年3月現在で、その後の変更を確かめていない", "next": "川崎市消防局" },
+    { "item": "火災予防条例の改正案（調理器具の周囲の排気ダクト・グリス除去装置の油脂管理）の条番号と施行日", "reason": "2026年8〜9月に意見募集があり、改正後の内容を確かめていない", "next": "https://www.city.kawasaki.jp/templates/pubcom/840/0000189412.html" },
+    { "item": "オンライン手続かわさき（e-KAWASAKI）の申請先の URL", "reason": "既存の資料に URL がない", "next": "川崎市消防局の各手続のページ" },
+    { "item": "煙火の届出の号番号と様式", "reason": "既存の資料に記載がない", "next": "川崎市火災予防条例 第63条、川崎市火災予防規則 第19条" },
+    { "item": "溶接・溶断作業・消防訓練の届出が条例の全文で「定めなし」か", "reason": "届出の条だけを確かめた", "next": "川崎市火災予防条例の全文" }
+  ]
+}

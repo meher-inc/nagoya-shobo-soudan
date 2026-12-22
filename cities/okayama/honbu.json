@@ -1,0 +1,254 @@
+{
+  "id": "okayama-city",
+  "name": "岡山市消防局",
+  "kind": "単独",
+  "prefecture": "岡山県",
+  "municipalities": [
+    { "code": null, "name": "岡山市", "relation": "本体", "ordinance": "岡山市火災予防条例" },
+    { "code": null, "name": "加賀郡吉備中央町", "relation": "事務の受託", "ordinance": "未確認" }
+  ],
+  "contacts": [
+    { "role": "消防局 消防総務部 予防課（消防設備・防火管理・防火対象物・査察指導の総合窓口）", "tel": "086-234-9974" }
+  ],
+  "stations": {
+    "sources": [
+      { "label": "岡山市 防火対象物使用開始（変更）届出書 様式第3号（提出先、2026-04-01 更新）", "url": "https://www.city.okayama.jp/shisei/0000010355.html" },
+      { "label": "「消防設備」「防火管理」「防火対象物」「査察指導」に関する問い合わせ（2023-06-05 掲載）", "url": "https://www.city.okayama.jp/kurashi/0000050441.html" },
+      { "label": "西消防署の出張所（吉備中央町の事務委託、2024-10-09 掲載）", "url": "https://www.city.okayama.jp/shisei/0000004388.html" }
+    ],
+    "checked": "2026-10-20",
+    "list": [
+      { "name": "北消防署", "area": "北区のうち中央・桑田・岡北・香和・御津・建部の各中学校区と、御南中学校区の笹ケ瀬川以東", "address": "岡山市北区鹿田町二丁目4-1", "tel": "086-226-1119" },
+      { "name": "西消防署", "area": "北区のうち京山・石井・高松・足守の各中学校区と、御南中学校区の笹ケ瀬川以西。市外の加賀郡吉備中央町（消防事務を受託）", "address": "岡山市北区野殿西町427-1", "tel": "086-256-1119" },
+      { "name": "中消防署", "area": "中区", "address": "岡山市中区今在家地先", "tel": "086-275-1119" },
+      { "name": "東消防署", "area": "東区", "address": "岡山市東区西大寺南一丁目2-4", "tel": "086-942-9119" },
+      { "name": "南消防署", "area": "南区", "address": "岡山市南区浦安南町495-88", "tel": "086-262-0119" }
+    ]
+  },
+  "ordinance": {
+    "name": "岡山市火災予防条例",
+    "rule_name": "岡山市火災予防規則",
+    "effective": "令和8年3月19日条例第27号まで反映（例規集の内容現在 令和8年8月31日）",
+    "sources": [
+      { "label": "岡山市火災予防条例（昭和37年市条例第16号。例規検索で開く）", "url": "https://krq800.legal-square.com/HAS-Shohin/page/SJSrbLogin.jsf" },
+      { "label": "岡山市火災予防規則（昭和59年市規則第69号。例規検索で開く）", "url": "https://krq800.legal-square.com/HAS-Shohin/page/SJSrbLogin.jsf" }
+    ],
+    "checked": "2026-10-20"
+  },
+  "submission": {
+    "copies": "少量危険物・指定可燃物の届出は2通（岡山市火災予防規則 第12条）。ほかの届出は未確認。電子申請では副本を返せない",
+    "forms_page": null,
+    "e_application": { "method": "独自システム", "url": "https://www.city.okayama.jp/kurashi/0000036191.html", "procedures": [] },
+    "sources": [
+      { "label": "岡山市火災予防規則（昭和59年市規則第69号。例規検索で開く）", "url": "https://krq800.legal-square.com/HAS-Shohin/page/SJSrbLogin.jsf" },
+      { "label": "岡山市消防電子申請（2026-05-01 更新）", "url": "https://www.city.okayama.jp/kurashi/0000036191.html" }
+    ],
+    "checked": "2026-10-20"
+  },
+  "filings": [
+    {
+      "procedure": "shiyo-kaishi",
+      "status": "定めあり",
+      "title": "防火対象物使用開始（変更）届",
+      "deadline": "使用を開始する日の7日前まで",
+      "scope": "岡山市火災予防規則第9条第1項の用途・規模（延べ面積・収容人員）に当たる防火対象物だけ",
+      "target": "所轄消防署長",
+      "form": { "name": "防火対象物使用開始（変更）届出書", "number": "様式第3号", "url": "https://www.city.okayama.jp/shisei/0000010355.html" },
+      "basis": "岡山市火災予防条例 第53条、岡山市火災予防規則 第9条",
+      "rule_ref": "src/rules/cities/okayama.ts",
+      "checked_scope": "該当の条",
+      "note": "消防法施行規則第31条の3の設置届が要る建物以外は、建物の位置・構造・規模と消防用設備等の図書を添える（規則第9条第2項）。休止していた建物を再び使うときも対象。休止・廃止のときは様式第3号の2（規則第9条第3項）",
+      "sources": [
+        { "label": "岡山市火災予防条例（昭和37年市条例第16号。例規検索で開く）", "url": "https://krq800.legal-square.com/HAS-Shohin/page/SJSrbLogin.jsf" },
+        { "label": "岡山市火災予防規則（昭和59年市規則第69号。例規検索で開く）", "url": "https://krq800.legal-square.com/HAS-Shohin/page/SJSrbLogin.jsf" }
+      ],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "kaki-setsubi",
+      "status": "定めあり",
+      "title": "火を使用する設備等の設置届",
+      "deadline": "着工する日の5日前まで",
+      "scope": "条例第54条第1項第1号〜第15号の設備。厨房設備は同一厨房室の入力の合計350kW以上、蓄電池設備は20kWh超、サウナ設備は個人が設ける簡易サウナ設備と一般の住宅に設ける一般サウナ設備を除くもの",
+      "target": "所轄消防署長",
+      "form": { "name": "火を使用する設備等の設置届出書", "number": "様式第5号" },
+      "basis": "岡山市火災予防条例 第54条、岡山市火災予防規則 第10条",
+      "rule_ref": "src/rules/cities/okayama.ts",
+      "checked_scope": "該当の条",
+      "note": "発電・変電・蓄電池設備は様式第6号。水素ガスを充塡する気球は掲揚する日の3日前まで。第1号〜第13号の設備を屋外に設けるものは対象外（条例第54条第1項ただし書）。変更・廃止のときも届け出る（規則第10条）",
+      "sources": [
+        { "label": "岡山市火災予防条例（昭和37年市条例第16号。例規検索で開く）", "url": "https://krq800.legal-square.com/HAS-Shohin/page/SJSrbLogin.jsf" },
+        { "label": "岡山市火災予防規則（昭和59年市規則第69号。例規検索で開く）", "url": "https://krq800.legal-square.com/HAS-Shohin/page/SJSrbLogin.jsf" }
+      ],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "kaen",
+      "status": "定めあり",
+      "title": "火災とまぎらわしい煙又は火炎を発するおそれのある行為（たき火を含む）の届出",
+      "deadline": "実施する日の前日まで",
+      "scope": "たき火を含む、火災とまぎらわしい煙又は火炎を発するおそれのある行為",
+      "target": "所轄消防署長",
+      "form": { "name": null, "number": "様式第10号" },
+      "basis": "岡山市火災予防条例 第55条第1項第1号、岡山市火災予防規則 第11条第1号",
+      "rule_ref": "src/rules/cities/okayama.ts",
+      "checked_scope": "該当の条",
+      "note": "やむを得ない場合に限り口頭でよい（規則第11条ただし書）",
+      "sources": [
+        { "label": "岡山市火災予防条例（昭和37年市条例第16号。例規検索で開く）", "url": "https://krq800.legal-square.com/HAS-Shohin/page/SJSrbLogin.jsf" },
+        { "label": "岡山市火災予防規則（昭和59年市規則第69号。例規検索で開く）", "url": "https://krq800.legal-square.com/HAS-Shohin/page/SJSrbLogin.jsf" }
+      ],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "enka",
+      "status": "定めあり",
+      "title": "煙火の届出",
+      "deadline": "実施する日の2日前まで",
+      "target": "所轄消防署長",
+      "basis": "岡山市火災予防条例 第55条第1項第2号、岡山市火災予防規則 第11条",
+      "checked_scope": "該当の条",
+      "sources": [
+        { "label": "岡山市火災予防条例（昭和37年市条例第16号。例規検索で開く）", "url": "https://krq800.legal-square.com/HAS-Shohin/page/SJSrbLogin.jsf" },
+        { "label": "岡山市火災予防規則（昭和59年市規則第69号。例規検索で開く）", "url": "https://krq800.legal-square.com/HAS-Shohin/page/SJSrbLogin.jsf" }
+      ],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "saimono",
+      "status": "定めあり",
+      "title": "催物開催届",
+      "deadline": "開催する日の4日前まで",
+      "scope": "劇場等以外の建築物その他の工作物で演劇・映画などの催物を開く場合に必要。物品販売だけなら対象か所轄に確認する",
+      "target": "所轄消防署長",
+      "form": { "name": "催物開催届出書", "number": "様式第12号" },
+      "basis": "岡山市火災予防条例 第55条第1項第3号、岡山市火災予防規則 第11条第3号",
+      "rule_ref": "src/rules/cities/okayama.ts",
+      "checked_scope": "該当の条",
+      "sources": [
+        { "label": "岡山市火災予防条例（昭和37年市条例第16号。例規検索で開く）", "url": "https://krq800.legal-square.com/HAS-Shohin/page/SJSrbLogin.jsf" },
+        { "label": "岡山市火災予防規則（昭和59年市規則第69号。例規検索で開く）", "url": "https://krq800.legal-square.com/HAS-Shohin/page/SJSrbLogin.jsf" }
+      ],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "dansui",
+      "status": "定めあり",
+      "title": "水道断水・減水の届出",
+      "deadline": "実施する日の2日前まで",
+      "scope": "水道の断水又は減水",
+      "target": "所轄消防署長",
+      "form": { "name": "水道断水・減水届出書", "number": "様式第13号" },
+      "basis": "岡山市火災予防条例 第55条第1項第4号、岡山市火災予防規則 第11条第4号",
+      "rule_ref": "src/rules/cities/okayama.ts",
+      "checked_scope": "該当の条",
+      "note": "やむを得ない場合に限り口頭でよい（規則第11条ただし書）",
+      "sources": [
+        { "label": "岡山市火災予防条例（昭和37年市条例第16号。例規検索で開く）", "url": "https://krq800.legal-square.com/HAS-Shohin/page/SJSrbLogin.jsf" },
+        { "label": "岡山市火災予防規則（昭和59年市規則第69号。例規検索で開く）", "url": "https://krq800.legal-square.com/HAS-Shohin/page/SJSrbLogin.jsf" }
+      ],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "doro-koji",
+      "status": "定めあり",
+      "title": "道路の工事・占用の届出",
+      "deadline": "実施する日の2日前まで",
+      "scope": "消火活動に支障を及ぼすおそれのある道路の工事・占用",
+      "target": "所轄消防署長",
+      "basis": "岡山市火災予防条例 第55条第1項第5号、岡山市火災予防規則 第11条",
+      "checked_scope": "該当の条",
+      "note": "やむを得ない場合に限り口頭でよい（規則第11条ただし書）",
+      "sources": [
+        { "label": "岡山市火災予防条例（昭和37年市条例第16号。例規検索で開く）", "url": "https://krq800.legal-square.com/HAS-Shohin/page/SJSrbLogin.jsf" },
+        { "label": "岡山市火災予防規則（昭和59年市規則第69号。例規検索で開く）", "url": "https://krq800.legal-square.com/HAS-Shohin/page/SJSrbLogin.jsf" }
+      ],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "roten",
+      "status": "定めあり",
+      "title": "露店等の開設届",
+      "deadline": "開設する日の4日前まで",
+      "scope": "祭礼・縁日など多数の者の集合する催しで、対象火気器具等を使う露店",
+      "target": "所轄消防署長",
+      "form": { "name": "露店等の開設届出書", "number": "様式第14号の2" },
+      "basis": "岡山市火災予防条例 第55条第1項第6号、岡山市火災予防規則 第11条第5号",
+      "rule_ref": "src/rules/cities/okayama.ts",
+      "checked_scope": "該当の条",
+      "sources": [
+        { "label": "岡山市火災予防条例（昭和37年市条例第16号。例規検索で開く）", "url": "https://krq800.legal-square.com/HAS-Shohin/page/SJSrbLogin.jsf" },
+        { "label": "岡山市火災予防規則（昭和59年市規則第69号。例規検索で開く）", "url": "https://krq800.legal-square.com/HAS-Shohin/page/SJSrbLogin.jsf" }
+      ],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "shoryo-kikenbutsu",
+      "status": "定めあり",
+      "title": "少量危険物・指定可燃物の貯蔵・取扱いの届出",
+      "deadline": "貯蔵し、又は取り扱う日の7日前まで",
+      "scope": "指定数量の5分の1以上（一般の住宅では2分の1以上）指定数量未満の危険物、又は届出の数量以上の指定可燃物を貯蔵し、又は取り扱う",
+      "target": "所轄消防署長",
+      "form": { "name": "少量危険物・指定可燃物 貯蔵・取扱い届出書", "number": "様式第16号" },
+      "basis": "岡山市火災予防条例 第56条、岡山市火災予防規則 第12条",
+      "rule_ref": "src/rules/cities/okayama.ts",
+      "checked_scope": "該当の条",
+      "note": "変更・廃止のときも届け出る（規則第12条、様式第17号・第18号）",
+      "sources": [
+        { "label": "岡山市火災予防条例（昭和37年市条例第16号。例規検索で開く）", "url": "https://krq800.legal-square.com/HAS-Shohin/page/SJSrbLogin.jsf" },
+        { "label": "岡山市火災予防規則（昭和59年市規則第69号。例規検索で開く）", "url": "https://krq800.legal-square.com/HAS-Shohin/page/SJSrbLogin.jsf" }
+      ],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "koji",
+      "status": "定めあり",
+      "title": "消防用設備等の工事設計書の届出",
+      "deadline": "着手する日の10日前まで",
+      "scope": "消防用設備等や簡易自動消火装置の設置工事（条例第57条の3、規則第13条の4）",
+      "target": "所轄消防署長",
+      "form": { "name": "工事設計書", "number": "様式第23号の2" },
+      "basis": "岡山市火災予防条例 第57条の2・第57条の3、岡山市火災予防規則 第13条の3・第13条の4",
+      "rule_ref": "src/rules/cities/okayama.ts",
+      "checked_scope": "該当の条",
+      "note": "工事計画そのものの届出は条例にない。建築確認の申請等をする建築主は、消防用設備等の設置計画（様式第23号）を出す（条例第57条の2）",
+      "sources": [
+        { "label": "岡山市火災予防条例（昭和37年市条例第16号。例規検索で開く）", "url": "https://krq800.legal-square.com/HAS-Shohin/page/SJSrbLogin.jsf" },
+        { "label": "岡山市火災予防規則（昭和59年市規則第69号。例規検索で開く）", "url": "https://krq800.legal-square.com/HAS-Shohin/page/SJSrbLogin.jsf" }
+      ],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "yosetsu",
+      "status": "定めなし",
+      "title": "溶接・溶断作業の届出",
+      "basis": "岡山市火災予防条例 第55条",
+      "rule_ref": "src/rules/cities/okayama.ts",
+      "checked_scope": "該当の条",
+      "note": "確かめたのは届出の条で、条例の全文ではない。可燃性の物品の付近での溶接作業等の禁止と、火花の飛散防止などの措置は必要（条例第29条）",
+      "sources": [{ "label": "岡山市火災予防条例（昭和37年市条例第16号。例規検索で開く）", "url": "https://krq800.legal-square.com/HAS-Shohin/page/SJSrbLogin.jsf" }],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "kunren",
+      "status": "定めなし",
+      "title": "消防訓練の届出",
+      "basis": "消防法施行規則 第三条第十項・第十一項",
+      "rule_ref": "src/rules/filing-base.ts",
+      "checked_scope": "該当の条",
+      "note": "条例に定めはなく、国の規則による通報（特定用途の防火対象物は、あらかじめ消防機関に通報）",
+      "sources": [{ "label": "岡山市火災予防条例（昭和37年市条例第16号。例規検索で開く）", "url": "https://krq800.legal-square.com/HAS-Shohin/page/SJSrbLogin.jsf" }],
+      "checked": "2026-10-20"
+    }
+  ],
+  "unverified": [
+    { "item": "市町村コード", "reason": "総務省の一覧と突き合わせていない", "next": "総務省 全国地方公共団体コード" },
+    { "item": "受託区域（吉備中央町）に適用される火災予防条例", "reason": "岡山市の条例か吉備中央町の条例かを確かめていない", "next": "吉備中央町の例規集、西消防署" },
+    { "item": "様式第10号の正式な名称", "reason": "様式一覧のページの表記でしか確かめていない", "next": "岡山市火災予防規則の様式" },
+    { "item": "電子申請ができる手続の一覧", "reason": "一覧がワード形式の添付ファイルで、中身を読んでいない（消防署ごとに申請する。電子メールは受け付けない）", "next": "https://www.city.okayama.jp/kurashi/0000036191.html" },
+    { "item": "北消防署・西消防署の町名単位の管轄区域", "reason": "管轄区域図が画像で、中学校区の分け方だけを書いた", "next": "岡山市消防局" },
+    { "item": "様式の一覧のページの URL と、少量危険物以外の提出部数", "reason": "既存の資料に記載がない", "next": "岡山市消防局の公式サイト" },
+    { "item": "煙火・道路工事の届出の様式", "reason": "様式第10号〜第14号の2のどれに当たるかの記載がない", "next": "岡山市火災予防規則 第11条" },
+    { "item": "溶接・溶断作業・消防訓練の届出が条例の全文で「定めなし」か", "reason": "届出の条だけを確かめた", "next": "岡山市火災予防条例の全文" }
+  ]
+}

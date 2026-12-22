@@ -1,0 +1,221 @@
+{
+  "id": "saitama-city",
+  "name": "さいたま市消防局",
+  "kind": "単独",
+  "prefecture": "埼玉県",
+  "municipalities": [
+    { "code": null, "name": "さいたま市", "relation": "本体", "ordinance": "さいたま市火災予防条例" }
+  ],
+  "contacts": [
+    { "role": "消防局 予防部 予防課（制度全般）", "tel": "048-833-7509" }
+  ],
+  "stations": {
+    "sources": [{ "label": "さいたま市 消防署・出張所の紹介（2026-10-08 更新）", "url": "https://www.city.saitama.lg.jp/008/014/002/p007055.html" }],
+    "checked": "2026-10-20",
+    "list": [
+      { "name": "西消防署", "area": "西区", "address": "さいたま市西区西大宮三丁目48番地", "tel": "048-625-2861" },
+      { "name": "北消防署", "area": "北区", "address": "さいたま市北区宮原町四丁目66番地14", "tel": "048-654-3685" },
+      { "name": "大宮消防署", "area": "大宮区", "address": "さいたま市大宮区天沼町一丁目893番地", "tel": "048-648-6552" },
+      { "name": "見沼消防署", "area": "見沼区", "address": "さいたま市見沼区大字片柳1087番地1", "tel": "048-681-0121" },
+      { "name": "中央消防署", "area": "中央区", "address": "さいたま市中央区下落合四丁目13番10号", "tel": "048-857-8493" },
+      { "name": "桜消防署", "area": "桜区", "address": "さいたま市桜区田島四丁目23番7号", "tel": "048-836-0138" },
+      { "name": "浦和消防署", "area": "浦和区", "address": "さいたま市浦和区常盤六丁目1番28号", "tel": "048-833-7284" },
+      { "name": "南消防署", "area": "南区", "address": "さいたま市南区根岸三丁目10番7号", "tel": "048-861-0120" },
+      { "name": "緑消防署", "area": "緑区", "address": "さいたま市緑区大字大間木472番地", "tel": "048-875-1832" },
+      { "name": "岩槻消防署", "area": "岩槻区", "address": "さいたま市岩槻区大字岩槻5064番地1", "tel": "048-749-0121" }
+    ]
+  },
+  "ordinance": {
+    "name": "さいたま市火災予防条例",
+    "rule_name": "さいたま市火災予防規則",
+    "effective": "未確認（2026-10-20 に例規集で確かめた版）",
+    "sources": [
+      { "label": "さいたま市火災予防条例（平成13年条例第281号）", "url": "https://www1.g-reiki.net/saitamat/reiki_honbun/r375RG00000866.html" },
+      { "label": "さいたま市火災予防規則（平成13年規則第244号）", "url": "https://www1.g-reiki.net/saitamat/reiki_honbun/r375RG00000867.html" }
+    ],
+    "checked": "2026-10-20"
+  },
+  "submission": {
+    "copies": "1部。副本への届出済印の押印はない（令和3年4月1日から）",
+    "forms_page": "https://www.city.saitama.lg.jp/001/011/014/011/004/p076108.html",
+    "e_application": { "method": "独自システム", "procedures": [] },
+    "sources": [
+      { "label": "火災予防条例関係届出書（管理指導課に届出するもの、2024-02-19 更新）", "url": "https://www.city.saitama.lg.jp/001/011/014/011/004/p076108.html" },
+      { "label": "火災予防条例関係の届出書（消防署又は出張所に届出するもの、2023-11-27 更新）", "url": "https://www.city.saitama.lg.jp/001/011/014/011/004/p076111.html" }
+    ],
+    "checked": "2026-10-20"
+  },
+  "filings": [
+    {
+      "procedure": "shiyo-kaishi",
+      "status": "定めあり",
+      "title": "防火対象物使用開始届",
+      "deadline": "使用開始の日の7日前まで",
+      "scope": "令別表第1の防火対象物（(19)項・(20)項を除く）を使用する場合は規模にかかわらず必要",
+      "target": "消防長（窓口は所在区の消防署 管理指導課）",
+      "form": { "name": "防火対象物使用開始(変更)届出書", "number": "様式第4号" },
+      "basis": "さいたま市火災予防条例 第63条、さいたま市火災予防規則 第8条",
+      "rule_ref": "src/rules/cities/saitama.ts",
+      "checked_scope": "該当の条",
+      "note": "防火対象物棟別概要追加書（様式第5号）も出す。届け出た事項を変更するときも届け出る（条例第63条第2項）。届出をしない・虚偽の届出は5万円以下の過料（条例第73条）",
+      "sources": [
+        { "label": "さいたま市火災予防条例（平成13年条例第281号）", "url": "https://www1.g-reiki.net/saitamat/reiki_honbun/r375RG00000866.html" },
+        { "label": "さいたま市火災予防規則（平成13年規則第244号）", "url": "https://www1.g-reiki.net/saitamat/reiki_honbun/r375RG00000867.html" }
+      ],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "kaki-setsubi",
+      "status": "定めあり",
+      "title": "火を使用する設備等設置届",
+      "deadline": "あらかじめ",
+      "scope": "条例第64条第1号〜第18号の設備。厨房設備は同一厨房室の入力の合計350kW以上、蓄電池設備は20kWh超、サウナ設備は個人が設ける簡易サウナ設備と個人の住居に設ける一般サウナ設備を除くもの",
+      "target": "消防長（窓口は所在区の消防署 管理指導課）",
+      "form": { "name": "火を使用する設備等設置届出書", "number": "様式第6号" },
+      "basis": "さいたま市火災予防条例 第64条、さいたま市火災予防規則 第9条",
+      "rule_ref": "src/rules/cities/saitama.ts",
+      "checked_scope": "該当の条",
+      "note": "様式第6号は厨房設備の記載例で確かめた。サウナ設備・蓄電池設備は様式第6号〜第9号のどれかを確かめていない",
+      "sources": [
+        { "label": "さいたま市火災予防条例（平成13年条例第281号）", "url": "https://www1.g-reiki.net/saitamat/reiki_honbun/r375RG00000866.html" },
+        { "label": "さいたま市火災予防規則（平成13年規則第244号）", "url": "https://www1.g-reiki.net/saitamat/reiki_honbun/r375RG00000867.html" }
+      ],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "kaen",
+      "status": "定めあり",
+      "title": "火災とまぎらわしい煙等を発するおそれのある行為の届出",
+      "deadline": "あらかじめ",
+      "scope": "火災とまぎらわしい煙又は火炎を発するおそれのある行為",
+      "target": "消防長（窓口は所在区の消防署又は出張所）",
+      "form": { "name": null, "number": "様式第10号〜第14号の2のうち該当するもの" },
+      "basis": "さいたま市火災予防条例 第65条第1号、さいたま市火災予防規則 第10条",
+      "rule_ref": "src/rules/cities/saitama.ts",
+      "checked_scope": "該当の条",
+      "note": "軽易なものは口頭で届け出ることができる（規則第10条ただし書）",
+      "sources": [
+        { "label": "さいたま市火災予防条例（平成13年条例第281号）", "url": "https://www1.g-reiki.net/saitamat/reiki_honbun/r375RG00000866.html" },
+        { "label": "さいたま市火災予防規則（平成13年規則第244号）", "url": "https://www1.g-reiki.net/saitamat/reiki_honbun/r375RG00000867.html" }
+      ],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "saimono",
+      "status": "定めあり",
+      "title": "催物開催届",
+      "deadline": "あらかじめ",
+      "scope": "劇場等以外の建築物その他の工作物で演劇・映画などの催物を開く場合に必要。一時的な物品販売だけなら対象か所轄に確認する",
+      "target": "消防長（窓口は所在区の消防署又は出張所）",
+      "form": { "name": "催物開催届出書", "number": "様式第10号〜第14号の2のうち該当するもの" },
+      "basis": "さいたま市火災予防条例 第65条第3号、さいたま市火災予防規則 第10条",
+      "rule_ref": "src/rules/cities/saitama.ts",
+      "checked_scope": "該当の条",
+      "note": "さいたま市の条例には一時使用の届出の規定はない。様式番号の対応（第10号〜第14号の2のどれか）は様式ページで要確認",
+      "sources": [
+        { "label": "さいたま市火災予防条例（平成13年条例第281号）", "url": "https://www1.g-reiki.net/saitamat/reiki_honbun/r375RG00000866.html" },
+        { "label": "さいたま市火災予防規則（平成13年規則第244号）", "url": "https://www1.g-reiki.net/saitamat/reiki_honbun/r375RG00000867.html" }
+      ],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "dansui",
+      "status": "定めあり",
+      "title": "断水・減水の届出",
+      "deadline": "あらかじめ",
+      "scope": "水道の断水又は減水",
+      "target": "消防長（窓口は所在区の消防署又は出張所）",
+      "form": { "name": "水道の断減水届出書", "number": "様式第10号〜第14号の2のうち該当するもの" },
+      "basis": "さいたま市火災予防条例 第65条第4号、さいたま市火災予防規則 第10条",
+      "rule_ref": "src/rules/cities/saitama.ts",
+      "checked_scope": "該当の条",
+      "note": "軽易なものは口頭で届け出ることができる（規則第10条ただし書）",
+      "sources": [
+        { "label": "さいたま市火災予防条例（平成13年条例第281号）", "url": "https://www1.g-reiki.net/saitamat/reiki_honbun/r375RG00000866.html" },
+        { "label": "さいたま市火災予防規則（平成13年規則第244号）", "url": "https://www1.g-reiki.net/saitamat/reiki_honbun/r375RG00000867.html" }
+      ],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "roten",
+      "status": "定めあり",
+      "title": "露店等の開設届",
+      "deadline": "あらかじめ",
+      "scope": "祭礼・縁日・花火大会・展示会など多数の者の集合する催しで、対象火気器具等を使う露店等",
+      "target": "消防長（窓口は所在区の消防署又は出張所）",
+      "form": { "name": "露店等の開設届出書", "number": "様式第10号〜第14号の2のうち該当するもの" },
+      "basis": "さいたま市火災予防条例 第65条第6号、さいたま市火災予防規則 第10条",
+      "rule_ref": "src/rules/cities/saitama.ts",
+      "checked_scope": "該当の条",
+      "note": "指定催しなどで火災予防上必要な業務に関する計画が出された場合は不要（条例第65条第6号ただし書）",
+      "sources": [
+        { "label": "さいたま市火災予防条例（平成13年条例第281号）", "url": "https://www1.g-reiki.net/saitamat/reiki_honbun/r375RG00000866.html" },
+        { "label": "さいたま市火災予防規則（平成13年規則第244号）", "url": "https://www1.g-reiki.net/saitamat/reiki_honbun/r375RG00000867.html" }
+      ],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "shoryo-kikenbutsu",
+      "status": "定めあり",
+      "title": "少量危険物・指定可燃物の貯蔵・取扱いの届出",
+      "deadline": "あらかじめ",
+      "scope": "指定数量の5分の1以上（個人の住居では2分の1以上）指定数量未満の危険物、又は別表第8の数量の5倍以上の指定可燃物を貯蔵・取扱う",
+      "target": "消防長（窓口は所在区の消防署 管理指導課）",
+      "form": { "name": "少量危険物・指定可燃物の貯蔵・取扱い届出書", "number": "様式第16号" },
+      "basis": "さいたま市火災予防条例 第67条、さいたま市火災予防規則 第12条",
+      "rule_ref": "src/rules/cities/saitama.ts",
+      "checked_scope": "該当の条",
+      "note": "廃止するときも届け出る（条例第67条第2項、規則第12条第2項・様式第17号）",
+      "sources": [
+        { "label": "さいたま市火災予防条例（平成13年条例第281号）", "url": "https://www1.g-reiki.net/saitamat/reiki_honbun/r375RG00000866.html" },
+        { "label": "さいたま市火災予防規則（平成13年規則第244号）", "url": "https://www1.g-reiki.net/saitamat/reiki_honbun/r375RG00000867.html" }
+      ],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "koji",
+      "status": "定めなし",
+      "title": "工事計画の届出",
+      "basis": "さいたま市火災予防条例 第63条第2項・第64条",
+      "rule_ref": "src/rules/cities/saitama.ts",
+      "checked_scope": "該当の条",
+      "note": "確かめたのは届出の条で、条例の全文ではない。用途など届け出た事項が変わるなら使用開始届の変更（7日前）、火を使用する設備等を設けるならその設置届（あらかじめ）が要る",
+      "sources": [{ "label": "さいたま市火災予防条例（平成13年条例第281号）", "url": "https://www1.g-reiki.net/saitamat/reiki_honbun/r375RG00000866.html" }],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "yosetsu",
+      "status": "定めなし",
+      "title": "溶接・溶断作業の届出",
+      "basis": "さいたま市火災予防条例 第63条〜第67条",
+      "rule_ref": "src/rules/cities/saitama.ts",
+      "checked_scope": "該当の条",
+      "note": "確かめたのは届出の条で、条例の全文ではない。防火管理者の火気管理や、工事中の防火管理は別途必要",
+      "sources": [{ "label": "さいたま市火災予防条例（平成13年条例第281号）", "url": "https://www1.g-reiki.net/saitamat/reiki_honbun/r375RG00000866.html" }],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "kunren",
+      "status": "定めなし",
+      "title": "消防訓練の届出",
+      "basis": "消防法施行規則 第三条第十項・第十一項",
+      "rule_ref": "src/rules/filing-base.ts",
+      "checked_scope": "該当の条",
+      "note": "条例に定めはなく、国の規則による通報（特定用途の防火対象物は、あらかじめ消防機関に通報）。さいたま市消防局は「消防訓練実施書」の様式と電子申請を案内している（建物がある区の消防署・出張所）",
+      "sources": [{ "label": "さいたま市火災予防条例（平成13年条例第281号）", "url": "https://www1.g-reiki.net/saitamat/reiki_honbun/r375RG00000866.html" }],
+      "checked": "2026-10-20"
+    }
+  ],
+  "unverified": [
+    { "item": "市町村コード", "reason": "総務省の一覧と突き合わせていない", "next": "総務省 全国地方公共団体コード" },
+    { "item": "火煙・催物・断減水・露店の届出の様式番号の対応", "reason": "規則第10条が「様式第10号から様式第14号の2までのうち、それぞれ該当するもの」とだけ書き、例規集で様式が省略されている", "next": "さいたま市消防局の様式のページ" },
+    { "item": "サウナ設備・蓄電池設備の届出の様式番号", "reason": "様式第6号〜第9号の範囲だけが分かっている", "next": "さいたま市消防局の様式のページ" },
+    { "item": "条例第65条の届出（火煙・催物・断水・露店）を受理する者", "reason": "条例は「消防長」、様式のページは消防署又は出張所。窓口と受理者の関係を確かめていない", "next": "さいたま市消防局 予防課" },
+    { "item": "一時使用の届出", "reason": "条例に定めがなく、物品販売だけの一時使用が催物（第65条第3号）に当たるかは所轄の判断", "next": "所轄の消防署" },
+    { "item": "消防訓練実施書の根拠", "reason": "様式のページに根拠条の記載がない", "next": "さいたま市消防局 予防課" },
+    { "item": "電子申請ができる手続の一覧と申請先の URL", "reason": "「オンライン市役所さいたま」などで多くの届出ができるとだけ控えている（防火対象物棟別概要追加書は電子申請できない）", "next": "さいたま市消防局の様式のページ" },
+    { "item": "火災予防条例の施行日（時点）", "reason": "既存の資料に例規集の内容現在の日付がない", "next": "さいたま市例規集" },
+    { "item": "煙火・道路工事の届出の条番号と様式", "reason": "窓口が消防署又は出張所であることだけを控えている", "next": "さいたま市火災予防条例 第65条" },
+    { "item": "溶接・溶断作業・消防訓練・工事計画の届出が条例の全文で「定めなし」か", "reason": "届出の条だけを確かめた", "next": "さいたま市火災予防条例の全文" }
+  ]
+}

@@ -3,7 +3,8 @@
 全政令指定都市版トドケデ AI（https://<英字>.todokede.jp）を、この名古屋市版から作るための都市ごとの値。2026-10-20 に各市の例規集と消防局の公式ページで確認して作成。
 
 - `<英字>/service.ts`・`stations.ts`・`prompt.ts`: 生成時に `src/config/` へ入る
-- `<英字>/honbu.json`: 消防本部の台帳（提出先・部数・期限・様式・根拠・電子申請の入口を、出所と確かめた日つきで持つ）。型と検査は `src/ledger/honbu.ts`、判定との突き合わせは `tests/unit/honbu-<英字>.test.ts`。2026-12-22 時点で広島だけ
+- `<英字>/honbu.json`: 消防本部の台帳（提出先・部数・期限・様式・根拠・電子申請の入口を、出所と確かめた日つきで持つ）。型と検査は `src/ledger/honbu.ts`、判定・`stations.ts` との突き合わせは `tests/unit/honbu-all.test.ts`（広島は `honbu-hiroshima.test.ts` も）。2026-12-22 時点で政令指定都市18・名古屋・京都・東京の21管轄。確かめていない値は `null` か「未確認」にして `unverified` に書く
+- `nagoya/`・`kyoto/`・`tokyo/` にあるのは `honbu.json` だけ（生成には使わない）。名古屋の値は `src/config/`、京都の消防署は kyoto-shobo-soudan から写した（住所は未確認）。東京の消防署の一覧は未作成
 - `<英字>/notes.md`: 使った一次情報（URL・確認日）と確認できなかった項目。生成時に `docs/city-notes.md` になる
 - 届出の判定は `src/rules/cities/<英字>.ts`（横浜・大阪は `src/rules/filings.ts`）
 

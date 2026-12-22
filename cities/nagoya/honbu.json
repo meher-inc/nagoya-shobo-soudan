@@ -1,0 +1,223 @@
+{
+  "id": "nagoya-city",
+  "name": "名古屋市消防局",
+  "kind": "単独",
+  "prefecture": "愛知県",
+  "municipalities": [
+    { "code": null, "name": "名古屋市", "relation": "本体", "ordinance": "名古屋市火災予防条例" }
+  ],
+  "contacts": [
+    { "role": "消防局 予防部 予防課 予防担当（制度全般）", "tel": "052-972-3542" }
+  ],
+  "stations": {
+    "sources": [{ "label": "名古屋市消防局 名古屋市の各消防署（2026-06-24 更新）", "url": "https://www.city.nagoya.jp/bousai/shoubou/1012732/1012733/1012735.html" }],
+    "checked": "2026-10-20",
+    "list": [
+      { "name": "千種消防署", "area": "千種区", "address": "名古屋市千種区希望ケ丘二丁目6番21号", "tel": "052-764-0119" },
+      { "name": "東消防署", "area": "東区", "address": "名古屋市東区筒井一丁目8番30号", "tel": "052-935-0119" },
+      { "name": "北消防署", "area": "北区", "address": "名古屋市北区萩野通2丁目1番地", "tel": "052-981-0119" },
+      { "name": "西消防署", "area": "西区", "address": "名古屋市西区児玉二丁目25番22号", "tel": "052-521-0119" },
+      { "name": "中村消防署", "area": "中村区", "address": "名古屋市中村区大宮町1丁目53番地", "tel": "052-481-0119" },
+      { "name": "中消防署", "area": "中区", "address": "名古屋市中区栄一丁目23番13号 伏見ライフプラザ内", "tel": "052-231-0119" },
+      { "name": "昭和消防署", "area": "昭和区", "address": "名古屋市昭和区御器所通2丁目16番地の1", "tel": "052-841-0119" },
+      { "name": "瑞穂消防署", "area": "瑞穂区", "address": "名古屋市瑞穂区北原町3丁目17番地", "tel": "052-852-0119" },
+      { "name": "熱田消防署", "area": "熱田区", "address": "名古屋市熱田区高蔵町4番9号", "tel": "052-671-0119" },
+      { "name": "中川消防署", "area": "中川区", "address": "名古屋市中川区高畑一丁目224番地", "tel": "052-363-0119" },
+      { "name": "港消防署", "area": "港区", "address": "名古屋市港区千鳥一丁目11番19号", "tel": "052-661-0119" },
+      { "name": "南消防署", "area": "南区", "address": "名古屋市南区桜本町24番地", "tel": "052-825-0119" },
+      { "name": "守山消防署", "area": "守山区", "address": "名古屋市守山区西新11番8号", "tel": "052-791-0119" },
+      { "name": "緑消防署", "area": "緑区", "address": "名古屋市緑区滝ノ水四丁目2007番地", "tel": "052-896-0119" },
+      { "name": "名東消防署", "area": "名東区", "address": "名古屋市名東区野間町40番地", "tel": "052-703-0119" },
+      { "name": "天白消防署", "area": "天白区", "address": "名古屋市天白区原五丁目2506番地", "tel": "052-801-0119" }
+    ]
+  },
+  "ordinance": {
+    "name": "名古屋市火災予防条例",
+    "rule_name": "消防法等施行細則",
+    "effective": "令和8年版（名古屋市消防局が公開する PDF）",
+    "sources": [
+      { "label": "名古屋市火災予防条例（令和8年版 PDF）", "url": null },
+      { "label": "消防法等施行細則（名古屋市）", "url": null }
+    ],
+    "checked": "2026-10-20"
+  },
+  "submission": {
+    "copies": "火を使用する設備等の設置届・少量危険物等の届出は、届出書の写し1部を添える（消防法等施行細則 第13条・第15条）。ほかの届出は未確認。電子申請では副本が発行されない",
+    "forms_page": null,
+    "e_application": { "method": "独自システム", "url": "https://www.city.nagoya.jp/bousai/shoubou/1013208/1013336.html", "procedures": ["shiyo-kaishi", "kaki-setsubi", "saimono", "roten"] },
+    "sources": [
+      { "label": "火災予防などに関する電子申請対象手続の拡大（2025-10-16 更新）", "url": "https://www.city.nagoya.jp/bousai/shoubou/1013208/1013336.html" },
+      { "label": "防火対象物使用開始届 電子申請サービス（2026-09-18 更新）", "url": "https://www.city.nagoya.jp/bousai/shoubou/1013208/1034498/1013209/1013235/1013238.html" }
+    ],
+    "checked": "2026-10-20"
+  },
+  "filings": [
+    {
+      "procedure": "shiyo-kaishi",
+      "status": "定めあり",
+      "title": "防火対象物使用開始届",
+      "deadline": "使用開始の日の7日前まで",
+      "scope": "令別表第一の防火対象物（(19)項・(20)項を除く）を使用する場合は規模にかかわらず必要",
+      "target": "消防署長",
+      "form": { "name": null, "number": "別記第6の様式" },
+      "basis": "名古屋市火災予防条例 第66条、消防法等施行細則 第10条",
+      "rule_ref": "src/rules/filings.ts",
+      "checked_scope": "該当の条",
+      "sources": [
+        { "label": "名古屋市火災予防条例（令和8年版 PDF）", "url": null },
+        { "label": "消防法等施行細則（名古屋市）", "url": null },
+        { "label": "防火対象物使用開始届 電子申請サービス（2026-09-18 更新）", "url": "https://www.city.nagoya.jp/bousai/shoubou/1013208/1034498/1013209/1013235/1013238.html" }
+      ],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "kaki-setsubi",
+      "status": "定めあり",
+      "title": "火を使用する設備等の設置届",
+      "deadline": "あらかじめ",
+      "scope": "条例第68条各号の設備。厨房設備は排気用ダクト等を有するもの（入力の大小を問わない）、蓄電池設備は20kWh超、サウナ設備は個人の住居に設けるものなどを除くもの",
+      "target": "消防署長",
+      "form": { "name": null, "number": "別記第9の様式" },
+      "basis": "名古屋市火災予防条例 第68条、消防法等施行細則 第13条",
+      "rule_ref": "src/rules/filings.ts",
+      "checked_scope": "該当の条",
+      "note": "関係図面を添える（細則第13条）",
+      "sources": [
+        { "label": "名古屋市火災予防条例（令和8年版 PDF）", "url": null },
+        { "label": "消防法等施行細則（名古屋市）", "url": null }
+      ],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "kaen",
+      "status": "定めあり",
+      "title": "火災とまぎらわしい煙等を発するおそれのある行為の届出",
+      "deadline": "あらかじめ",
+      "scope": "火災とまぎらわしい煙又は火炎を発するおそれのある行為",
+      "target": "消防署長",
+      "basis": "名古屋市火災予防条例 第69条第1号",
+      "rule_ref": "src/rules/filings.ts",
+      "checked_scope": "該当の条",
+      "sources": [{ "label": "名古屋市火災予防条例（令和8年版 PDF）", "url": null }],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "saimono",
+      "status": "定めあり",
+      "title": "催物の開催の届出",
+      "deadline": "あらかじめ",
+      "scope": "劇場等以外の場所での演劇・映画などの催物は届出が要る。一時的な物品販売だけなら対象か所轄に確認する",
+      "target": "消防署長",
+      "basis": "名古屋市火災予防条例 第69条第4号",
+      "rule_ref": "src/rules/filings.ts",
+      "checked_scope": "該当の条",
+      "sources": [{ "label": "名古屋市火災予防条例（令和8年版 PDF）", "url": null }],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "dansui",
+      "status": "定めあり",
+      "title": "断水・減水の届出",
+      "deadline": "あらかじめ",
+      "scope": "水道の断水又は減水",
+      "target": "消防署長",
+      "basis": "名古屋市火災予防条例 第69条第7号",
+      "rule_ref": "src/rules/filings.ts",
+      "checked_scope": "該当の条",
+      "sources": [{ "label": "名古屋市火災予防条例（令和8年版 PDF）", "url": null }],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "roten",
+      "status": "定めあり",
+      "title": "露店等の開設届",
+      "deadline": "あらかじめ",
+      "scope": "祭礼・縁日など多数の者の集合する催しで、対象火気器具等を使う露店",
+      "target": "消防署長",
+      "basis": "名古屋市火災予防条例 第69条第6号",
+      "rule_ref": "src/rules/filings.ts",
+      "checked_scope": "該当の条",
+      "sources": [{ "label": "名古屋市火災予防条例（令和8年版 PDF）", "url": null }],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "shoryo-kikenbutsu",
+      "status": "定めあり",
+      "title": "少量危険物等の貯蔵・取扱いの届出",
+      "deadline": "あらかじめ",
+      "scope": "少量危険物又は指定可燃物等を貯蔵し、又は取り扱う",
+      "target": "消防署長",
+      "basis": "名古屋市火災予防条例 第70条、消防法等施行細則 第15条",
+      "rule_ref": "src/rules/filings.ts",
+      "checked_scope": "該当の条",
+      "note": "関係図面と届出書の写し1部を添える（細則第15条）。やめたときは速やかに届け出る（条例第70条第2項）",
+      "sources": [
+        { "label": "名古屋市火災予防条例（令和8年版 PDF）", "url": null },
+        { "label": "消防法等施行細則（名古屋市）", "url": null }
+      ],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "koji-keikaku",
+      "status": "定めあり",
+      "title": "防火対象物工事計画届",
+      "deadline": "工事に着手する前",
+      "scope": "新築・増築・改築・移転・修繕・模様替え・用途変更の工事（建築確認の有無を問わない）",
+      "target": "消防署長",
+      "form": { "name": null, "number": "別記第7の様式" },
+      "basis": "名古屋市火災予防条例 第66条の2、消防法等施行細則 第11条",
+      "rule_ref": "src/rules/filings.ts",
+      "checked_scope": "該当の条",
+      "note": "関係図面を添える",
+      "sources": [
+        { "label": "名古屋市火災予防条例（令和8年版 PDF）", "url": null },
+        { "label": "消防法等施行細則（名古屋市）", "url": null }
+      ],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "yosetsu",
+      "status": "定めあり",
+      "title": "溶接・溶断作業の届出",
+      "deadline": "あらかじめ",
+      "scope": "溶接又は溶断の作業",
+      "target": "消防署長",
+      "form": { "name": null, "number": "別記第14の2の様式" },
+      "basis": "名古屋市火災予防条例 第69条第3号、消防法等施行細則 第14条",
+      "rule_ref": "src/rules/filings.ts",
+      "checked_scope": "該当の条",
+      "sources": [
+        { "label": "名古屋市火災予防条例（令和8年版 PDF）", "url": null },
+        { "label": "消防法等施行細則（名古屋市）", "url": null }
+      ],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "kunren",
+      "status": "定めあり",
+      "title": "消防訓練の届出",
+      "deadline": "実施の3日前まで",
+      "scope": "防火管理者（防災管理者）が消防訓練を実施する場合",
+      "target": "消防署長",
+      "form": { "name": null, "number": "消防吏員の協力を求めるときは別記第8の様式、それ以外は適宜の方法" },
+      "basis": "名古屋市火災予防条例 第67条、消防法等施行細則 第12条",
+      "rule_ref": "src/rules/filings.ts",
+      "checked_scope": "該当の条",
+      "sources": [
+        { "label": "名古屋市火災予防条例（令和8年版 PDF）", "url": null },
+        { "label": "消防法等施行細則（名古屋市）", "url": null }
+      ],
+      "checked": "2026-10-20"
+    }
+  ],
+  "unverified": [
+    { "item": "市町村コード", "reason": "総務省の一覧と突き合わせていない", "next": "総務省 全国地方公共団体コード" },
+    { "item": "名古屋市火災予防条例・消防法等施行細則の URL", "reason": "令和8年版の PDF で確かめたと書かれているが、URL が既存の資料に残っていない", "next": "名古屋市消防局の公式サイト、名古屋市例規類集" },
+    { "item": "様式の一覧のページの URL", "reason": "「消防に関する窓口による申請・届出（各種様式）」のページがあることだけを控えている", "next": "名古屋市消防局の公式サイト" },
+    { "item": "様式の名称と、催物・露店・火煙・断水・少量危険物の届出の様式", "reason": "判定のプログラムに様式番号の一部だけがある", "next": "消防法等施行細則 第10条〜第15条" },
+    { "item": "設備と少量危険物以外の提出部数", "reason": "既存の資料に記載がない", "next": "消防法等施行細則" },
+    { "item": "各消防署の予防課の直通番号", "reason": "公式サイトに記載がなく、代表番号を書いた", "next": "各消防署のページ" },
+    { "item": "一時的な物品販売が催物の届出に当たるか", "reason": "催物（第69条第4号）に当たるかは所轄の判断", "next": "所轄の消防署" },
+    { "item": "煙火・道路工事の届出", "reason": "既存の資料に記載がない", "next": "名古屋市火災予防条例 第69条" }
+  ]
+}

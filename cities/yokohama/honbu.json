@@ -1,0 +1,247 @@
+{
+  "id": "yokohama-city",
+  "name": "横浜市消防局",
+  "kind": "単独",
+  "prefecture": "神奈川県",
+  "municipalities": [
+    { "code": null, "name": "横浜市", "relation": "本体", "ordinance": "横浜市火災予防条例" }
+  ],
+  "contacts": [
+    { "role": "消防局 予防部 予防課（防火管理・火災予防の制度全般）", "tel": "045-334-6406" },
+    { "role": "消防局 予防部 指導課（火気使用設備等・消防用設備等・査察）", "tel": "045-334-6408" }
+  ],
+  "stations": {
+    "sources": [{ "label": "横浜市 消防局の組織と業務（各消防署の総務・予防課のページ）", "url": "https://www.city.yokohama.lg.jp/city-info/yokohamashi/org/shobo/soshiki-gyomu/index.html" }],
+    "checked": "2026-10-20",
+    "list": [
+      { "name": "鶴見消防署", "area": "鶴見区", "address": "横浜市鶴見区鶴見中央三丁目20番1号 鶴見区総合庁舎2階", "tel": "045-503-0119" },
+      { "name": "神奈川消防署", "area": "神奈川区", "address": "横浜市神奈川区広台太田町3番地8 神奈川区総合庁舎本館1階", "tel": "045-316-0119" },
+      { "name": "西消防署", "area": "西区", "address": "横浜市西区戸部本町50番11号", "tel": "045-313-0119" },
+      { "name": "中消防署", "area": "中区", "address": "横浜市中区山吹町2番地2", "tel": "045-251-0119" },
+      { "name": "南消防署", "area": "南区", "address": "横浜市南区浦舟町2丁目33番地 南区総合庁舎3階", "tel": "045-253-0119" },
+      { "name": "港南消防署", "area": "港南区", "address": "横浜市港南区港南四丁目2番10号 港南区総合庁舎2階", "tel": "045-844-0119" },
+      { "name": "保土ケ谷消防署", "area": "保土ケ谷区", "address": "横浜市保土ケ谷区神戸町140番地5", "tel": "045-342-0119" },
+      { "name": "旭消防署", "area": "旭区", "address": "横浜市旭区鶴ケ峰一丁目4番地12 旭区総合庁舎本館2階", "tel": "045-951-0119" },
+      { "name": "磯子消防署", "area": "磯子区", "address": "横浜市磯子区磯子二丁目1番3号", "tel": "045-753-0119" },
+      { "name": "金沢消防署", "area": "金沢区", "address": "横浜市金沢区泥亀二丁目9番1号 金沢区総合庁舎1階", "tel": "045-781-0119" },
+      { "name": "港北消防署", "area": "港北区", "address": "横浜市港北区大豆戸町26番地1 港北区総合庁舎2階", "tel": "045-546-0119" },
+      { "name": "緑消防署", "area": "緑区", "address": "横浜市緑区中山4丁目36番19号", "tel": "045-932-0119" },
+      { "name": "青葉消防署", "area": "青葉区", "address": "横浜市青葉区市ケ尾町33番地1", "tel": "045-974-0119" },
+      { "name": "都筑消防署", "area": "都筑区", "address": "横浜市都筑区茅ケ崎中央32番1号 都筑区総合庁舎2階", "tel": "045-945-0119" },
+      { "name": "戸塚消防署", "area": "戸塚区", "address": "横浜市戸塚区戸塚町4144番地", "tel": "045-881-0119" },
+      { "name": "栄消防署", "area": "栄区", "address": "横浜市栄区桂町301番地", "tel": "045-892-0119" },
+      { "name": "泉消防署", "area": "泉区", "address": "横浜市泉区和泉中央北五丁目1番1号 泉区総合庁舎2階・3階", "tel": "045-801-0119" },
+      { "name": "瀬谷消防署", "area": "瀬谷区", "address": "横浜市瀬谷区二ツ橋町190番地 瀬谷区総合庁舎1階", "tel": "045-362-0119" }
+    ]
+  },
+  "ordinance": {
+    "name": "横浜市火災予防条例",
+    "rule_name": "横浜市火災予防規則",
+    "effective": "未確認",
+    "sources": [
+      { "label": "横浜市火災予防条例", "url": null },
+      { "label": "横浜市火災予防規則", "url": null }
+    ],
+    "checked": "2026-10-20"
+  },
+  "submission": {
+    "copies": "未確認（断水・減水の届出を消防長に出すときは、断水区域がわたる消防署の管轄区域の数。横浜市火災予防規則 第31条第2項）",
+    "forms_page": "https://www.city.yokohama.lg.jp/bousai-kyukyu-bohan/shobo/download.html",
+    "e_application": { "method": "独自システム", "url": "https://www.city.yokohama.lg.jp/bousai-kyukyu-bohan/shobo/shinsei/20221209111121255.html", "procedures": [] },
+    "sources": [
+      { "label": "届出様式ダウンロード（2025-06-30 更新）", "url": "https://www.city.yokohama.lg.jp/bousai-kyukyu-bohan/shobo/download.html" },
+      { "label": "火災予防分野の電子申請（2024-07-30 更新）", "url": "https://www.city.yokohama.lg.jp/bousai-kyukyu-bohan/shobo/shinsei/20221209111121255.html" }
+    ],
+    "checked": "2026-10-20"
+  },
+  "filings": [
+    {
+      "procedure": "shiyo-kaishi",
+      "status": "定めあり",
+      "title": "防火対象物使用開始届",
+      "deadline": "使用開始日の7日前まで",
+      "scope": "令別表第一の防火対象物（(19)項・(20)項を除く）を使用する場合は規模にかかわらず必要",
+      "target": "消防署長",
+      "form": { "name": "防火対象物使用開始(変更)届出書", "number": "第8号様式" },
+      "inspection": "消火器・簡易消火用具・非常警報器具・誘導標識以外の消防用設備等があれば、使用開始前に消防署長の検査を受ける（条例第73条第2項）",
+      "basis": "横浜市火災予防条例 第73条、横浜市火災予防規則 第29条",
+      "rule_ref": "src/rules/filings.ts",
+      "checked_scope": "該当の条",
+      "sources": [
+        { "label": "横浜市消防局 届出様式ダウンロード（届出ごとの根拠条・期限の説明、2025-06-30 更新）", "url": "https://www.city.yokohama.lg.jp/bousai-kyukyu-bohan/shobo/download.html" },
+        { "label": "横浜市火災予防条例", "url": null },
+        { "label": "横浜市火災予防規則", "url": null }
+      ],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "kaki-setsubi",
+      "status": "定めあり",
+      "title": "火を使用する設備等の設置届",
+      "deadline": "あらかじめ（規則第35条により5日前まで）",
+      "scope": "条例第74条各号の設備。厨房設備は同一厨房室の入力の合計350kW以上、蓄電池設備は20kWh超、サウナ設備は個人的な使用のための簡易サウナ設備と個人の住居の一般サウナ設備を除くもの。厨房設備・蓄電池設備で個人の住居に設けるものは対象外",
+      "target": "消防署長",
+      "form": { "name": "火を使用する設備等の設置(変更)届出書", "number": "第9号様式" },
+      "inspection": "届け出て確認を受け、使用開始前に消防署長の検査を受ける（条例第74条第2項）",
+      "basis": "横浜市火災予防条例 第74条、横浜市火災予防規則 第30条・第35条",
+      "rule_ref": "src/rules/filings.ts",
+      "checked_scope": "該当の条",
+      "note": "発電設備・変電設備・蓄電池設備は電気設備設置(変更)届出書（第10号様式）",
+      "sources": [
+        { "label": "横浜市消防局 届出様式ダウンロード（届出ごとの根拠条・期限の説明、2025-06-30 更新）", "url": "https://www.city.yokohama.lg.jp/bousai-kyukyu-bohan/shobo/download.html" },
+        { "label": "横浜市火災予防条例", "url": null },
+        { "label": "横浜市火災予防規則", "url": null }
+      ],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "kaen",
+      "status": "定めあり",
+      "title": "火煙発生届",
+      "deadline": "実施する日の5日前まで（規則第35条）",
+      "scope": "たき火等を含む、火災と紛らわしい煙又は火炎を発するおそれのある行為",
+      "target": "消防署長",
+      "form": { "name": "火煙発生届出書", "number": "第12号様式" },
+      "basis": "横浜市火災予防条例 第75条第1号、横浜市火災予防規則 第31条・第35条",
+      "rule_ref": "src/rules/filings.ts",
+      "checked_scope": "該当の条",
+      "sources": [
+        { "label": "横浜市消防局 届出様式ダウンロード（届出ごとの根拠条・期限の説明、2025-06-30 更新）", "url": "https://www.city.yokohama.lg.jp/bousai-kyukyu-bohan/shobo/download.html" },
+        { "label": "横浜市火災予防条例", "url": null },
+        { "label": "横浜市火災予防規則", "url": null }
+      ],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "saimono",
+      "status": "定めあり",
+      "title": "催物開催届",
+      "deadline": "実施する日の5日前まで（規則第35条）",
+      "scope": "劇場等以外での演劇・映画などの催物、又は劇場等を一時的に観覧等に使う場合に必要。物品販売だけなら対象か所轄に確認する",
+      "target": "消防署長",
+      "form": { "name": "催物開催届出書", "number": "第14号様式" },
+      "basis": "横浜市火災予防条例 第75条第3号・第4号、横浜市火災予防規則 第31条",
+      "rule_ref": "src/rules/filings.ts",
+      "checked_scope": "該当の条",
+      "sources": [
+        { "label": "横浜市消防局 届出様式ダウンロード（届出ごとの根拠条・期限の説明、2025-06-30 更新）", "url": "https://www.city.yokohama.lg.jp/bousai-kyukyu-bohan/shobo/download.html" },
+        { "label": "横浜市火災予防条例", "url": null },
+        { "label": "横浜市火災予防規則", "url": null }
+      ],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "dansui",
+      "status": "定めあり",
+      "title": "水道断水・減水届",
+      "deadline": "実施する日の5日前まで（規則第35条）",
+      "scope": "水道の断水又は減水",
+      "target": "消防署長（区域が2以上の消防署の管轄にわたるときは消防長）",
+      "form": { "name": "水道断水・減水届出書", "number": "第15号様式" },
+      "basis": "横浜市火災予防条例 第75条第5号、横浜市火災予防規則 第31条・第35条",
+      "rule_ref": "src/rules/filings.ts",
+      "checked_scope": "該当の条",
+      "note": "消防長に出すときの部数は、断水区域がわたる消防署の管轄区域の数（規則第31条第2項）",
+      "sources": [
+        { "label": "横浜市消防局 届出様式ダウンロード（届出ごとの根拠条・期限の説明、2025-06-30 更新）", "url": "https://www.city.yokohama.lg.jp/bousai-kyukyu-bohan/shobo/download.html" },
+        { "label": "横浜市火災予防条例", "url": null },
+        { "label": "横浜市火災予防規則", "url": null }
+      ],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "roten",
+      "status": "定めあり",
+      "title": "露店等開設届",
+      "deadline": "実施する日の5日前まで（規則第35条）",
+      "scope": "祭礼・縁日など多数の者の集合する催しで、対象火気器具等を使う露店",
+      "target": "消防署長",
+      "form": { "name": "露店等開設届出書", "number": "第16号様式の2" },
+      "basis": "横浜市火災予防条例 第75条第7号、横浜市火災予防規則 第31条・第35条",
+      "rule_ref": "src/rules/filings.ts",
+      "checked_scope": "該当の条",
+      "sources": [
+        { "label": "横浜市消防局 届出様式ダウンロード（届出ごとの根拠条・期限の説明、2025-06-30 更新）", "url": "https://www.city.yokohama.lg.jp/bousai-kyukyu-bohan/shobo/download.html" },
+        { "label": "横浜市火災予防条例", "url": null },
+        { "label": "横浜市火災予防規則", "url": null }
+      ],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "shoryo-kikenbutsu",
+      "status": "定めあり",
+      "title": "少量危険物・指定可燃物貯蔵・取扱届",
+      "deadline": "あらかじめ（規則第35条により5日前まで）",
+      "scope": "少量危険物（個人の住居では指定数量の2分の1以上）又は指定可燃物を貯蔵し、又は取り扱う",
+      "target": "消防署長",
+      "form": { "name": null, "number": "第17号様式" },
+      "basis": "横浜市火災予防条例 第76条、横浜市火災予防規則 第32条・第35条",
+      "rule_ref": "src/rules/filings.ts",
+      "checked_scope": "該当の条",
+      "note": "変更・廃止のときも届け出る（条例第76条第2項）",
+      "sources": [
+        { "label": "横浜市消防局 届出様式ダウンロード（届出ごとの根拠条・期限の説明、2025-06-30 更新）", "url": "https://www.city.yokohama.lg.jp/bousai-kyukyu-bohan/shobo/download.html" },
+        { "label": "横浜市火災予防条例", "url": null },
+        { "label": "横浜市火災予防規則", "url": null }
+      ],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "koji",
+      "status": "定めあり",
+      "title": "消防用設備等の設置等計画の届出",
+      "deadline": "建築工事に着手する前",
+      "scope": "5階以上や延べ3,000㎡を超える建物などで、建築工事をして消防用設備等を設置・変更するとき（条例第78条）",
+      "target": "消防署長",
+      "form": { "name": "消防用設備等（特殊消防用設備等）設置（変更）計画届出書", "number": null },
+      "basis": "横浜市火災予防条例 第73条第3項・第78条、横浜市火災予防規則 第34条",
+      "rule_ref": "src/rules/filings.ts",
+      "checked_scope": "該当の条",
+      "note": "工事計画そのものの届出は条例にない。用途・構造・消防用設備等を変えるなら使用開始届の変更（7日前。条例第73条第3項）",
+      "sources": [
+        { "label": "横浜市消防局 届出様式ダウンロード（届出ごとの根拠条・期限の説明、2025-06-30 更新）", "url": "https://www.city.yokohama.lg.jp/bousai-kyukyu-bohan/shobo/download.html" },
+        { "label": "横浜市火災予防条例", "url": null },
+        { "label": "横浜市火災予防規則", "url": null }
+      ],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "yosetsu",
+      "status": "定めなし",
+      "title": "溶接・溶断作業の届出",
+      "basis": "横浜市火災予防条例 第75条",
+      "rule_ref": "src/rules/filings.ts",
+      "checked_scope": "該当の条",
+      "note": "確かめたのは届出の条で、条例の全文ではない。防火管理者の火気管理や、工事中の防火管理は別途必要",
+      "sources": [
+        { "label": "横浜市消防局 届出様式ダウンロード（届出ごとの根拠条・期限の説明、2025-06-30 更新）", "url": "https://www.city.yokohama.lg.jp/bousai-kyukyu-bohan/shobo/download.html" },
+        { "label": "横浜市火災予防条例", "url": null }
+      ],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "kunren",
+      "status": "定めなし",
+      "title": "消防訓練の届出",
+      "basis": "消防法施行規則 第三条第十項・第十一項",
+      "rule_ref": "src/rules/filing-base.ts",
+      "checked_scope": "該当の条",
+      "note": "条例に定めはなく、国の規則による通報（特定用途の防火対象物は、あらかじめ消防機関に通報）",
+      "sources": [
+        { "label": "横浜市消防局 届出様式ダウンロード（届出ごとの根拠条・期限の説明、2025-06-30 更新）", "url": "https://www.city.yokohama.lg.jp/bousai-kyukyu-bohan/shobo/download.html" },
+        { "label": "横浜市火災予防条例", "url": null }
+      ],
+      "checked": "2026-10-20"
+    }
+  ],
+  "unverified": [
+    { "item": "市町村コード", "reason": "総務省の一覧と突き合わせていない", "next": "総務省 全国地方公共団体コード" },
+    { "item": "横浜市火災予防条例・規則の例規集の URL と時点", "reason": "市の例規のページを開けず、URL を控えていない。規則第29条〜第35条の期限と様式番号は判定のプログラムに書かれた確認結果（2026-10-20）による", "next": "横浜市例規集" },
+    { "item": "火を使用する設備等・少量危険物の届出の「5日前まで」", "reason": "公式ページで根拠条は確かめたが、期限は判定のプログラムの記載（規則第35条）だけによる", "next": "横浜市火災予防規則 第35条" },
+    { "item": "各消防署の予防の窓口の直通番号", "reason": "総務・予防課の番号が本署の代表番号と同じ", "next": "各消防署のページ" },
+    { "item": "電子申請ができる手続の一覧", "reason": "火災予防分野の届出の多くが横浜市電子申請・届出システムでできるとだけ控えている", "next": "https://www.city.yokohama.lg.jp/bousai-kyukyu-bohan/shobo/shinsei/20221209111121255.html" },
+    { "item": "提出部数", "reason": "断水・減水のほかは既存の資料に記載がない", "next": "横浜市火災予防規則" },
+    { "item": "煙火（条例第75条第2号）・道路工事の届出の期限と様式", "reason": "条例第75条の届出であることだけを控えている", "next": "横浜市火災予防条例 第75条、横浜市火災予防規則 第31条・第35条" },
+    { "item": "溶接・溶断作業・消防訓練の届出が条例の全文で「定めなし」か", "reason": "届出の条だけを確かめた", "next": "横浜市火災予防条例の全文" }
+  ]
+}

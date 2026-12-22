@@ -1,0 +1,254 @@
+{
+  "id": "kyoto-city",
+  "name": "京都市消防局",
+  "kind": "単独",
+  "prefecture": "京都府",
+  "municipalities": [
+    { "code": null, "name": "京都市", "relation": "本体", "ordinance": "京都市火災予防条例" }
+  ],
+  "contacts": [],
+  "stations": {
+    "sources": [{ "label": "京都市消防局 京都市内の各消防署（消防分署）及び消防出張所（2025-04-21 更新）", "url": "https://www.city.kyoto.lg.jp/shobo/page/0000159860.html" }],
+    "checked": null,
+    "list": [
+      { "name": "北消防署", "area": "北区", "address": null, "tel": "075-491-4148" },
+      { "name": "上京消防署", "area": "上京区", "address": null, "tel": "075-431-1371" },
+      { "name": "左京消防署", "area": "左京区", "address": null, "tel": "075-723-0119" },
+      { "name": "中京消防署", "area": "中京区", "address": null, "tel": "075-841-6333" },
+      { "name": "東山消防署", "area": "東山区", "address": null, "tel": "075-541-0191" },
+      { "name": "山科消防署", "area": "山科区", "address": null, "tel": "075-592-9755" },
+      { "name": "下京消防署", "area": "下京区", "address": null, "tel": "075-361-4411" },
+      { "name": "南消防署", "area": "南区", "address": null, "tel": "075-681-0711" },
+      { "name": "右京消防署", "area": "右京区", "address": null, "tel": "075-871-0119" },
+      { "name": "西京消防署", "area": "西京区", "address": null, "tel": "075-392-6071" },
+      { "name": "伏見消防署", "area": "伏見区", "address": null, "tel": "075-641-5355" },
+      { "name": "醍醐消防分署", "area": "伏見区（醍醐地域）", "address": null, "tel": "075-571-0474" }
+    ]
+  },
+  "ordinance": {
+    "name": "京都市火災予防条例",
+    "rule_name": "京都市火災予防規則",
+    "effective": "未確認",
+    "sources": [
+      { "label": "京都市火災予防条例", "url": "https://en3-jg.d1-law.com/kyoto/d1w_reiki/H337901010033/H337901010033_j.html" },
+      { "label": "京都市火災予防規則", "url": "https://en3-jg.d1-law.com/kyoto/d1w_reiki/H337902100024/H337902100024_j.html" }
+    ],
+    "checked": "2026-10-20"
+  },
+  "submission": {
+    "copies": "未確認",
+    "forms_page": null,
+    "e_application": { "method": "未確認", "procedures": [] },
+    "sources": [],
+    "checked": null
+  },
+  "filings": [
+    {
+      "procedure": "shiyo-kaishi",
+      "status": "定めあり",
+      "title": "防火対象物使用開始届",
+      "deadline": "使用開始の日の7日前まで",
+      "scope": "防火管理者の選任が必要か、消防用設備等（非常警報器具・避難器具・誘導灯・誘導標識を除く）の設置が必要な防火対象物だけ（規則第10条第1項）",
+      "target": "所轄消防署長",
+      "form": { "name": "防火対象物使用・変更届出書", "number": "第5号様式" },
+      "inspection": "署長が必要に応じて検査する（規則第10条第3項）",
+      "basis": "京都市火災予防条例 第55条、京都市火災予防規則 第10条",
+      "rule_ref": "src/rules/filings.ts",
+      "checked_scope": "該当の条",
+      "note": "届け出た事項を変更するときも、変更しようとする日の7日前までに届け出る（条例第55条第3項）",
+      "sources": [
+        { "label": "京都市火災予防条例", "url": "https://en3-jg.d1-law.com/kyoto/d1w_reiki/H337901010033/H337901010033_j.html" },
+        { "label": "京都市火災予防規則", "url": "https://en3-jg.d1-law.com/kyoto/d1w_reiki/H337902100024/H337902100024_j.html" }
+      ],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "kaki-setsubi",
+      "status": "定めあり",
+      "title": "火を使用する設備等の設置届",
+      "deadline": "設置工事に着手する日の5日前まで",
+      "scope": "条例第56条第1号〜第20号の設備。厨房設備は、延べ1,000㎡以上の特定用途の建物に設けるもの、同一厨房室の入力の合計350kW以上、又は排気ダクトが立ち下がるもの。蓄電池設備は20kWh超、サウナ設備は個人が設ける簡易サウナ設備と個人の住居に設ける一般サウナ設備を除くもの",
+      "target": "所轄消防署長",
+      "form": { "name": "炉・厨房設備等設置届出書", "number": "第7号様式" },
+      "inspection": "工事が完了したら署長が必要に応じて検査する（規則第11条第2項）",
+      "basis": "京都市火災予防条例 第56条、京都市火災予防規則 第11条",
+      "rule_ref": "src/rules/filings.ts",
+      "checked_scope": "該当の条",
+      "note": "燃料電池発電設備・変電設備・発電設備・蓄電池設備・急速充電設備は第8号様式。水素ガスを充塡する気球は設置する日の3日前まで（規則第12条、第9号様式）",
+      "sources": [
+        { "label": "京都市火災予防条例", "url": "https://en3-jg.d1-law.com/kyoto/d1w_reiki/H337901010033/H337901010033_j.html" },
+        { "label": "京都市火災予防規則", "url": "https://en3-jg.d1-law.com/kyoto/d1w_reiki/H337902100024/H337902100024_j.html" }
+      ],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "kaen",
+      "status": "定めあり",
+      "title": "火災と紛らわしい煙等を発するおそれのある行為の届出",
+      "deadline": "実施する日の前日まで",
+      "scope": "火災と紛らわしい煙又は火炎を発するおそれのある行為",
+      "target": "所轄消防署長",
+      "basis": "京都市火災予防条例 第57条第1号、京都市火災予防規則 第13条",
+      "rule_ref": "src/rules/filings.ts",
+      "checked_scope": "該当の条",
+      "note": "口頭で届け出ることもできる（規則第13条ただし書）",
+      "sources": [
+        { "label": "京都市火災予防条例", "url": "https://en3-jg.d1-law.com/kyoto/d1w_reiki/H337901010033/H337901010033_j.html" },
+        { "label": "京都市火災予防規則", "url": "https://en3-jg.d1-law.com/kyoto/d1w_reiki/H337902100024/H337902100024_j.html" }
+      ],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "enka",
+      "status": "定めあり",
+      "title": "煙火の打上げ・仕掛けの届出",
+      "deadline": "実施する日の5日前まで",
+      "scope": "がん具用煙火を除く煙火の打上げ又は仕掛け",
+      "target": "所轄消防署長",
+      "basis": "京都市火災予防条例 第57条第2号、京都市火災予防規則 第13条",
+      "checked_scope": "該当の条",
+      "sources": [
+        { "label": "京都市火災予防条例", "url": "https://en3-jg.d1-law.com/kyoto/d1w_reiki/H337901010033/H337901010033_j.html" },
+        { "label": "京都市火災予防規則", "url": "https://en3-jg.d1-law.com/kyoto/d1w_reiki/H337902100024/H337902100024_j.html" }
+      ],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "saimono",
+      "status": "定めあり",
+      "title": "催物開催届",
+      "deadline": "実施する日の5日前まで",
+      "scope": "防火対象物を一時的に劇場等・ディスコ等・展示場の用途に使う催物",
+      "target": "所轄消防署長",
+      "basis": "京都市火災予防条例 第57条第3号、京都市火災予防規則 第13条",
+      "rule_ref": "src/rules/filings.ts",
+      "checked_scope": "該当の条",
+      "sources": [
+        { "label": "京都市火災予防条例", "url": "https://en3-jg.d1-law.com/kyoto/d1w_reiki/H337901010033/H337901010033_j.html" },
+        { "label": "京都市火災予防規則", "url": "https://en3-jg.d1-law.com/kyoto/d1w_reiki/H337902100024/H337902100024_j.html" }
+      ],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "ichiji-shiyo",
+      "status": "定めなし",
+      "title": "一時的な使用の届出",
+      "basis": "京都市火災予防条例 第55条・第57条第3号",
+      "rule_ref": "src/rules/filings.ts",
+      "checked_scope": "該当の条",
+      "note": "条例に一時的な店舗使用の届出の規定はない。使用開始届（7日前）の対象か、劇場・展示場などの用途なら催物の届出（5日前）かを所轄に確認する",
+      "sources": [{ "label": "京都市火災予防条例", "url": "https://en3-jg.d1-law.com/kyoto/d1w_reiki/H337901010033/H337901010033_j.html" }],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "dansui",
+      "status": "定めあり",
+      "title": "断水・減水の届出",
+      "deadline": "実施する日の3日前まで",
+      "scope": "水道の断水又は減水",
+      "target": "所轄消防署長",
+      "basis": "京都市火災予防条例 第57条第5号、京都市火災予防規則 第13条",
+      "rule_ref": "src/rules/filings.ts",
+      "checked_scope": "該当の条",
+      "sources": [
+        { "label": "京都市火災予防条例", "url": "https://en3-jg.d1-law.com/kyoto/d1w_reiki/H337901010033/H337901010033_j.html" },
+        { "label": "京都市火災予防規則", "url": "https://en3-jg.d1-law.com/kyoto/d1w_reiki/H337902100024/H337902100024_j.html" }
+      ],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "doro-koji",
+      "status": "定めあり",
+      "title": "道路の工事・占用などの届出",
+      "deadline": "実施する日の3日前まで",
+      "scope": "消防隊の通行その他消火活動に支障を及ぼすおそれのある道路の工事・占用又は荷物の搬出",
+      "target": "所轄消防署長",
+      "basis": "京都市火災予防条例 第57条第6号、京都市火災予防規則 第13条",
+      "checked_scope": "該当の条",
+      "note": "同じ第6号でも、露店等の開設は実施する日の5日前まで",
+      "sources": [
+        { "label": "京都市火災予防条例", "url": "https://en3-jg.d1-law.com/kyoto/d1w_reiki/H337901010033/H337901010033_j.html" },
+        { "label": "京都市火災予防規則", "url": "https://en3-jg.d1-law.com/kyoto/d1w_reiki/H337902100024/H337902100024_j.html" }
+      ],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "roten",
+      "status": "定めあり",
+      "title": "露店等の開設届",
+      "deadline": "実施する日の5日前まで",
+      "scope": "祭礼・縁日など多数の者が集合する催しで、対象火気器具等を使う露店",
+      "target": "所轄消防署長",
+      "basis": "京都市火災予防条例 第57条第9号、京都市火災予防規則 第13条",
+      "rule_ref": "src/rules/filings.ts",
+      "checked_scope": "該当の条",
+      "note": "多数の者が集合する催しで対象火気器具等を使うときは、消火器を準備したうえで使う（条例第19条第1項第14号）。指定催しで露店等管理者の管理の下に開設する場合は不要。署長が事前に状況を把握して指導したものは口頭でよい",
+      "sources": [
+        { "label": "京都市火災予防条例", "url": "https://en3-jg.d1-law.com/kyoto/d1w_reiki/H337901010033/H337901010033_j.html" },
+        { "label": "京都市火災予防規則", "url": "https://en3-jg.d1-law.com/kyoto/d1w_reiki/H337902100024/H337902100024_j.html" }
+      ],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "shoryo-kikenbutsu",
+      "status": "定めあり",
+      "title": "少量危険物等貯蔵・取扱届",
+      "deadline": "貯蔵し、又は取り扱う場所を設ける日の7日前まで",
+      "scope": "指定数量の5分の1以上、指定数量未満の危険物を貯蔵・取扱う場合",
+      "target": "所轄消防署長",
+      "form": { "name": "少量危険物等貯蔵・取扱届出書", "number": "第13号様式" },
+      "basis": "京都市火災予防条例 第58条、京都市火災予防規則 第15条",
+      "rule_ref": "src/rules/filings.ts",
+      "checked_scope": "該当の条",
+      "note": "変更は変更しようとする日の7日前まで（第13号様式の2）、廃止は第13号様式の3（規則第15条）",
+      "sources": [
+        { "label": "京都市火災予防条例", "url": "https://en3-jg.d1-law.com/kyoto/d1w_reiki/H337901010033/H337901010033_j.html" },
+        { "label": "京都市火災予防規則", "url": "https://en3-jg.d1-law.com/kyoto/d1w_reiki/H337902100024/H337902100024_j.html" }
+      ],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "koji",
+      "status": "定めなし",
+      "title": "工事計画の届出",
+      "basis": "京都市火災予防条例 第55条第3項・第56条",
+      "rule_ref": "src/rules/filings.ts",
+      "checked_scope": "該当の条",
+      "note": "確かめたのは届出の条で、条例の全文ではない。用途や使用形態が変わる場合は使用の変更届（7日前）が要る。火を使う設備を設けるときの設置届（5日前）は設備の種類と規模で決まる（厨房設備は、延べ1,000㎡以上の特定用途の建物、同一厨房室の入力合計350kW以上、又は排気ダクトが立ち下がるものが対象）",
+      "sources": [{ "label": "京都市火災予防条例", "url": "https://en3-jg.d1-law.com/kyoto/d1w_reiki/H337901010033/H337901010033_j.html" }],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "yosetsu",
+      "status": "定めなし",
+      "title": "溶接・溶断作業の届出",
+      "basis": "京都市火災予防条例",
+      "rule_ref": "src/rules/filings.ts",
+      "checked_scope": "該当の条",
+      "note": "確かめたのは届出の条で、条例の全文ではない。防火管理者の火気管理や、工事中の防火管理は別途必要",
+      "sources": [{ "label": "京都市火災予防条例", "url": "https://en3-jg.d1-law.com/kyoto/d1w_reiki/H337901010033/H337901010033_j.html" }],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "kunren",
+      "status": "定めなし",
+      "title": "消防訓練の届出",
+      "basis": "消防法施行規則 第三条第十項・第十一項",
+      "rule_ref": "src/rules/filing-base.ts",
+      "checked_scope": "該当の条",
+      "note": "条例に定めはなく、国の規則による通報（特定用途の防火対象物は、あらかじめ消防機関に通報）",
+      "sources": [{ "label": "京都市火災予防条例", "url": "https://en3-jg.d1-law.com/kyoto/d1w_reiki/H337901010033/H337901010033_j.html" }],
+      "checked": "2026-10-20"
+    }
+  ],
+  "unverified": [
+    { "item": "市町村コード", "reason": "総務省の一覧と突き合わせていない", "next": "総務省 全国地方公共団体コード" },
+    { "item": "各消防署の住所", "reason": "京都版（kyoto-shobo-soudan）には名前・区・電話番号しかない", "next": "https://www.city.kyoto.lg.jp/shobo/page/0000159860.html" },
+    { "item": "消防署の一覧を確かめた日", "reason": "京都版に公式ページの更新日（2025-04-21）だけがあり、確かめた日の記載がない", "next": "https://www.city.kyoto.lg.jp/shobo/page/0000159860.html" },
+    { "item": "提出部数・様式の一覧のページ・電子申請の方法と対象", "reason": "このリポジトリと京都版に記載がない", "next": "京都市消防局の公式サイト" },
+    { "item": "消防局の担当課と電話番号", "reason": "このリポジトリと京都版に記載がない", "next": "京都市消防局の公式サイト" },
+    { "item": "火災予防条例の施行日（時点）", "reason": "このリポジトリと京都版に記載がない", "next": "京都市例規集" },
+    { "item": "火煙・催物・断水・露店・煙火・道路工事の届出の様式", "reason": "規則第13条の表の中身が控えにない", "next": "京都市火災予防規則 第13条" },
+    { "item": "溶接・溶断作業・消防訓練・一時的な使用・工事計画の届出が条例の全文で「定めなし」か", "reason": "届出の条だけを確かめた", "next": "京都市火災予防条例の全文" }
+  ]
+}

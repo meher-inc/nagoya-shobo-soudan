@@ -1,0 +1,221 @@
+{
+  "id": "sapporo-city",
+  "name": "札幌市消防局",
+  "kind": "単独",
+  "prefecture": "北海道",
+  "municipalities": [
+    { "code": null, "name": "札幌市", "relation": "本体", "ordinance": "札幌市火災予防条例" }
+  ],
+  "contacts": [
+    { "role": "消防局 予防部 予防課（火災予防条例の届出・制度全般）", "tel": "011-215-2040" },
+    { "role": "消防局 予防部 査察規制課（防火対象物使用開始届の電子申請など）", "tel": "011-215-2050" }
+  ],
+  "stations": {
+    "sources": [{ "label": "札幌市消防局 消防局・消防署（所）一覧（2026-04-07 更新）", "url": "https://www.city.sapporo.jp/shobo/shokai/about/renraku/renrakul.html" }],
+    "checked": "2026-10-20",
+    "list": [
+      { "name": "中央消防署", "area": "中央区", "address": "札幌市中央区南4条西10丁目", "tel": "011-215-2120" },
+      { "name": "北消防署", "area": "北区", "address": "札幌市北区北24条西8丁目", "tel": "011-737-2100" },
+      { "name": "東消防署", "area": "東区", "address": "札幌市東区北24条東17丁目", "tel": "011-781-2100" },
+      { "name": "白石消防署", "area": "白石区", "address": "札幌市白石区南郷通6丁目北", "tel": "011-861-2100" },
+      { "name": "厚別消防署", "area": "厚別区", "address": "札幌市厚別区厚別中央1条5丁目", "tel": "011-892-2100" },
+      { "name": "豊平消防署", "area": "豊平区", "address": "札幌市豊平区月寒東1条8丁目", "tel": "011-852-2100" },
+      { "name": "清田消防署", "area": "清田区", "address": "札幌市清田区平岡1条1丁目", "tel": "011-883-2100" },
+      { "name": "南消防署", "area": "南区", "address": "札幌市南区真駒内上町5丁目", "tel": "011-581-2100" },
+      { "name": "西消防署", "area": "西区", "address": "札幌市西区発寒10条4丁目", "tel": "011-667-2100" },
+      { "name": "手稲消防署", "area": "手稲区", "address": "札幌市手稲区手稲本町2条5丁目", "tel": "011-681-2100" }
+    ]
+  },
+  "ordinance": {
+    "name": "札幌市火災予防条例",
+    "rule_name": "札幌市火災予防規則",
+    "effective": "令和8年条例第7号まで反映（例規集）",
+    "sources": [
+      { "label": "札幌市火災予防条例（昭和48年条例第34号）", "url": "https://www.city.sapporo.jp/ncms/reiki/d1w_reiki_nonframe/H348901010034/H348901010034_j.html" },
+      { "label": "札幌市火災予防規則（昭和48年規則第64号）", "url": "https://www.city.sapporo.jp/ncms/reiki/d1w_reiki_nonframe/H348902100064/H348902100064_j.html" }
+    ],
+    "checked": "2026-10-20"
+  },
+  "submission": {
+    "copies": "原則1部（令和6年6月1日から）。届け出た証明が必要なときは2部。消防用設備等を設置して検査を受ける防火対象物の使用開始届は2部（札幌市火災予防規則 第17条第1項第2号）",
+    "forms_page": null,
+    "e_application": { "method": "未確認", "procedures": ["shiyo-kaishi", "kaki-setsubi", "kaen", "roten"] },
+    "sources": [
+      { "label": "火災予防関係手続の方法の変更（提出部数、2024-10-04 更新）", "url": "https://www.city.sapporo.jp/shobo/yobo/todokedebusu.html" },
+      { "label": "防火対象物使用開始(内容変更)届出書（2026-03-23 更新）", "url": "https://www.city.sapporo.jp/shobo/yobo/densisinsei/shiyou.html" }
+    ],
+    "checked": "2026-10-20"
+  },
+  "filings": [
+    {
+      "procedure": "shiyo-kaishi",
+      "status": "定めあり",
+      "title": "防火対象物使用開始届",
+      "deadline": "使用開始の日の4日前まで",
+      "scope": "令別表第1に掲げる防火対象物を使用する場合は規模にかかわらず必要。内容を変更するときも同じ",
+      "target": "所轄消防署長",
+      "form": { "name": "防火対象物使用開始（内容変更）届出書", "number": "様式9", "url": "https://www.city.sapporo.jp/shobo/yobo/densisinsei/shiyou.html" },
+      "inspection": "条例第5章と令第2章第3節により消防用設備等を設置したもの（消防法第17条の3の2の検査を受けるものを除く）は、所轄消防署長の検査を受ける（条例第64条第2項）。この場合は設置した消防用設備等の図書を添え、届出書を2部出す（条例第64条第4項、規則第17条第1項第2号）",
+      "basis": "札幌市火災予防条例 第64条、札幌市火災予防規則 第16条第3号・第17条",
+      "rule_ref": "src/rules/cities/sapporo.ts",
+      "checked_scope": "該当の条",
+      "note": "電子申請ができるのは、オンライン検査と軽微な工事に関するものだけ。それ以外は管轄消防署の窓口",
+      "sources": [
+        { "label": "札幌市火災予防条例（昭和48年条例第34号）", "url": "https://www.city.sapporo.jp/ncms/reiki/d1w_reiki_nonframe/H348901010034/H348901010034_j.html" },
+        { "label": "札幌市火災予防規則（昭和48年規則第64号）", "url": "https://www.city.sapporo.jp/ncms/reiki/d1w_reiki_nonframe/H348902100064/H348902100064_j.html" }
+      ],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "kaki-setsubi",
+      "status": "定めあり",
+      "title": "火を使用する設備等の設置届",
+      "deadline": "あらかじめ",
+      "scope": "条例第66条第1項第1号〜第15号の設備。厨房設備は同一厨房室の入力の合計350kW以上、蓄電池設備は20kWh超、サウナ設備は個人の住居に設けるものを除くもの",
+      "target": "所轄消防署長",
+      "form": { "name": "炉・厨房設備・温風暖房機・ボイラー・給湯湯沸設備・乾燥設備・簡易サウナ設備・一般サウナ設備・ヒートポンプ冷暖房機・火花を生ずる設備・放電加工機設置（変更）届出書", "number": "様式11", "url": "https://www.city.sapporo.jp/shobo/yobo/densisinsei/ro.html" },
+      "basis": "札幌市火災予防条例 第66条、札幌市火災予防規則 第16条",
+      "rule_ref": "src/rules/cities/sapporo.ts",
+      "checked_scope": "該当の条",
+      "note": "変電設備・急速充電設備・燃料電池発電設備・発電設備・蓄電池設備は様式12。位置や構造を変えるときも届け出る（条例第66条第2項）",
+      "sources": [
+        { "label": "札幌市火災予防条例（昭和48年条例第34号）", "url": "https://www.city.sapporo.jp/ncms/reiki/d1w_reiki_nonframe/H348901010034/H348901010034_j.html" },
+        { "label": "札幌市火災予防規則（昭和48年規則第64号）", "url": "https://www.city.sapporo.jp/ncms/reiki/d1w_reiki_nonframe/H348902100064/H348902100064_j.html" }
+      ],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "kaen",
+      "status": "定めあり",
+      "title": "揚煙等の行為の届出",
+      "deadline": "あらかじめ",
+      "scope": "たき火その他の火災と紛らわしい煙又は火炎を発するおそれのある行為",
+      "target": "所轄消防署長",
+      "form": { "name": "揚煙等の行為の届出書", "number": "様式15" },
+      "basis": "札幌市火災予防条例 第67条第1号、札幌市火災予防規則 第16条第8号",
+      "rule_ref": "src/rules/cities/sapporo.ts",
+      "checked_scope": "該当の条",
+      "note": "電話又は口頭で届け出ることもできる（規則第16条ただし書）",
+      "sources": [
+        { "label": "札幌市火災予防条例（昭和48年条例第34号）", "url": "https://www.city.sapporo.jp/ncms/reiki/d1w_reiki_nonframe/H348901010034/H348901010034_j.html" },
+        { "label": "札幌市火災予防規則（昭和48年規則第64号）", "url": "https://www.city.sapporo.jp/ncms/reiki/d1w_reiki_nonframe/H348902100064/H348902100064_j.html" }
+      ],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "saimono",
+      "status": "定めあり",
+      "title": "催物開催・臨時客席等設置の届出",
+      "deadline": "あらかじめ",
+      "scope": "劇場等以外の建築物などで演劇・映画などの催物を開く場合、又は劇場等に臨時に客席・舞台を設ける場合に必要。一時的な物品販売だけなら対象か所轄に確認する",
+      "target": "所轄消防署長",
+      "form": { "name": "催物開催・臨時客席等設置届出書", "number": "様式17" },
+      "basis": "札幌市火災予防条例 第67条第3号・第4号、札幌市火災予防規則 第16条第10号",
+      "rule_ref": "src/rules/cities/sapporo.ts",
+      "checked_scope": "該当の条",
+      "sources": [
+        { "label": "札幌市火災予防条例（昭和48年条例第34号）", "url": "https://www.city.sapporo.jp/ncms/reiki/d1w_reiki_nonframe/H348901010034/H348901010034_j.html" },
+        { "label": "札幌市火災予防規則（昭和48年規則第64号）", "url": "https://www.city.sapporo.jp/ncms/reiki/d1w_reiki_nonframe/H348902100064/H348902100064_j.html" }
+      ],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "dansui",
+      "status": "定めあり",
+      "title": "水道断水減水の届出",
+      "deadline": "あらかじめ",
+      "scope": "水道の断水又は減水",
+      "target": "所轄消防署長",
+      "form": { "name": "水道断水減水届出書", "number": "様式18" },
+      "basis": "札幌市火災予防条例 第67条第5号、札幌市火災予防規則 第16条第11号",
+      "rule_ref": "src/rules/cities/sapporo.ts",
+      "checked_scope": "該当の条",
+      "sources": [
+        { "label": "札幌市火災予防条例（昭和48年条例第34号）", "url": "https://www.city.sapporo.jp/ncms/reiki/d1w_reiki_nonframe/H348901010034/H348901010034_j.html" },
+        { "label": "札幌市火災予防規則（昭和48年規則第64号）", "url": "https://www.city.sapporo.jp/ncms/reiki/d1w_reiki_nonframe/H348902100064/H348902100064_j.html" }
+      ],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "roten",
+      "status": "定めあり",
+      "title": "露店等の開設届",
+      "deadline": "あらかじめ",
+      "scope": "祭礼・縁日・花火大会など多数の者の集合する催しで、対象火気器具等を使う露店",
+      "target": "所轄消防署長",
+      "form": { "name": "露店等の開設届出書", "number": "様式19の2", "url": "https://www.city.sapporo.jp/shobo/yobo/densisinsei/rotenn.html" },
+      "basis": "札幌市火災予防条例 第67条第7号、札幌市火災予防規則 第16条第12号の2",
+      "rule_ref": "src/rules/cities/sapporo.ts",
+      "checked_scope": "該当の条",
+      "note": "指定催しで、主催者が火災予防上必要な業務に関する計画を出す場合は不要（第67条第7号かっこ書、第63条の4第2項）",
+      "sources": [
+        { "label": "札幌市火災予防条例（昭和48年条例第34号）", "url": "https://www.city.sapporo.jp/ncms/reiki/d1w_reiki_nonframe/H348901010034/H348901010034_j.html" },
+        { "label": "札幌市火災予防規則（昭和48年規則第64号）", "url": "https://www.city.sapporo.jp/ncms/reiki/d1w_reiki_nonframe/H348902100064/H348902100064_j.html" }
+      ],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "shoryo-kikenbutsu",
+      "status": "定めあり",
+      "title": "少量危険物・指定可燃物貯蔵取扱所設置届",
+      "deadline": "あらかじめ",
+      "scope": "指定数量の5分の1以上（個人の住居では2分の1以上）指定数量未満の危険物、又は指定可燃物（別表第5の数量の5倍以上など）を貯蔵し、又は取り扱う",
+      "target": "所轄消防署長",
+      "form": { "name": "少量危険物貯蔵取扱所設置（廃止）届出書", "number": "様式24" },
+      "basis": "札幌市火災予防条例 第71条第1項、札幌市火災予防規則 第16条第18号・第19号",
+      "rule_ref": "src/rules/cities/sapporo.ts",
+      "checked_scope": "該当の条",
+      "note": "指定可燃物は様式24の2。廃止するときも届け出る（条例第71条第1項後段）。指定数量未満の灯油を販売する者は主たる取扱者を届け出る（条例第71条第3項、様式26）",
+      "sources": [
+        { "label": "札幌市火災予防条例（昭和48年条例第34号）", "url": "https://www.city.sapporo.jp/ncms/reiki/d1w_reiki_nonframe/H348901010034/H348901010034_j.html" },
+        { "label": "札幌市火災予防規則（昭和48年規則第64号）", "url": "https://www.city.sapporo.jp/ncms/reiki/d1w_reiki_nonframe/H348902100064/H348902100064_j.html" }
+      ],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "koji",
+      "status": "定めなし",
+      "title": "工事計画の届出",
+      "basis": "札幌市火災予防条例 第64条・第66条",
+      "rule_ref": "src/rules/cities/sapporo.ts",
+      "checked_scope": "該当の条",
+      "note": "確かめたのは届出の条で、条例の全文ではない。用途などの内容を変えるなら使用開始届の内容変更（4日前まで）、火を使用する設備等を設けるなら設置届（あらかじめ）が要る",
+      "sources": [{ "label": "札幌市火災予防条例（昭和48年条例第34号）", "url": "https://www.city.sapporo.jp/ncms/reiki/d1w_reiki_nonframe/H348901010034/H348901010034_j.html" }],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "yosetsu",
+      "status": "定めなし",
+      "title": "溶接・溶断作業の届出",
+      "basis": "札幌市火災予防条例 第67条",
+      "rule_ref": "src/rules/cities/sapporo.ts",
+      "checked_scope": "該当の条",
+      "note": "確かめたのは届出の条で、条例の全文ではない。溶接作業等は可燃性の物品の付近でしてはならず、監視のもとで行う（条例第33条）。防火管理者の火気管理も別途必要",
+      "sources": [{ "label": "札幌市火災予防条例（昭和48年条例第34号）", "url": "https://www.city.sapporo.jp/ncms/reiki/d1w_reiki_nonframe/H348901010034/H348901010034_j.html" }],
+      "checked": "2026-10-20"
+    },
+    {
+      "procedure": "kunren",
+      "status": "定めなし",
+      "title": "消防訓練の届出",
+      "basis": "消防法施行規則 第三条第十項・第十一項",
+      "rule_ref": "src/rules/filing-base.ts",
+      "checked_scope": "該当の条",
+      "note": "条例に定めはなく、国の規則による通報（特定用途の防火対象物は、あらかじめ消防機関に通報）",
+      "sources": [{ "label": "札幌市火災予防条例（昭和48年条例第34号）", "url": "https://www.city.sapporo.jp/ncms/reiki/d1w_reiki_nonframe/H348901010034/H348901010034_j.html" }],
+      "checked": "2026-10-20"
+    }
+  ],
+  "unverified": [
+    { "item": "市町村コード", "reason": "総務省の一覧と突き合わせていない", "next": "総務省 全国地方公共団体コード" },
+    { "item": "使用開始届の(19)項・(20)項の扱い", "reason": "条例第64条に(19)項・(20)項の除外や規模の基準が書かれていない", "next": "所轄の消防署" },
+    { "item": "一時的な物品販売が催物の届出に当たるか", "reason": "一時使用の届出の条はなく、催物（第67条第3号）に当たるかは所轄の判断", "next": "所轄の消防署" },
+    { "item": "電子申請の方法の区分と、区ごとの申請ページの URL", "reason": "案内ページの「区のリンク」の先（外部の申請システム）を確かめていない", "next": "札幌市消防局の電子申請の案内ページ" },
+    { "item": "消防署の番地", "reason": "一覧ページの住所は丁目までの掲載", "next": "各消防署のページ" },
+    { "item": "消防署の管轄区域（区の境界付近）", "reason": "一覧ページに管轄区の記載がなく、署名と同じ区とした", "next": "札幌市消防局" },
+    { "item": "「あらかじめ」の届出の日数の目安", "reason": "規程と「札幌市火災予防条例の解説・指導指針」を見ていない", "next": "https://www.city.sapporo.jp/shobo/yobo/jorei/jyoreikaisetsu.html" },
+    { "item": "様式の一覧のページ", "reason": "様式ごとの電子申請のページだけを控えている", "next": "札幌市消防局の公式サイト" },
+    { "item": "煙火・道路工事の届出の期限と様式", "reason": "既存の資料に期限と様式の記載がない", "next": "札幌市火災予防条例 第67条、札幌市火災予防規則 第16条" },
+    { "item": "溶接・溶断作業・消防訓練・工事計画の届出が条例の全文で「定めなし」か", "reason": "届出の条だけを確かめた", "next": "札幌市火災予防条例の全文" }
+  ]
+}
